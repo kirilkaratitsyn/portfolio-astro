@@ -972,6 +972,12 @@
     "backgroundTitle": "Werdegang",
     "timeline": [
       {
+        "when": "2026 bis heute",
+        "role": "Selbstständiger Shopify-Entwickler",
+        "place": "Bad Bentheim, remote",
+        "text": "Ich arbeite direkt für Shopify-Shops in ganz Europa: Ladezeit, Conversion, Automatisierung, Themes und Umzüge zu Shopify."
+      },
+      {
         "when": "2026",
         "role": "Frontend-Entwickler",
         "place": "Funduino GmbH, Nordhorn",
@@ -998,13 +1004,13 @@
       {
         "when": "2023 bis 2024",
         "role": "Freiberuflicher Shopify-Entwickler",
-        "place": "Selbstständig, remote",
+        "place": "Remote",
         "text": "Dropshipping-Shops für Kunden gebaut und als Admin für ein Netz von Shops gearbeitet: Produktseiten, neue Sections, Seitenlayouts, Produkte und Produktfotos."
       },
       {
         "when": "2022 bis 2023",
         "role": "Eigener Shopify-Shop",
-        "place": "Selbstständig",
+        "place": "Eigenes Projekt",
         "text": "Im Oktober 2022 habe ich mit meinem eigenen Shopify-Shop angefangen."
       }
     ],

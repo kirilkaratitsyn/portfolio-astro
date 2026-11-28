@@ -972,6 +972,12 @@
     "backgroundTitle": "Background",
     "timeline": [
       {
+        "when": "2026 to today",
+        "role": "Self-employed Shopify Developer",
+        "place": "Bad Bentheim, remote",
+        "text": "I work directly for Shopify stores across Europe: speed, conversion, automation, themes and moves to Shopify."
+      },
+      {
         "when": "2026",
         "role": "Frontend Developer",
         "place": "Funduino GmbH, Nordhorn",
@@ -998,13 +1004,13 @@
       {
         "when": "2023 to 2024",
         "role": "Freelance Shopify Developer",
-        "place": "Self-employed, remote",
+        "place": "Remote",
         "text": "Built dropshipping stores for clients and worked as admin for a network of stores: product pages, new sections, page layouts, products and product photos."
       },
       {
         "when": "2022 to 2023",
         "role": "My own Shopify store",
-        "place": "Self-employed",
+        "place": "Own project",
         "text": "In October 2022 I started building my own Shopify store."
       }
     ],
