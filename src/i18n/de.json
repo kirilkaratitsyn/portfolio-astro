@@ -972,10 +972,10 @@
     "backgroundTitle": "Werdegang",
     "timeline": [
       {
-        "when": "2026 bis heute",
+        "when": "2026",
         "role": "Frontend-Entwickler",
         "place": "Funduino GmbH, Nordhorn",
-        "text": "Mithilfe bei der Migration und Arbeit an Oberfläche und Shop einer Arduino-Lernplattform."
+        "text": "Sechs Monate in Vollzeit: Mithilfe bei der Migration und Arbeit an Oberfläche und Shop einer Arduino-Lernplattform. Heute mache ich dort remote gelegentlich kleine Anpassungen."
       },
       {
         "when": "2025",

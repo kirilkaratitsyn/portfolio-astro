@@ -27,14 +27,6 @@ const FEATURED = ['orska-rituals', 'jula-bloom', 'elanora-skin'];
 const caseStudies = await getCaseStudies(locale);
 const featured = FEATURED.map((slug) => caseStudies.find((c) => c.slug === slug)).filter((c) => c !== undefined);
 
-// Company logos for the timeline, matched by the start of `place`; entries without one get a monogram.
-const LOGOS: Record<string, string> = {
-  Funduino: '/source/logos/funduino.jpg',
-  'Collab IT': '/source/logos/collab-it.png',
-  'Great Dev': '/source/logos/great-dev.png',
-};
-const logoFor = (place: string) => Object.entries(LOGOS).find(([name]) => place.startsWith(name))?.[1];
-
 // Countries of the client stores, counted the way the globe on the home page counts them.
 const works = await getWorks(locale);
 const placed = works.filter((w) => !w.archived && !w.noLiveLink && w.country && w.lat !== undefined && w.lng !== undefined);
@@ -322,16 +314,9 @@ const structuredData = {
         copy.timeline.map((item) => (
           <li class="grid gap-2 border-b border-line py-6 md:grid-cols-12 md:gap-8 md:py-8">
             <p class="font-head text-lg font-bold text-blue-dark md:col-span-3 md:text-xl">{item.when}</p>
-            <div class="flex items-start gap-4 md:col-span-4">
-              {logoFor(item.place) ? (
-                <img src={logoFor(item.place)} alt="" width="56" height="56" loading="lazy" decoding="async" class="size-14 shrink-0 rounded-2xl border border-line bg-white object-contain p-1.5" />
-              ) : (
-                <span aria-hidden="true" class="grid size-14 shrink-0 place-items-center rounded-2xl bg-ink/[0.06] font-head text-xl font-bold text-ink/60">{item.place.charAt(0)}</span>
-              )}
-              <div>
-                <h3 class="font-head text-2xl font-bold leading-tight">{item.role}</h3>
-                <p class="mt-1 text-base text-mute">{item.place}</p>
-              </div>
+            <div class="md:col-span-4">
+              <h3 class="font-head text-2xl font-bold leading-tight">{item.role}</h3>
+              <p class="mt-1 text-base text-mute">{item.place}</p>
             </div>
             <p class="text-lg leading-relaxed md:col-span-5">{item.text}</p>
           </li>

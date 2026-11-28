@@ -972,10 +972,10 @@
     "backgroundTitle": "Background",
     "timeline": [
       {
-        "when": "2026 to today",
+        "when": "2026",
         "role": "Frontend Developer",
         "place": "Funduino GmbH, Nordhorn",
-        "text": "Helped with the migration and worked on the interface and storefront of an Arduino learning platform."
+        "text": "Six months full-time: helped with the migration and worked on the interface and storefront of an Arduino learning platform. Today I still do occasional small fixes for them remotely."
       },
       {
         "when": "2025",
