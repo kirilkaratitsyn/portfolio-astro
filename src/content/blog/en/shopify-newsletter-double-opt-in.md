@@ -104,6 +104,6 @@ For [Jula Bloom](/projects/jula-bloom) I added a Klaviyo signup in the footer an
 
 Send me your store's address for the [free shop check](#contact): I look at where customers can sign up, whether the checkbox and confirmation are right and whether the pop-up slows the page. Setup and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung).
 
-**Read next:** [Shopify abandoned checkouts](/blog/shopify-abgebrochene-checkouts) · [Shopify email notifications](/blog/shopify-email-benachrichtigungen) · [Shopify cookie banner and privacy](/blog/shopify-cookie-banner-datenschutz)
+**Read next:** [Shopify abandoned checkouts](/blog/shopify-abgebrochene-checkouts) · [Shopify email notifications](/blog/shopify-email-benachrichtigungen) · [Shopify cookie banner and privacy](/blog/shopify-cookie-banner-datenschutz) · [Shopify Analytics and reports](/blog/shopify-analytics-berichte)
 
 *[Kiril Karatitsyn](/about), Shopify developer in Germany*

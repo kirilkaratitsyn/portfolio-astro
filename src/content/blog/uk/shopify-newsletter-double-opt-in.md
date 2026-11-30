@@ -104,6 +104,6 @@ Klaviyo, Mailchimp та інші застосунки підходять, якщ
 
 Надішліть адресу магазину на [безкоштовний Shop-Check](#contact): я подивлюся, де клієнти можуть підписатися, чи правильні чекбокс і підтвердження і чи не гальмує pop-up сторінку. Налаштування і регулярний догляд підходять до [Підтримки Shopify](/uk/services/shopify-betreuung).
 
-**Читати далі:** [Покинуті чекаути в Shopify](/uk/blog/shopify-abgebrochene-checkouts) · [Email-сповіщення в Shopify](/uk/blog/shopify-email-benachrichtigungen) · [Cookie-банер і політика конфіденційності в Shopify](/uk/blog/shopify-cookie-banner-datenschutz)
+**Читати далі:** [Покинуті чекаути в Shopify](/uk/blog/shopify-abgebrochene-checkouts) · [Email-сповіщення в Shopify](/uk/blog/shopify-email-benachrichtigungen) · [Cookie-банер і політика конфіденційності в Shopify](/uk/blog/shopify-cookie-banner-datenschutz) · [Аналітика і звіти Shopify](/uk/blog/shopify-analytics-berichte)
 
 *[Kiril Karatitsyn](/uk/about), розробник Shopify у Німеччині*

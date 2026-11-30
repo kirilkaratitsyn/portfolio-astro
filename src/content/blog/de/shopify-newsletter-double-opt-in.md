@@ -104,6 +104,6 @@ Bei [Jula Bloom](/de/projects/jula-bloom) habe ich vor dem Launch eine Klaviyo-A
 
 Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact): Ich sehe mir an, wo sich Kunden anmelden können, ob Checkbox und Bestätigung stimmen und ob das Pop-up die Seite bremst. Einrichtung und laufende Pflege passen zur [Shopify Betreuung](/de/services/shopify-betreuung).
 
-**Weiterlesen:** [Shopify abgebrochene Checkouts](/de/blog/shopify-abgebrochene-checkouts) · [Shopify E-Mail-Benachrichtigungen](/de/blog/shopify-email-benachrichtigungen) · [Shopify Cookie-Banner und Datenschutz](/de/blog/shopify-cookie-banner-datenschutz)
+**Weiterlesen:** [Shopify abgebrochene Checkouts](/de/blog/shopify-abgebrochene-checkouts) · [Shopify E-Mail-Benachrichtigungen](/de/blog/shopify-email-benachrichtigungen) · [Shopify Cookie-Banner und Datenschutz](/de/blog/shopify-cookie-banner-datenschutz) · [Shopify Analytics und Berichte](/de/blog/shopify-analytics-berichte)
 
 *[Kiril Karatitsyn](/de/about), Shopify-Entwickler in Deutschland*
