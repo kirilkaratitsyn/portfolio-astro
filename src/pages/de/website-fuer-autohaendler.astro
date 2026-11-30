@@ -5,6 +5,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CalButton from '../../components/CalButton.astro';
 import TopRated from '../../components/TopRated.astro';
+import Reviews from '../../sections/Reviews.astro';
 import DealerDemo from '../../components/dealer/DealerDemo.astro';
 import { localizePath, useTranslations } from '../../i18n';
 import { BUSINESS, EMAIL, PHONE } from '../../lib/person';
@@ -239,14 +240,15 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
       <h2 class={h2}>Was Sie über mich prüfen können</h2>
       <p class={prose}>
         Eine Händlerseite habe ich noch nicht veröffentlicht, das sage ich lieber gleich. Was Sie prüfen können: Ich arbeite
-        seit über vier Jahren mit Shopify, habe mehr als 35 Shops ausgeliefert und 100 % Job Success auf über 50
-        Upwork-Projekten. Ich arbeite allein: Wer mit Ihnen spricht, baut auch die Seite.
+        seit über vier Jahren mit Shopify und habe mehr als 35 Shops ausgeliefert. Auf Upwork:{' '}
+        <a href="https://www.upwork.com/freelancers/~0165dda3529105e6f3" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-deep underline underline-offset-4">100 % Job Success auf über 50 Projekten, Top Rated</a>.
+        Ich arbeite allein: Wer mit Ihnen spricht, baut auch die Seite.
       </p>
-      <div class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-        <TopRated locale={locale} />
-        <a href="/de/projects" class="font-semibold text-blue-deep underline underline-offset-4">Meine Projekte ansehen</a>
-      </div>
+      <p class="mt-5"><a href="/de/projects" class="font-semibold text-blue-deep underline underline-offset-4">Meine Projekte ansehen</a></p>
     </section>
+
+    <!-- The site's own review section (named clients, dated profile): shop projects, none of them a car dealer. -->
+    <Reviews locale={locale} />
 
     <section class={`${wrap} mt-24 md:mt-32`}>
       <h2 class={h2}>Häufige Fragen</h2>
@@ -294,17 +296,19 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
         <input type="hidden" name="ref" value="" />
         <input type="hidden" name="land" value="" />
         <div class="flex flex-col items-start gap-4 md:col-span-2 md:flex-row md:items-center md:gap-6">
-          <button type="submit" data-label="Anfrage senden" data-sending={f.sending} class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-blue-deep transition-opacity disabled:opacity-60">Anfrage senden</button>
+          <button type="submit" data-label="Vorschlag anfordern" data-sending={f.sending} class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-blue-deep transition-opacity disabled:opacity-60">Vorschlag anfordern</button>
           <p class="text-[14px] leading-snug text-white/80">{f.privacy} <a href="/de/datenschutz" class="underline underline-offset-2 hover:text-white">{f.privacyLink}</a>.</p>
         </div>
+        <p class="text-[15px] leading-snug text-white/90 md:col-span-2">Umfang und Preis stehen schriftlich, bevor etwas beginnt.</p>
         <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium md:col-span-2" hidden></p>
         <p data-form-sent hidden>{f.sent}</p>
         <p data-form-failed hidden>{f.failed}</p>
       </form>
       <p class="mt-8 max-w-[720px] border-t border-white/25 pt-6 text-[16px] leading-relaxed text-white/90">
-        Lieber sprechen? <a href={`tel:${PHONE.replace(/ /g, '')}`} class="whitespace-nowrap underline underline-offset-4">{PHONE}</a>,
-        <a href={`mailto:${EMAIL}`} class="underline underline-offset-4 [overflow-wrap:anywhere]">{EMAIL}</a> oder
-        <CalButton class="underline underline-offset-4">ein Gespräch buchen</CalButton>.
+        Lieber sprechen?{' '}
+        <a href={`tel:${PHONE.replace(/ /g, '')}`} class="whitespace-nowrap underline underline-offset-4">{PHONE}</a>,{' '}
+        <a href={`mailto:${EMAIL}`} class="underline underline-offset-4 [overflow-wrap:anywhere]">{EMAIL}</a>{' '}
+        oder{' '}<CalButton class="underline underline-offset-4">ein Gespräch buchen</CalButton>.
       </p>
     </div>
   </section>
