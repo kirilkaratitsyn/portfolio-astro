@@ -1,0 +1,315 @@
+---
+// Website for car dealers (German only): a destination for letters and visits, and for search. The page shows the
+// product with a try-it stand (components/dealer/DealerDemo.astro) instead of describing it, and says plainly what is
+// not included. No dealer site is published yet: the page must not suggest otherwise.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CalButton from '../../components/CalButton.astro';
+import TopRated from '../../components/TopRated.astro';
+import DealerDemo from '../../components/dealer/DealerDemo.astro';
+import { localizePath, useTranslations } from '../../i18n';
+import { BUSINESS, EMAIL, PHONE } from '../../lib/person';
+
+const locale = 'de';
+const t = useTranslations(locale);
+const f = t.contact.form;
+const path = '/website-fuer-autohaendler';
+const title = 'Website für Autohändler: Bestand selbst vom Handy pflegen';
+const description =
+  'Eine eigene Website für Ihren Fahrzeugbestand: PKW, Transporter, LKW und Anhänger mit Fotos und Preis vom Handy einstellen. In Ihrem eigenen Shopify-Konto.';
+
+const sheet = [
+  { term: 'Fotos', text: 'Ihre Bilder zum Durchwischen, direkt mit der Handykamera aufgenommen oder aus der Galerie.' },
+  { term: 'Preis', text: 'Bruttopreis, mit Hinweis auf ausweisbare MwSt., netto für Gewerbekunden oder „Preis auf Anfrage“.' },
+  { term: 'Fahrzeugdaten', text: 'Marke, Modell, Erstzulassung, Kilometerstand, Getriebe, Kraftstoff, Leistung, HU. Bei LKW und Anhängern auch Maße und Gewichte.' },
+  { term: 'Kontakt', text: 'Anrufen, per WhatsApp schreiben oder eine Probefahrt anfragen. In der WhatsApp-Nachricht steht schon, um welches Fahrzeug es geht.' },
+  { term: 'Ankauf', text: 'Ein kurzes Formular für Besucher, die ihr Fahrzeug verkaufen oder in Zahlung geben möchten.' },
+  { term: 'Pflichtangaben', text: 'Eigene Felder für die Angaben, die Sie machen müssen, etwa Verbrauch und CO₂ bei neuen PKW. Welche für Sie gelten, ist eine Rechtsfrage.' },
+];
+
+const included = [
+  'Bestandsliste mit Filter nach PKW, Transporter, LKW und Anhänger',
+  'Eine eigene Seite je Fahrzeug, die Sie als Link verschicken können',
+  '„Verkauft“-Kennzeichen, das Sie mit einem Haken setzen',
+  'Anruf, WhatsApp und Anfrage statt Warenkorb und Bezahlung',
+  'Seiten für Ihr Impressum und Ihre Datenschutzerklärung',
+  'Eine Einweisung, wie Sie Fahrzeuge anlegen und ändern',
+];
+
+const excluded = [
+  'Automatischer Import von mobile.de oder AutoScout24',
+  'Google Vehicle Ads und Anzeigen auf Facebook oder Instagram',
+  'CRM-System für Ihre Anfragen',
+  'Finanzierungs- und Leasingrechner',
+  'Rechtsberatung und Rechtstexte',
+];
+
+const steps = [
+  { title: 'Sie schreiben mir', text: 'Ein Link zu Ihren Anzeigen und ein paar Zeilen reichen.' },
+  { title: 'Ich antworte', text: 'Innerhalb von zwei Werktagen, mit Rückfragen oder einem Vorschlag.' },
+  { title: 'Umfang und Preis stehen schriftlich', text: 'Bevor ich anfange, wissen Sie, was Sie bekommen und was es kostet.' },
+  { title: 'Sie prüfen und zahlen je Etappe', text: 'Sie zahlen Etappe für Etappe, und nur für Ergebnisse, die Sie geprüft haben.' },
+];
+
+const faq = [
+  {
+    q: 'Kann man ein Fahrzeug direkt online kaufen?',
+    a: 'Nein. Es gibt keinen Warenkorb und keine Bezahlung. Interessenten rufen an, schreiben oder fragen eine Probefahrt an. Verkauft wird bei Ihnen.',
+  },
+  {
+    q: 'Wird mein Bestand von mobile.de übernommen?',
+    a: 'Einen automatischen Import verspreche ich nicht. Sie legen die Fahrzeuge in Shopify an. Ob Ihr mobile.de-Zugang eine Übernahme erlaubt, müsste vorher geklärt werden.',
+  },
+  {
+    q: 'Wer pflegt die Fahrzeuge?',
+    a: 'Sie oder Ihr Team, mit der Shopify-App auf dem Handy oder am Rechner.',
+  },
+  {
+    q: 'Warum Shopify, wenn ich gar nicht online verkaufe?',
+    a: 'Shopify ist hier Ihre Fahrzeugverwaltung: Es gibt eine App fürs Handy, und Sie müssen keinen Server warten und keine Plugins aktualisieren. Eine Website ohne Verwaltung kann im Monat weniger kosten, dann ändern Sie den Bestand aber nicht so einfach selbst.',
+  },
+  {
+    q: 'Was kostet das?',
+    a: 'Das hängt davon ab, wie groß Ihr Bestand ist und was die Seite können soll. Den Preis bekommen Sie schriftlich, bevor etwas beginnt. Dazu kommt die monatliche Gebühr für Shopify, die Sie direkt an Shopify zahlen.',
+  },
+  {
+    q: 'Können wir uns persönlich treffen?',
+    a: 'Ich sitze in Bad Bentheim und arbeite meist per Videocall und E-Mail, auf Deutsch, Englisch oder Ukrainisch. In der Grafschaft Bentheim und im Emsland ist ein Treffen bei Ihnen nach Absprache möglich.',
+  },
+];
+
+const site = Astro.site!;
+const pageUrl = new URL(`/de${path}`, site).toString();
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${pageUrl}#service`,
+      name: 'Website für Autohändler',
+      description,
+      url: pageUrl,
+      serviceType: 'Web development',
+      areaServed: { '@type': 'Country', name: 'Deutschland' },
+      provider: BUSINESS,
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: faq.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Kiril Karatitsyn', item: new URL('/de', site).toString() },
+        { '@type': 'ListItem', position: 2, name: t.header.services, item: new URL('/de/services', site).toString() },
+        { '@type': 'ListItem', position: 3, name: 'Website für Autohändler', item: pageUrl },
+      ],
+    },
+  ],
+};
+
+const wrap = 'mx-auto max-w-[1200px] px-5 md:px-10';
+const h2 = 'font-head text-[30px] font-bold leading-[1.08] tracking-[-0.02em] md:text-[46px]';
+const prose = 'mt-5 max-w-[640px] text-lg leading-relaxed text-[#3d4152]';
+const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16px] text-ink placeholder:text-[#8a8fa3] focus:outline-none focus:ring-2 focus:ring-white/70';
+const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px] font-semibold';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  locale={locale}
+  alternates={['de']}
+  switchLinks={{ en: localizePath('en', '/services'), uk: localizePath('uk', '/services') }}
+  structuredData={structuredData}
+>
+  <main class="pt-[104px] md:pt-[140px]">
+    <header class={wrap}>
+      <h1 class="max-w-[1000px] break-words font-head text-[30px] font-bold leading-[1.08] tracking-[-0.025em] min-[360px]:text-[35px] min-[420px]:text-[40px] md:text-[68px] md:leading-[1.04]">
+        Website für Autohändler: Fahrzeuge selbst vom Handy einstellen
+      </h1>
+      <div class="mt-6 flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p class="max-w-[620px] text-lg leading-relaxed text-[#3d4152] md:text-xl">
+            Foto machen, Preis eintragen, veröffentlichen: Das Fahrzeug steht auf Ihrer eigenen Seite, mit Anruf und WhatsApp
+            direkt daneben. Ich baue sie mit Shopify, in Ihrem Konto.
+          </p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a href="#contact" class={`${pill} bg-blue-deep text-white hover:bg-blue-dark`}>Seite für meinen Bestand anfragen</a>
+            <a href="#ausprobieren" class={`${pill} bg-white text-ink hover:bg-ink hover:text-white`}>Erst ausprobieren</a>
+          </div>
+          <p class="mt-3 text-[15px] text-mute">Die Anfrage ist kostenlos und unverbindlich. Antwort innerhalb von zwei Werktagen.</p>
+        </div>
+        <TopRated locale={locale} class="shrink-0" />
+      </div>
+    </header>
+
+    <section id="ausprobieren" class={`${wrap} mt-12 scroll-mt-24 md:mt-16`} aria-labelledby="demo-title">
+      <h2 id="demo-title" class="font-head text-[22px] font-bold md:text-[28px]">Stellen Sie hier ein Fahrzeug ein</h2>
+      <p class="mb-5 mt-2 max-w-[640px] text-[16px] text-mute">
+        Eine Vorführung auf dieser Seite: Nichts wird gespeichert oder verschickt. Die echte Eingabe läuft in der Shopify-App.
+      </p>
+      <DealerDemo />
+      <p class="mt-3 text-[13px] text-mute">Beispielfotos von Unsplash, keine echten Angebote.</p>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Zusätzlich zu mobile.de und Kleinanzeigen</h2>
+      <p class={prose}>
+        Gesucht wird auf den Börsen, und dort bleiben Ihre Anzeigen. Auf Ihrer eigenen Website steht dagegen nur Ihr Bestand,
+        unter Ihrem Namen: kein Angebot eines anderen Händlers daneben.
+      </p>
+      <p class={prose}>
+        Die Adresse passt auf das Hofschild, die Visitenkarte, ins Google-Unternehmensprofil und in jede WhatsApp-Antwort.
+      </p>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Was auf jeder Fahrzeugseite steht</h2>
+      <dl class="mt-8 rounded-[28px] bg-white px-6 md:px-10">
+        {
+          sheet.map((row) => (
+            <div class="grid gap-1 border-b border-line py-5 last:border-0 md:grid-cols-[260px_1fr] md:gap-8 md:py-6">
+              <dt class="font-head text-lg font-bold md:text-xl">{row.term}</dt>
+              <dd class="max-w-[680px] text-[17px] leading-relaxed text-[#3d4152]">{row.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Was dabei ist und was nicht</h2>
+      <div class="mt-8 grid gap-5 md:grid-cols-2">
+        <div class="rounded-[28px] bg-white p-6 md:p-9">
+          <h3 class="font-head text-xl font-bold md:text-2xl">Serienausstattung</h3>
+          <ul class="mt-5 grid gap-3">
+            {
+              included.map((item) => (
+                <li class="flex gap-3 text-[17px] leading-snug">
+                  <span class="mt-[3px] shrink-0 font-bold text-blue-deep" aria-hidden="true">✓</span>
+                  {item}
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+        <div class="rounded-[28px] border border-line p-6 md:p-9">
+          <h3 class="font-head text-xl font-bold md:text-2xl">Nicht dabei</h3>
+          <ul class="mt-5 grid gap-3">
+            {
+              excluded.map((item) => (
+                <li class="flex gap-3 text-[17px] leading-snug text-[#3d4152]">
+                  <span class="mt-[3px] shrink-0 text-mute" aria-hidden="true">–</span>
+                  {item}
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Konto und Fahrzeugdaten gehören Ihnen</h2>
+      <p class={prose}>
+        Die Website läuft in Ihrem eigenen Shopify-Konto, das Design liegt dort. Endet unsere Zusammenarbeit, bleiben Konto
+        und Fahrzeugdaten bei Ihnen.
+      </p>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>So läuft es ab</h2>
+      <ol class="mt-8 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          steps.map((step, i) => (
+            <li class="border-t-2 border-ink pt-4">
+              <h3 class="font-head text-lg font-bold leading-snug">
+                {i + 1}. {step.title}
+              </h3>
+              <p class="mt-2 text-[16px] leading-relaxed text-[#3d4152]">{step.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Was Sie über mich prüfen können</h2>
+      <p class={prose}>
+        Eine Händlerseite habe ich noch nicht veröffentlicht, das sage ich lieber gleich. Was Sie prüfen können: Ich arbeite
+        seit über vier Jahren mit Shopify, habe mehr als 35 Shops ausgeliefert und 100 % Job Success auf über 50
+        Upwork-Projekten. Ich arbeite allein: Wer mit Ihnen spricht, baut auch die Seite.
+      </p>
+      <div class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+        <TopRated locale={locale} />
+        <a href="/de/projects" class="font-semibold text-blue-deep underline underline-offset-4">Meine Projekte ansehen</a>
+      </div>
+    </section>
+
+    <section class={`${wrap} mt-24 md:mt-32`}>
+      <h2 class={h2}>Häufige Fragen</h2>
+      <div class="mt-8 grid max-w-[860px] gap-3">
+        {
+          faq.map((item) => (
+            <details class="group rounded-3xl bg-white">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-5 p-5 font-head text-lg font-bold leading-snug md:p-6 md:text-xl [&::-webkit-details-marker]:hidden">
+                {item.q}
+                <span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-bg text-2xl font-normal text-blue-deep transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <p class="px-5 pb-5 text-[17px] leading-relaxed text-[#3d4152] md:px-6 md:pb-6">{item.a}</p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+
+  <!-- The page's own enquiry form: same handler and spam protection as the site's (api/contact.js, scripts/contact-form.ts),
+       with a dealer's questions. -->
+  <section id="contact" class="mx-auto mt-24 max-w-[1440px] scroll-mt-24 px-5 md:mt-32 md:px-10">
+    <div class="on-blue rounded-[28px] bg-blue px-6 py-10 text-white md:px-16 md:py-16">
+      <h2 class="max-w-[820px] font-head text-[34px] font-bold leading-[1.02] tracking-[-0.025em] md:text-[64px]">Zeigen Sie mir Ihren Bestand</h2>
+      <p class="mt-5 max-w-[620px] text-lg leading-relaxed text-white/90">
+        Ein Link zu Ihren Anzeigen hilft. Sie bekommen innerhalb von zwei Werktagen eine Antwort, kostenlos und unverbindlich.
+      </p>
+      <form data-contact-form action="/api/contact" method="post" class="mt-8 grid max-w-[720px] gap-5 md:grid-cols-2">
+        <label class="text-[15px] font-medium">{f.email}<input type="email" name="email" required autocomplete="email" class={input} /></label>
+        <label class="text-[15px] font-medium">{f.name}<input type="text" name="name" autocomplete="name" class={input} /></label>
+        <label class="text-[15px] font-medium md:col-span-2">Link zu Ihren Anzeigen oder Ihrer Website (optional)<input type="text" name="shop" inputmode="url" placeholder="https://" class={input} /></label>
+        <label class="text-[15px] font-medium md:col-span-2">{f.message}<textarea name="message" rows="4" required placeholder="Wie viele Fahrzeuge haben Sie meist da? Was fehlt Ihnen heute?" class={`${input} resize-y`}></textarea></label>
+        <label class="text-[15px] font-medium">{f.source}
+          <select name="source" class={`${input} cursor-pointer`}>
+            <option value="">{f.sourcePick}</option>
+            {['Brief', 'Persönlicher Besuch', 'Google', 'Empfehlung', 'Andere'].map((item) => <option value={item}>{item}</option>)}
+          </select>
+        </label>
+        <!-- Only bots fill this in. -->
+        <label class="cf-trap" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        <input type="hidden" name="topic" value="project" />
+        <input type="hidden" name="lang" value={locale} />
+        <input type="hidden" name="page" value="" />
+        <input type="hidden" name="utm" value="" />
+        <input type="hidden" name="ref" value="" />
+        <input type="hidden" name="land" value="" />
+        <div class="flex flex-col items-start gap-4 md:col-span-2 md:flex-row md:items-center md:gap-6">
+          <button type="submit" data-label="Anfrage senden" data-sending={f.sending} class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-blue-deep transition-opacity disabled:opacity-60">Anfrage senden</button>
+          <p class="text-[14px] leading-snug text-white/80">{f.privacy} <a href="/de/datenschutz" class="underline underline-offset-2 hover:text-white">{f.privacyLink}</a>.</p>
+        </div>
+        <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium md:col-span-2" hidden></p>
+        <p data-form-sent hidden>{f.sent}</p>
+        <p data-form-failed hidden>{f.failed}</p>
+      </form>
+      <p class="mt-8 max-w-[720px] border-t border-white/25 pt-6 text-[16px] leading-relaxed text-white/90">
+        Lieber sprechen? <a href={`tel:${PHONE.replace(/ /g, '')}`} class="whitespace-nowrap underline underline-offset-4">{PHONE}</a>,
+        <a href={`mailto:${EMAIL}`} class="underline underline-offset-4 [overflow-wrap:anywhere]">{EMAIL}</a> oder
+        <CalButton class="underline underline-offset-4">ein Gespräch buchen</CalButton>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import '../../scripts/contact-form';
+</script>

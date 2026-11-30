@@ -1,0 +1,269 @@
+---
+// The try-it stand of the dealer page (pages/de/website-fuer-autohaendler.astro): the visitor enters a vehicle the way
+// a dealer would on the phone, and it appears on a small copy of a dealer website, with type filters and a sold mark.
+// Nothing is stored or sent; a chosen photo stays in the browser (object URL). German only, like the page.
+// Example photos from Unsplash (free license), cropped, in public/source/autohaendler.
+const TYPES = [
+  { id: 'pkw', label: 'PKW', name: 'Kombi, Diesel' },
+  { id: 'transporter', label: 'Transporter', name: 'Kastenwagen, lang' },
+  { id: 'lkw', label: 'LKW', name: 'Sattelzug mit Koffer' },
+  { id: 'anhaenger', label: 'Anhänger', name: 'Anhänger mit Plane' },
+] as const;
+
+// What the website shows before the visitor adds anything. No prices: examples, not offers.
+const STOCK = [
+  { type: 'transporter', name: 'Kastenwagen, lang', facts: 'EZ 03/2020 · 142.000 km' },
+  { type: 'pkw', name: 'Kombi, Benzin', facts: 'EZ 09/2019 · 76.000 km' },
+  { type: 'lkw', name: 'Sattelzug mit Koffer', facts: 'EZ 02/2018 · 412.000 km' },
+  { type: 'anhaenger', name: 'Anhänger mit Plane', facts: 'EZ 06/2022 · 1.300 kg zGG' },
+] as const;
+const photoOf = (type: string) => `/source/autohaendler/${type}.webp`;
+---
+
+<div class="demo" data-demo>
+  <form class="phone-card" data-demo-form novalidate aria-labelledby="demo-form-title">
+    <span class="island" aria-hidden="true"></span>
+    <h3 id="demo-form-title" class="title">Fahrzeug anlegen</h3>
+
+    <fieldset class="types">
+      <legend class="sr-only">Fahrzeugart</legend>
+      {
+        TYPES.map((type, i) => (
+          <label>
+            <input type="radio" name="type" value={type.id} data-name={type.name} checked={i === 0} class="sr-only" />
+            <span>{type.label}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+
+    <label class="photo">
+      <input type="file" accept="image/*" name="photo" class="sr-only" />
+      <img alt="" hidden data-demo-preview />
+      <span data-demo-photo-label>Foto aufnehmen oder wählen</span>
+      <small>Das Bild bleibt auf Ihrem Gerät.</small>
+    </label>
+
+    <label class="field">Bezeichnung<input type="text" name="name" value={TYPES[0].name} maxlength="40" autocomplete="off" /></label>
+    <label class="field">Preis in €<input type="text" name="price" inputmode="numeric" maxlength="9" placeholder="leer = Preis auf Anfrage" autocomplete="off" /></label>
+    <div class="pair">
+      <label class="field">Erstzulassung<input type="text" name="ez" value="05/2021" maxlength="7" autocomplete="off" /></label>
+      <label class="field"><span data-demo-amount-label>Kilometerstand</span><input type="text" name="amount" inputmode="numeric" value="98000" maxlength="7" autocomplete="off" /></label>
+    </div>
+
+    <button type="submit" class="publish" disabled>Veröffentlichen</button>
+    <p class="said" role="status" aria-live="polite" data-demo-said></p>
+  </form>
+
+  <div class="site">
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Ihre Website</span></div>
+    <div class="page">
+      <div class="head">
+        <h3 class="title">Unser Fahrzeugbestand</h3>
+        <div class="filters" role="group" aria-label="Nach Fahrzeugart filtern">
+          <button type="button" data-filter="alle" aria-pressed="true">Alle <b>{STOCK.length}</b></button>
+          {
+            TYPES.map((type) => (
+              <button type="button" data-filter={type.id} aria-pressed="false">
+                {type.label} <b>{STOCK.filter((car) => car.type === type.id).length}</b>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+      <ul class="stock" data-demo-stock>
+        {
+          STOCK.map((car) => (
+            <li class="car" data-type={car.type}>
+              <div class="pic">
+                <img src={photoOf(car.type)} alt={car.name} width="720" height="450" loading="lazy" decoding="async" />
+                <span class="sold" aria-hidden="true">Verkauft</span>
+              </div>
+              <p class="sign">Preis auf Anfrage</p>
+              <div class="info">
+                <h4>{car.name}</h4>
+                <p class="facts">{car.facts}</p>
+                <p class="contact" aria-hidden="true"><span>Anrufen</span><span>WhatsApp</span></p>
+                <button type="button" class="mark" aria-pressed="false">Als verkauft markieren</button>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="empty" data-demo-empty hidden>Noch kein Fahrzeug dieser Art. Legen Sie eins an.</p>
+    </div>
+  </div>
+
+  <template data-demo-card>
+    <li class="car is-new">
+      <div class="pic">
+        <img alt="" width="720" height="450" />
+        <span class="sold" aria-hidden="true">Verkauft</span>
+      </div>
+      <p class="sign"></p>
+      <div class="info">
+        <h4></h4>
+        <p class="facts"></p>
+        <p class="contact" aria-hidden="true"><span>Anrufen</span><span>WhatsApp</span></p>
+        <button type="button" class="mark" aria-pressed="false">Als verkauft markieren</button>
+      </div>
+    </li>
+  </template>
+</div>
+
+<style is:global>
+  /* One namespace (.demo), global so that cards cloned from the template look like the ones built with the page. */
+  .demo { display: grid; gap: 20px; border-radius: 28px; background: #23262f; padding: 16px; }
+  @media (min-width: 900px) { .demo { grid-template-columns: 340px minmax(0, 1fr); align-items: start; gap: 28px; padding: 32px; } }
+
+  .demo .phone-card { position: relative; width: 100%; max-width: 360px; justify-self: center; border: 8px solid #0b0c10; border-radius: 38px; background: #f7f7f9; padding: 40px 16px 14px; }
+  .demo .island { position: absolute; left: 50%; top: 10px; width: 86px; height: 22px; transform: translateX(-50%); border-radius: 99px; background: #0b0c10; }
+  .demo .title { font-size: 19px; font-weight: 700; line-height: 1.2; }
+  .demo .types { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 12px; }
+  .demo .types label span { display: block; cursor: pointer; border-radius: 10px; background: #e6e8f0; padding: 8px 4px; text-align: center; font-size: 14px; font-weight: 500; }
+  .demo .types input:checked + span { background: #0e1018; color: #fff; }
+  .demo .types input:focus-visible + span, .demo .photo:focus-within { outline: 2px solid #3072d8; outline-offset: 2px; }
+  .demo .photo { display: flex; min-height: 84px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 2px; margin-top: 10px; border: 1.5px dashed #9aa1b8; border-radius: 12px; padding: 8px; text-align: center; font-size: 15px; font-weight: 700; color: #3072d8; }
+  .demo .photo img { max-height: 110px; width: 100%; border-radius: 8px; object-fit: cover; }
+  .demo .photo small { font-size: 12px; font-weight: 400; color: #5a5f73; }
+  .demo .field { display: block; min-width: 0; margin-top: 9px; font-size: 13px; font-weight: 500; color: #5a5f73; }
+  .demo .field input { display: block; width: 100%; margin-top: 3px; border: 1px solid #d3d7e6; border-radius: 10px; background: #fff; padding: 8px 10px; font-size: 16px; color: #0e1018; }
+  .demo .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: end; }
+  .demo .publish { width: 100%; margin-top: 14px; border-radius: 99px; background: #3072d8; padding: 13px; font-size: 16px; font-weight: 700; color: #fff; }
+  .demo .publish:hover { background: #213554; }
+  .demo .publish:disabled { opacity: 0.5; }
+  .demo .said { min-height: 20px; margin-top: 8px; text-align: center; font-size: 13px; color: #1d2030; }
+
+  .demo .site { min-width: 0; overflow: hidden; border-radius: 18px; background: #fff; }
+  .demo .bar { display: flex; align-items: center; gap: 6px; background: #e6e8f0; padding: 9px 14px; }
+  .demo .bar i { width: 10px; height: 10px; border-radius: 50%; background: #b9bed0; }
+  .demo .bar span { margin-left: 8px; flex: 1; border-radius: 8px; background: #fff; padding: 3px 12px; font-size: 13px; color: #5a5f73; }
+  .demo .page { padding: 16px; }
+  .demo .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .demo .filters button { border: 1px solid #d3d7e6; border-radius: 99px; padding: 6px 12px; font-size: 13px; font-weight: 500; }
+  .demo .filters button b { font-weight: 400; opacity: 0.6; }
+  .demo .filters button[aria-pressed='true'] { border-color: #0e1018; background: #0e1018; color: #fff; }
+  .demo .stock { display: grid; gap: 14px; margin-top: 16px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+  .demo .car { position: relative; min-width: 0; overflow: hidden; border: 1px solid #d3d7e6; border-radius: 14px; background: #fff; }
+  .demo .car[hidden] { display: none; }
+  .demo .pic { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #edeff6; }
+  .demo .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  /* The price sheet behind the windshield. */
+  .demo .sign { position: relative; width: fit-content; max-width: calc(100% - 20px); margin: -18px 0 0 10px; transform: rotate(-2deg); border-radius: 4px; background: #ffd84a; padding: 6px 12px 5px; font: 700 18px/1.2 'e-UkraineHead', 'Onest', sans-serif; box-shadow: 0 4px 10px rgba(14, 16, 24, 0.18); overflow-wrap: anywhere; }
+  .demo .info { padding: 10px 12px 12px; }
+  .demo .info h4 { font-size: 15px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+  .demo .facts { margin-top: 2px; font-size: 13px; color: #5a5f73; }
+  .demo .contact { display: flex; gap: 6px; margin-top: 10px; }
+  .demo .contact span { flex: 1; border-radius: 8px; background: #e6e8f0; padding: 7px 4px; text-align: center; font-size: 13px; font-weight: 700; }
+  .demo .mark { width: 100%; margin-top: 6px; border: 1px dashed #9aa1b8; border-radius: 8px; padding: 6px; font-size: 12px; color: #5a5f73; }
+  .demo .mark[aria-pressed='true'] { border-style: solid; border-color: #c8281e; color: #c8281e; }
+  .demo .mark[aria-pressed='true']::before { content: '✓ ' / ''; }
+  .demo .sold { position: absolute; left: 50%; top: 50%; display: none; transform: translate(-50%, -50%) rotate(-12deg); border: 3px solid #fff; border-radius: 6px; background: #c8281e; padding: 6px 18px; font: 700 20px/1 'e-UkraineHead', 'Onest', sans-serif; color: #fff; }
+  .demo .car.is-sold .sold { display: block; }
+  .demo .car.is-sold .contact, .demo .car.is-sold .sign { opacity: 0.35; }
+  .demo .empty { margin-top: 16px; font-size: 14px; color: #5a5f73; }
+  .motion .demo .car.is-new { animation: demo-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  @keyframes demo-in { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+</style>
+
+<script>
+  for (const demo of document.querySelectorAll<HTMLElement>('[data-demo]')) {
+    const $ = <T extends Element = HTMLElement>(selector: string) => demo.querySelector<T>(selector)!;
+    const form = $<HTMLFormElement>('[data-demo-form]');
+    const field = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
+    const types = [...form.querySelectorAll<HTMLInputElement>('input[name="type"]')];
+    const button = $<HTMLButtonElement>('.publish');
+    const said = $('[data-demo-said]');
+    const stock = $('[data-demo-stock]');
+    const empty = $('[data-demo-empty]');
+    const preview = $<HTMLImageElement>('[data-demo-preview]');
+    const photoLabel = $('[data-demo-photo-label]');
+    const card = $<HTMLTemplateElement>('[data-demo-card]');
+    const filters = [...demo.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+    const added: HTMLElement[] = [];
+    let photo = '';
+    let filter = 'alle';
+    let nameTouched = false;
+
+    const type = () => types.find((item) => item.checked)!;
+    const digits = (value: string) => value.replace(/\D/g, '');
+    const number = (value: string) => Number(value).toLocaleString('de-DE');
+
+    const render = () => {
+      const cars = [...stock.querySelectorAll<HTMLElement>('.car')];
+      for (const car of cars) car.hidden = filter !== 'alle' && car.dataset.type !== filter;
+      for (const item of filters) {
+        const id = item.dataset.filter!;
+        item.setAttribute('aria-pressed', String(id === filter));
+        item.querySelector('b')!.textContent = String(cars.filter((car) => id === 'alle' || car.dataset.type === id).length);
+      }
+      empty.hidden = cars.some((car) => !car.hidden);
+    };
+
+    for (const item of types) {
+      item.addEventListener('change', () => {
+        if (!nameTouched) field('name').value = item.dataset.name!;
+        const trailer = item.value === 'anhaenger';
+        $('[data-demo-amount-label]').textContent = trailer ? 'zGG in kg' : 'Kilometerstand';
+        field('amount').value = trailer ? '1300' : '98000';
+      });
+    }
+    field('name').addEventListener('input', () => (nameTouched = true));
+
+    field('photo').addEventListener('change', () => {
+      const file = field('photo').files?.[0];
+      if (!file) return;
+      photo = URL.createObjectURL(file);
+      preview.src = photo;
+      preview.hidden = false;
+      photoLabel.textContent = 'Anderes Foto wählen';
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const kind = type().value;
+      const car = card.content.firstElementChild!.cloneNode(true) as HTMLElement;
+      const name = field('name').value.trim() || type().dataset.name!;
+      const price = digits(field('price').value);
+      const amount = digits(field('amount').value);
+      const ez = field('ez').value.trim();
+      car.dataset.type = kind;
+      car.querySelector('h4')!.textContent = name;
+      car.querySelector('.sign')!.textContent = price ? `${number(price)} €` : 'Preis auf Anfrage';
+      car.querySelector('.facts')!.textContent = [ez && `EZ ${ez}`, amount && `${number(amount)} ${kind === 'anhaenger' ? 'kg zGG' : 'km'}`].filter(Boolean).join(' · ');
+      const image = car.querySelector('img')!;
+      // Without a photo of their own, the example photo of that type stands in.
+      image.src = photo || `/source/autohaendler/${kind}.webp`;
+      image.alt = name;
+      stock.prepend(car);
+      added.unshift(car);
+      // The newest few stay; the stand is not a place to build up a whole lot.
+      while (added.length > 4) added.pop()!.remove();
+      filter = 'alle';
+      render();
+      said.textContent = `„${name}“ steht jetzt auf der Website.`;
+      // On a phone the website sits below the form: bring the new vehicle into view.
+      const box = car.getBoundingClientRect();
+      if (box.top > innerHeight - 120 || box.bottom < 120) {
+        car.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+    });
+
+    for (const item of filters) {
+      item.addEventListener('click', () => {
+        filter = item.dataset.filter!;
+        render();
+      });
+    }
+
+    stock.addEventListener('click', (event) => {
+      const mark = (event.target as Element).closest<HTMLButtonElement>('.mark');
+      if (!mark) return;
+      const sold = mark.closest('.car')!.classList.toggle('is-sold');
+      mark.setAttribute('aria-pressed', String(sold));
+    });
+
+    button.disabled = false;
+    render();
+  }
+</script>
