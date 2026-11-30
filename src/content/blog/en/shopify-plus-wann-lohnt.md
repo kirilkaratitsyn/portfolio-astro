@@ -5,7 +5,7 @@ title: "Shopify Plus: what the plan really unlocks and when you do not need it"
 seoTitle: "Shopify Plus plan: features, benefits and when it is worth it"
 date: 14 November 2026
 readingTime: 7 min
-excerpt: "What is Shopify Plus? The plan for high-volume merchants. Shopify Plus features compared with Basic, Grow and Advanced, and when Plus is worth it."
+excerpt: "What is the Shopify Plus plan? What it adds to Basic, Grow and Advanced: checkout apps, B2B extras, more stores. And when you can skip it."
 image: /og/projects/orska-rituals.jpg
 topic: build
 tags:
