@@ -139,6 +139,6 @@ Shop-Check працює тільки з публічно видимими дан
 
 Надішліть мені адресу вашого магазину для [безкоштовного Shop-Check](#contact): я подивлюся сторінки, з яких заходять відвідувачі, і скажу, де шлях до покупки гальмує. Регулярний догляд і зміни в магазині входять у [супровід Shopify](/uk/services/shopify-betreuung).
 
-**Читати далі:** [Покинуті чекаути в Shopify](/uk/blog/shopify-abgebrochene-checkouts) · [Cookie-банер і політика конфіденційності в Shopify](/uk/blog/shopify-cookie-banner-datenschutz) · [Повільний магазин Shopify?](/uk/blog/slow-shopify-store)
+**Читати далі:** [Покинуті чекаути в Shopify](/uk/blog/shopify-abgebrochene-checkouts) · [Cookie-банер і політика конфіденційності в Shopify](/uk/blog/shopify-cookie-banner-datenschutz) · [Повільний магазин Shopify?](/uk/blog/slow-shopify-store) · [Меню і навігація Shopify](/uk/blog/shopify-menue-navigation)
 
 *[Kiril Karatitsyn](/uk/about), розробник Shopify у Німеччині*

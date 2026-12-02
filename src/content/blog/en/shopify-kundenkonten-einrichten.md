@@ -139,6 +139,6 @@ I do not have a documented legacy upgrade in my portfolio. What I can show from 
 
 Send me your store address for the [free Shop-Check](#contact): I look at whether the sign-in is easy to find in the header, which version of customer accounts is running and whether the account and order status page match your store. Setup, upgrade and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung).
 
-**Read next:** [Shopify returns](/blog/shopify-retouren-ruecksendungen) · [Customising the Shopify checkout](/blog/shopify-checkout-anpassen) · [Shopify newsletter setup](/blog/shopify-newsletter-double-opt-in)
+**Read next:** [Shopify returns](/blog/shopify-retouren-ruecksendungen) · [Customising the Shopify checkout](/blog/shopify-checkout-anpassen) · [Shopify newsletter setup](/blog/shopify-newsletter-double-opt-in) · [Shopify menus and navigation](/blog/shopify-menue-navigation)
 
 *[Kiril Karatitsyn](/about), Shopify developer in Germany*

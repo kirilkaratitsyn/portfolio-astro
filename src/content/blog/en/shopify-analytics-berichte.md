@@ -139,6 +139,6 @@ The Shop-Check only uses publicly visible data. I do not see your analytics in i
 
 Send me your store address for the [free Shop-Check](#contact): I look at the pages where visitors enter and tell you where the path to purchase gets stuck. Regular care and changes to the store fit [Shopify support and maintenance](/services/shopify-betreuung).
 
-**Read next:** [Shopify abandoned checkouts](/blog/shopify-abgebrochene-checkouts) · [Shopify cookie banner and privacy](/blog/shopify-cookie-banner-datenschutz) · [Slow Shopify store?](/blog/slow-shopify-store)
+**Read next:** [Shopify abandoned checkouts](/blog/shopify-abgebrochene-checkouts) · [Shopify cookie banner and privacy](/blog/shopify-cookie-banner-datenschutz) · [Slow Shopify store?](/blog/slow-shopify-store) · [Shopify menus and navigation](/blog/shopify-menue-navigation)
 
 *[Kiril Karatitsyn](/about), Shopify developer in Germany*
