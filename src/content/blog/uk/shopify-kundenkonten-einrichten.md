@@ -139,6 +139,6 @@ tags:
 
 Надішліть мені адресу вашого магазину для [безкоштовного Shop-Check](#contact): я подивлюся, чи легко знайти вхід у шапці, яка версія акаунтів працює і чи відповідають акаунт і сторінка статусу замовлення вашому магазину. Налаштування, перехід і подальший супровід входять у [супровід Shopify](/uk/services/shopify-betreuung).
 
-**Читати далі:** [Повернення в Shopify](/uk/blog/shopify-retouren-ruecksendungen) · [Налаштування чекауту Shopify](/uk/blog/shopify-checkout-anpassen) · [Розсилка в Shopify](/uk/blog/shopify-newsletter-double-opt-in) · [Меню і навігація Shopify](/uk/blog/shopify-menue-navigation)
+**Читати далі:** [Повернення в Shopify](/uk/blog/shopify-retouren-ruecksendungen) · [Налаштування чекауту Shopify](/uk/blog/shopify-checkout-anpassen) · [Розсилка в Shopify](/uk/blog/shopify-newsletter-double-opt-in) · [Меню і навігація Shopify](/uk/blog/shopify-menue-navigation) · [Акаунти співробітників і права в Shopify](/uk/blog/shopify-mitarbeiterkonten-berechtigungen)
 
 *[Kiril Karatitsyn](/uk/about), розробник Shopify у Німеччині*

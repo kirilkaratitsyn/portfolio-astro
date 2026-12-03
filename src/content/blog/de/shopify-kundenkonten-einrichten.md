@@ -139,6 +139,6 @@ Einen dokumentierten Umstieg von Legacy-Konten habe ich nicht in meinem Portfoli
 
 Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact): Ich sehe mir an, ob der Login im Header zu finden ist, welche Version der Kundenkonten läuft und ob Konto und Bestellstatus-Seite zu Ihrem Shop passen. Einrichtung, Umstieg und laufende Pflege passen zur [Shopify Betreuung](/de/services/shopify-betreuung).
 
-**Weiterlesen:** [Shopify Retouren einrichten](/de/blog/shopify-retouren-ruecksendungen) · [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen) · [Shopify Newsletter einrichten](/de/blog/shopify-newsletter-double-opt-in) · [Shopify Menü und Navigation](/de/blog/shopify-menue-navigation)
+**Weiterlesen:** [Shopify Retouren einrichten](/de/blog/shopify-retouren-ruecksendungen) · [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen) · [Shopify Newsletter einrichten](/de/blog/shopify-newsletter-double-opt-in) · [Shopify Menü und Navigation](/de/blog/shopify-menue-navigation) · [Shopify Mitarbeiterkonten und Berechtigungen](/de/blog/shopify-mitarbeiterkonten-berechtigungen)
 
 *[Kiril Karatitsyn](/de/about), Shopify-Entwickler in Deutschland*

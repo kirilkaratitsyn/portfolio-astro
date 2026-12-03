@@ -139,6 +139,6 @@ Der Shop-Check läuft nur über öffentlich sichtbare Daten. Ihre Analytics sehe
 
 Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact): Ich sehe mir die Seiten an, auf denen Besucher einsteigen, und sage Ihnen, wo der Weg zum Kauf hakt. Regelmäßige Pflege und Änderungen am Shop passen zur [Shopify Betreuung](/de/services/shopify-betreuung).
 
-**Weiterlesen:** [Shopify abgebrochene Checkouts](/de/blog/shopify-abgebrochene-checkouts) · [Shopify Cookie-Banner und Datenschutz](/de/blog/shopify-cookie-banner-datenschutz) · [Shopify-Shop langsam?](/de/blog/slow-shopify-store) · [Shopify Menü und Navigation](/de/blog/shopify-menue-navigation)
+**Weiterlesen:** [Shopify abgebrochene Checkouts](/de/blog/shopify-abgebrochene-checkouts) · [Shopify Cookie-Banner und Datenschutz](/de/blog/shopify-cookie-banner-datenschutz) · [Shopify-Shop langsam?](/de/blog/slow-shopify-store) · [Shopify Menü und Navigation](/de/blog/shopify-menue-navigation) · [Shopify Mitarbeiterkonten und Berechtigungen](/de/blog/shopify-mitarbeiterkonten-berechtigungen)
 
 *[Kiril Karatitsyn](/de/about), Shopify-Entwickler in Deutschland*
