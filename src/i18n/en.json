@@ -296,6 +296,8 @@
         "Recommendation",
         "Other"
       ],
+      "callback": "Yes, call me to discuss the store check",
+      "phone": "Phone number for the call",
       "send": "Send",
       "sending": "Sending…",
       "sent": "Thank you! Your message has arrived. You will hear from me within two working days.",

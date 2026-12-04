@@ -13,7 +13,7 @@ import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
 const TO = process.env.CONTACT_TO || 'kiril@karatitsyn.com';
 const FROM = process.env.CONTACT_FROM || 'karatitsyn.com <website@updates.karatitsyn.com>';
-const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, source: 60, page: 300, utm: 300, ref: 200, land: 300, lang: 5 };
+const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, source: 60, callback: 5, phone: 40, page: 300, utm: 300, ref: 200, land: 300, lang: 5 };
 
 /** What a visitor sees when the form was sent without scripts (a plain HTML post). */
 const PAGES = {
@@ -37,6 +37,8 @@ const RATE = { max: 5, window: 15 * 60 * 1000 };
 const sends = new Map();
 
 const clean = (value, max) => String(value ?? '').replace(/\r/g, '').trim().slice(0, max);
+/** A phone number as people type it: digits with +, spaces, brackets, dots, slashes or dashes. */
+const isPhone = (value) => /^\+?[\d\s()./-]{6,40}$/.test(value) && (value.match(/\d/g) || []).length >= 6;
 const isEmail = (value) => /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(value);
 const escape = (value) => value.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
@@ -164,6 +166,9 @@ export default {
     const spam = spamReason(field, data);
     if (spam) return drop(request, spam, lang);
     if (!isEmail(field.email) || (!field.message && !field.shop)) return answer(request, 422, false, lang, field.page);
+    // A call only when the box is ticked, and then a number is needed; without the box a number is not passed on.
+    const callback = Boolean(field.callback);
+    if (callback && !isPhone(field.phone)) return answer(request, 422, false, lang, field.page);
     if (!process.env.RESEND_API_KEY) return answer(request, 503, false, lang, field.page);
 
     const token = verify(data.t);
@@ -197,6 +202,7 @@ export default {
       `E-Mail: ${field.email}`,
       `Shop: ${field.shop || '–'}`,
       `Gefunden über: ${field.source || '–'}`,
+      callback ? `Rückruf: ja, Telefon: ${field.phone}` : 'Rückruf: nein',
       '',
       field.message || '–',
       '',

@@ -50,6 +50,13 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
             {f.sources.map((item) => <option value={item}>{item}</option>)}
           </select>
         </label>
+        <!-- A call only on request: the box is off by default, and the phone field (shown once it is ticked) is required
+             only then. Without scripts the field stays visible and optional; the server checks the pair again. -->
+        <label class="flex cursor-pointer items-start gap-3 text-[15px] font-medium md:col-span-2">
+          <input type="checkbox" name="callback" value="ja" data-callback class="mt-0.5 size-5 shrink-0 cursor-pointer accent-white" />
+          <span>{f.callback}</span>
+        </label>
+        <label data-phone class="text-[15px] font-medium">{f.phone}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+49" class={input} /></label>
         <!-- Only bots fill this in. -->
         <label class="cf-trap" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
         <input type="hidden" name="lang" value={locale} />

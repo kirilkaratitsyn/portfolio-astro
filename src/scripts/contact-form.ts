@@ -30,6 +30,21 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
     status.textContent = form.querySelector(selector)!.textContent;
     status.hidden = false;
   };
+  // "Call me back": the phone field shows, and is required, only while the box is ticked (forms without it skip this).
+  const callback = form.querySelector<HTMLInputElement>('[data-callback]');
+  const phoneLabel = form.querySelector<HTMLElement>('[data-phone]');
+  const phone = phoneLabel?.querySelector<HTMLInputElement>('input');
+  const syncPhone = () => {
+    if (!callback || !phoneLabel || !phone) return;
+    phoneLabel.hidden = !callback.checked;
+    phone.required = callback.checked;
+  };
+  syncPhone();
+  callback?.addEventListener('change', () => {
+    syncPhone();
+    if (callback.checked) phone?.focus();
+  });
+  form.addEventListener('reset', () => setTimeout(syncPhone));
   const hidden = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
   hidden('page').value = location.pathname;
   // Filled when the form is sent, so a consent given meanwhile still counts (lib/source.ts).
