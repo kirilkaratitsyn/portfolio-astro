@@ -1,5 +1,6 @@
 ---
 publishedAt: 2026-10-23
+updatedAt: 2026-12-05
 title: "Shopify Zahlungsarten in Deutschland: Shopify Payments, PayPal, Klarna und was vorher zu klären ist"
 date: 23. Oktober 2026
 readingTime: 6 Min
@@ -121,6 +122,8 @@ Wer dabei zuständig ist, erklärt [Shopify Hilfe: Wann das Help Center reicht](
 **Gibt es Kauf auf Rechnung?** Klarna nennt laut Hilfe Rechnung als eine Option. Ob sie angezeigt wird, hängt von Land, Kundenstandort und Währung ab.
 
 **Was kosten die Zahlungsarten?** Das hängt vom Tarif und vom Anbieter ab.
+
+**Wie akzeptiere ich Klarna und Apple Pay in einem Shopify-Shop in Deutschland?** Beides läuft über Shopify Payments. Apple Pay ist laut Shopify-Hilfe automatisch aktiv, sobald Sie Shopify Payments einschalten. Klarna aktivieren Sie selbst als lokale Zahlungsart unter Einstellungen > Zahlungen.
 
 Passend dazu: [Shopify Versand einrichten](/de/blog/shopify-versand-einrichten).
 

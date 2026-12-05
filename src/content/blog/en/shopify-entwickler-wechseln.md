@@ -1,6 +1,6 @@
 ---
 publishedAt: 2026-11-07
-updatedAt: 2026-11-11
+updatedAt: 2026-12-05
 title: "Switching Your Shopify Developer: How a New Developer Takes Over Your Store Without Losing Anything"
 seoTitle: "Switch Shopify Developer: Handover, Access, Audit"
 date: November 7, 2026
@@ -100,6 +100,10 @@ The client rated the project 5.0 on Upwork, and the collaboration continues with
 **What if the old developer no longer answers?** As store owner you remove collaborator accounts yourself and change the request code. You only get custom apps or code documentation as far as they live in the store.
 
 **Is anything lost?** Changing access does not touch products, orders or customers. Loss comes from deleting apps or themes too early. So secure first.
+
+**How do I switch my Shopify maintenance provider?** In the order above: take stock of access, apps and themes, secure the theme and your data, give the new provider collaborator access with limited permissions, then remove the old access and generate a new request code.
+
+**What does takeover support for a Shopify store include?** It starts with an audit of the theme, the apps and the running costs. After that come small changes that are previewed in an unpublished theme and documented, while the live store keeps selling.
 
 **What does a takeover cost?** That depends on the state of the store. With me, you get a fixed-price offer after the briefing and a first look at the store.
 

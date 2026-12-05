@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-10-22
-updatedAt: 2026-11-11
+updatedAt: 2026-12-05
 title: "Shopify-Shop langsam? 7 Ursachen und was Sie selbst prüfen können"
+seoTitle: "Shopify-Shop langsam? Ladezeit und Geschwindigkeit verbessern"
 date: 22. Oktober 2026
 readingTime: 4 Min
-excerpt: "Warum ein Shopify-Shop langsam lädt, wie Sie es in zehn Minuten selbst messen und welche Ursachen Sie ohne Entwickler beheben. Mit echtem Beispiel."
+excerpt: "Shopify-Shop langsam? So messen Sie die Ladezeit in zehn Minuten, finden die 7 häufigsten Ursachen und verbessern die Geschwindigkeit, oft ohne Entwickler."
 image: /og/projects/pedchem.jpg
 topic: speed
 tags:
@@ -13,7 +14,7 @@ tags:
   - Performance
 ---
 
-Ist Ihr Shopify-Shop langsam, vor allem auf dem Smartphone? Am Server liegt es fast nie: Hosting und Checkout übernimmt Shopify selbst. Langsam wird ein Shop durch das, was im Theme steckt: Apps, Bilder, Skripte und Sections. Vieles davon finden Sie selbst.
+Ist Ihr Shopify-Shop langsam, vor allem auf dem Smartphone? Am Server liegt es fast nie: Hosting und Checkout übernimmt Shopify selbst. Langsam wird ein Shop durch das, was im Theme steckt: Apps, Bilder, Skripte und Sections. Wer die Ladezeit seines Shopify-Shops verbessern will, räumt genau dort auf. Vieles davon finden Sie selbst.
 
 ## Zuerst messen: so prüfen Sie Ihren Shop in zehn Minuten
 
@@ -71,6 +72,10 @@ Bleibt der Shop danach langsam, steckt die Ursache meist im Code: App-Reste im T
 [Pedchem](/de/projects/pedchem), ein Shop für Schädlingsbekämpfung mit 323 Produkten, lief auf dem Flex-Theme. Ich habe ihn auf dem Enterprise-Theme neu aufgebaut, ohne eine App hinzuzufügen, den Produktdaten in Metafeldern passende Typen gegeben und das Tracking in ein Custom Pixel verlegt. Der Mobile-PageSpeed der Startseite stieg live von 57 auf 82, der LCP von 12,0 auf 4,2 Sekunden. Der Live-Shop verkaufte weiter, gewechselt wurde erst nach schriftlicher Freigabe.
 
 ## Häufige Fragen
+
+**Verlangsamen Apps meinen Shopify-Shop?** Ja. Jede App, die etwas im Shop anzeigt, lädt eigenen Code, und zusammen bremst das jede Seite. Ältere Apps können auch nach dem Löschen Code im Theme hinterlassen.
+
+**Wie kann ich die Shopify-Geschwindigkeit verbessern?** Zuerst messen. Dann ungenutzte Apps und Tracking-Dienste entfernen, Bilder verkleinern und die Startseite kürzen. Bleibt der Shop danach langsam, steckt die Ursache meist im Code des Themes.
 
 **Liegt es an meinem Shopify-Tarif?** Nein. Die Ladezeit hängt vom Theme ab und von dem, was es lädt.
 

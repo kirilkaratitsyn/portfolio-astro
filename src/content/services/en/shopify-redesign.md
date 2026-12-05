@@ -3,7 +3,7 @@ order: 4
 kind: redesign
 title: "Shopify redesign and theme change"
 seoTitle: "Shopify Redesign: a New Theme While the Store Keeps Selling"
-description: "A Shopify redesign with a new theme and a clearer structure. It is built on a preview theme while your live store keeps selling."
+description: "Shopify store redesign with a new theme and a clearer structure. Your Shopify website is rebuilt on a preview theme while the live store keeps selling."
 lead: "My Shopify redesigns start with the structure of the pages and sections. After your approval I build the new theme as a preview, and your live store keeps selling."
 audience:
   - "Stores on an old or overloaded theme."
@@ -42,6 +42,10 @@ caseText:
   - "A blueprint of every page first, then a new home page, collection and product pages, all tuned for phones."
   - "Rated 5.0 by the client on Upwork."
 faq:
+  - q: "What does a Shopify store redesign include?"
+    a: "A blueprint of every page first. Then the home page, collections and product page are rebuilt and tuned for phones, on a new theme or on your tidied-up current one."
+  - q: "How does a Shopify website redesign work, step by step?"
+    a: "An intro call, a fixed-price quote after the briefing, the blueprint, a preview build with feedback in short rounds, and go-live after your approval."
   - q: "Does my store keep running during the redesign?"
     a: "Yes. The new theme is built as an unpublished preview, and the switch happens only after your approval."
   - q: "Do I need a new theme, or is a rework enough?"
