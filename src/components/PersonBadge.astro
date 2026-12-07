@@ -1,0 +1,35 @@
+---
+// Who is behind the page: a small real photo, the name and the Upwork record, linked to the profile.
+// Used above the heading on the home hero and on the service pages, so a visitor from an ad sees a person first.
+import { useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  class?: string;
+}
+
+const { locale, class: className = '' } = Astro.props;
+const t = useTranslations(locale);
+const c = t.hero.check;
+const PROFILE = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
+---
+
+<div class:list={['flex items-center gap-3.5', className]}>
+  <img
+    src="/source/kiril/avatar-192.webp"
+    srcset="/source/kiril/avatar-96.webp 96w, /source/kiril/avatar-192.webp 192w, /source/kiril/avatar-288.webp 288w"
+    sizes="(min-width: 768px) 84px, 68px"
+    width="192"
+    height="192"
+    alt={c.photoAlt}
+    decoding="async"
+    class="size-[68px] shrink-0 rounded-[20px] bg-[#2a4467] object-cover md:size-[84px] md:rounded-[24px]"
+  />
+  <div class="leading-snug">
+    <p class="font-head text-[17px] font-bold md:text-[19px]">{c.caption}</p>
+    <a href={PROFILE} target="_blank" rel="noopener noreferrer" title={t.reviews.openProfile} class="mt-1 flex items-start gap-1.5 text-[14px] font-medium text-mute hover:text-ink md:text-[16px]">
+      <img src="/source/logos/upwork-top-rated.svg" alt="" width="20" height="20" class="mt-px size-5 shrink-0" />
+      <span>{c.trust}</span>
+    </a>
+  </div>
+</div>

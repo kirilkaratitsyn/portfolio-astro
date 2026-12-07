@@ -14,12 +14,11 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
 {
   CLARITY_ID && (
     <div id="consent" role="region" aria-label={t.consent.label} data-clarity={CLARITY_ID} data-ads={ADS_ID} hidden>
-      <p>{t.consent.text}</p>
+      <p>{t.consent.text} <a href={privacy} class="consent-more">{t.consent.more}</a></p>
       <div class="consent-actions">
         <button type="button" data-consent="granted">{t.consent.accept}</button>
         <button type="button" data-consent="denied">{t.consent.decline}</button>
       </div>
-      <a href={privacy} class="consent-more">{t.consent.more}</a>
     </div>
   )
 }
@@ -31,28 +30,50 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
     left: 16px;
     right: 16px;
     bottom: 16px;
-    max-width: 440px;
-    padding: 18px 20px;
+    max-width: 380px;
+    padding: 12px 14px;
     background: #edeff6;
     color: #0e1018;
     border: 1px solid #d3d7e6;
     border-radius: 14px;
     box-shadow: 0 8px 30px rgb(14 16 24 / 0.12);
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  /* Phones: smaller type and tighter edges, so the banner takes less of the first screen. */
+  @media (max-width: 767px) {
+    #consent {
+      left: 8px;
+      right: 8px;
+      bottom: 8px;
+      padding: 10px 12px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .consent-actions {
+      margin-top: 8px;
+    }
+  }
+  /* From tablet width the banner sits bottom right, so it never covers the hero buttons on the left. */
+  @media (min-width: 768px) {
+    #consent {
+      left: auto;
+      right: 20px;
+      bottom: 20px;
+    }
   }
   #consent[hidden] {
     display: none;
   }
   .consent-actions {
     display: flex;
-    gap: 10px;
-    margin-top: 14px;
+    gap: 8px;
+    margin-top: 10px;
   }
   /* Same look for both choices: neither is nudged. */
   .consent-actions button {
     flex: 1;
-    padding: 9px 14px;
+    padding: 6px 12px;
     border: 1px solid #0e1018;
     border-radius: 999px;
     background: transparent;
@@ -70,8 +91,6 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
     outline-offset: 2px;
   }
   .consent-more {
-    display: inline-block;
-    margin-top: 10px;
     color: #5a5f73;
     text-decoration: underline;
   }

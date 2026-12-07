@@ -3,6 +3,7 @@
 // the heading, one line of facts and one button. The offer itself, the free store check, is the next section
 // (ShopCheckWhat), so the two thoughts do not crowd each other.
 import CalButton from '../components/CalButton.astro';
+import PersonBadge from '../components/PersonBadge.astro';
 import { useTranslations, type Locale } from '../i18n';
 
 interface Props {
@@ -12,9 +13,6 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const c = t.hero.check;
-const PROFILE = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
-// Words ride up one by one on load (CSS only, see global.css); the heading text itself is unchanged.
-const words = t.hero.claim.split(' ');
 // A long heading gets a smaller size, so it stays at three or four lines (the Ukrainian and German texts run longer).
 const len = t.hero.claim.length;
 const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px] md:text-[46px]' : 'text-[36px] md:text-[54px]';
@@ -25,27 +23,10 @@ const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px]
     <!-- Phones and tablets: the words, then the cube under them. From 1024px: the cube to the right. -->
     <div class="lg:grid lg:grid-cols-[minmax(0,600px)_minmax(0,1fr)] lg:items-center lg:gap-10">
       <div class="relative z-[4]">
-        <div class="hero-sub flex items-center gap-3.5">
-          <img
-            src="/source/kiril/avatar-192.webp"
-            srcset="/source/kiril/avatar-96.webp 96w, /source/kiril/avatar-192.webp 192w, /source/kiril/avatar-288.webp 288w"
-            sizes="(min-width: 768px) 84px, 68px"
-            width="192"
-            height="192"
-            alt={c.photoAlt}
-            decoding="async"
-            class="size-[68px] shrink-0 rounded-[20px] bg-[#2a4467] object-cover md:size-[84px] md:rounded-[24px]"
-          />
-          <div class="leading-snug">
-            <p class="font-head text-[17px] font-bold md:text-[19px]">{c.caption}</p>
-            <a href={PROFILE} target="_blank" rel="noopener noreferrer" title={t.reviews.openProfile} class="mt-1 flex items-start gap-1.5 text-[14px] font-medium text-mute hover:text-ink md:text-[16px]">
-              <img src="/source/logos/upwork-top-rated.svg" alt="" width="20" height="20" class="mt-px size-5 shrink-0" />
-              <span>{c.trust}</span>
-            </a>
-          </div>
-        </div>
+        <PersonBadge locale={locale} class="hero-sub" />
         <h1 class:list={["mt-6 max-w-[600px] font-head font-bold leading-[1.05] tracking-[-0.025em] md:mt-7", h1Size]}>
-          {words.map((word, i) => (<><span class="hw"><span class="hw-i" style={`--i:${i}`}>{word}</span></span>{i < words.length - 1 ? ' ' : ''}</>))}
+          {/* Static text, no word-by-word reveal: visitors from ads must read the heading on the first paint (07.12.2026). */}
+          {t.hero.claim}
         </h1>
         {/* English has no subhead until its new text is approved; the line is skipped while it is empty. */}
         {/* Phones get the shorter line, so the button stays near the top of the screen. */}
@@ -60,11 +41,11 @@ const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px]
       </div>
       <!-- The puzzle cube (src/lib/cube.ts): the poster is the first paint and the fallback, scripts/stage.ts swaps in
            the live cube that turns, twists its layers and can be dragged. -->
-      <span data-pebble="cube" class="pebble relative z-[3] mx-auto mb-4 mt-10 block w-[min(420px,88vw)] md:mb-10 lg:m-0 lg:ml-auto lg:w-[min(540px,100%)] xl:mr-[4%]">
+      <span data-pebble="cube" class="pebble relative z-[3] mx-auto mb-4 mt-8 block w-[min(260px,62vw)] md:mb-10 md:w-[320px] lg:m-0 lg:ml-auto lg:w-[min(400px,100%)] xl:mr-[6%]">
         <img
           src="/source/3d/cube-1120.webp"
           srcset="/source/3d/cube-560.webp 560w, /source/3d/cube-640.webp 640w, /source/3d/cube-840.webp 840w, /source/3d/cube-1120.webp 1120w"
-          sizes="(min-width: 1024px) min(540px, calc(100vw - 680px)), min(420px, 88vw)"
+          sizes="(min-width: 1024px) min(400px, calc(100vw - 680px)), (min-width: 768px) 320px, min(260px, 62vw)"
           width="1120"
           height="1120"
           alt=""

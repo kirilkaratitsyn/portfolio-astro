@@ -654,13 +654,8 @@ button.ed-icon:hover { background: #f1f1f1; }
 }
 
 /* First screen: CSS only, runs once, and never hides content without the `motion` class (set in <head>). */
-@keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
 @keyframes lift { from { transform: translateY(26px); } to { transform: none; } }
 @keyframes wipe { from { clip-path: inset(-30px 100% -30px 0); } to { clip-path: inset(-30px 0 -30px 0); } }
-.hw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
-.hw-i { display: inline-block; }
-/* Clip only the bottom edge (letters rise from and sink into it); tilted or lifted letters may poke out at the top. */
-.motion .hw-i { animation: rise 0.95s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: calc(0.35s + var(--i) * 0.07s); }
 .motion .hero-sub { animation: lift 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.75s both; }
 .motion .hero-cta { animation: lift 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
 .motion .hero-ribbon { animation: wipe 1.7s cubic-bezier(0.65, 0, 0.2, 1) 0.5s both; }
