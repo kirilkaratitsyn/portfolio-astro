@@ -3,8 +3,8 @@ order: 2
 kind: features
 title: "Shopify B2B and wholesale"
 seoTitle: "Shopify B2B Developer: Wholesale and Retail in One Store"
-description: "Shopify B2B: wholesale prices, Quick Order and trade accounts. The server enforces the rules, trade buyers and retail customers shop in one store."
-lead: "I set up Shopify B2B: trade buyers see their own prices, quantities and tools, without a second store. The platform enforces the rules, not just the theme."
+description: "B2B Shopify developer for wholesale and retail in one store: trade prices, Quick Order and trade accounts, with the rules enforced on the server."
+lead: "As a B2B Shopify developer, I set up Shopify B2B: trade buyers see their own prices, quantities and tools, without a second store. The platform enforces the rules, not just the theme."
 audience:
   - "Brands that sell to consumers and to retailers, salons or resellers."
   - "Stores whose trade prices and minimum orders run through email and spreadsheets."
@@ -43,6 +43,10 @@ faq:
     a: "Yes, with Shopify Functions on the server. A field hidden in the theme is not enough."
   - q: "Do I have to create trade accounts by hand?"
     a: "Not necessarily. At Orska Rituals the company account is created automatically as soon as a professional is approved."
+  - q: "What does a B2B Shopify developer do?"
+    a: "Sets up trade prices and product visibility for approved buyers, Quick Order, minimum orders and purchase limits with Shopify Functions, automatic trade accounts after approval, and product data in metafields."
+  - q: "How does a Shopify B2B project run?"
+    a: "A 30-minute intro call about your trade buyers, prices and rules, then a fixed-price quote. The work happens on a preview theme where the trade and retail views are checked separately, and it goes live only after your approval."
 articleSlug: shopify-b2b-wholesale
 alsoArticles:
   - shopify-plus-wann-lohnt

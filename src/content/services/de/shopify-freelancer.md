@@ -2,8 +2,8 @@
 order: 5
 title: "Shopify-Freelancer in Deutschland"
 seoTitle: "Shopify Freelancer in Deutschland: Aufbau, Umzug, Betreuung"
-description: "Shopify-Freelancer in Deutschland: Shop-Aufbau, Umzug von WooCommerce, schnellere Shops, laufende Betreuung. Direkter Kontakt zum Entwickler."
-lead: "Ich bin freiberuflicher Shopify-Entwickler in Bad Bentheim und arbeite für Shops in ganz Deutschland. Sie sprechen mit der Person, die Ihren Shop baut, und ich sage Ihnen, wenn eine Agentur besser passt."
+description: "Shopify-Freelancer für Shops in ganz Deutschland, remote per Videocall: Shop-Aufbau, Umzug von WooCommerce, schnellere Shops, laufende Betreuung. Direkter Kontakt zum Entwickler."
+lead: "Ich bin freiberuflicher Shopify-Entwickler in Bad Bentheim und arbeite für Shops in ganz Deutschland. Sie sprechen mit der Person, die Ihren Shop baut, und ich sage Ihnen, wenn eine Agentur besser passt. Die Zusammenarbeit läuft per Videocall und E-Mail, deshalb spielt es keine Rolle, in welcher Stadt Ihr Shop sitzt."
 audience:
   - "Händler und Marken, die einen Shopify-Shop aufbauen oder anpassen lassen wollen."
   - "Shops, die von WooCommerce oder einem anderen System zu Shopify wechseln."
@@ -51,6 +51,10 @@ faq:
     a: "Der Shop liegt auf Ihrem eigenen Shopify-Konto, meinen Zugriff können Sie jederzeit entziehen. Änderungen halte ich nachvollziehbar fest, damit ein anderer Entwickler übernehmen kann."
   - q: "Was kostet ein Shopify-Freelancer?"
     a: "Das hängt vom Umfang ab, nach dem Briefing bekommen Sie ein schriftliches Festpreis-Angebot. Wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+  - q: "Arbeiten Sie auch für Shops in Hamburg, Berlin oder anderen Städten?"
+    a: "Ja. Ich sitze in Bad Bentheim und arbeite für Shops in ganz Deutschland, per Videocall und E-Mail auf Deutsch, Englisch oder Ukrainisch. Für die Arbeit am Shop brauche ich keinen Termin vor Ort."
+  - q: "Wie läuft die Zusammenarbeit mit einem Shopify-Freelancer ab?"
+    a: "Erst ein Erstgespräch von 30 Minuten oder der kostenlose Shop-Check, dann ein schriftliches Festpreis-Angebot. Danach arbeite ich in einem unveröffentlichten Theme, und live geht die Änderung erst nach Ihrer Freigabe."
   - q: "Verkauft mein Shop weiter, während Sie daran arbeiten?"
     a: "Ja. Ich arbeite in einem unveröffentlichten Theme, live geht es erst nach Ihrer Freigabe."
 ---
