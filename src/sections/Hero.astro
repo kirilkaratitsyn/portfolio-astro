@@ -28,6 +28,8 @@ const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px]
           {/* Static text, no word-by-word reveal: visitors from ads must read the heading on the first paint (07.12.2026). */}
           {t.hero.claim}
         </h1>
+        {/* The earlier main promise (Kiril 23.11) stays as the subheading under the service heading (07.12.2026). */}
+        <p class="hero-sub mt-4 max-w-[560px] font-head text-[20px] font-bold leading-snug md:mt-5 md:text-[24px]">{t.hero.claimSub}</p>
         {/* English has no subhead until its new text is approved; the line is skipped while it is empty. */}
         {/* Phones get the shorter line, so the button stays near the top of the screen. */}
         <p class="hero-sub mt-4 max-w-[560px] text-[17px] leading-snug text-mute md:hidden">{c.factsShort}</p>

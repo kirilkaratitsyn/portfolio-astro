@@ -99,6 +99,8 @@ const services = defineCollection({
     seoTitle: z.string(),
     description: z.string(),
     lead: z.string(),
+    /** Up to three short points under the lead on the first screen; href links a point (a case page). */
+    points: z.array(z.object({ text: z.string(), href: z.string().optional() })).max(3).optional(),
     audience: z.array(z.string()).min(1),
     scope: z.array(z.object({ title: z.string(), text: z.string() })).min(1),
     steps: z.array(z.object({ title: z.string(), text: z.string() })).min(1),
