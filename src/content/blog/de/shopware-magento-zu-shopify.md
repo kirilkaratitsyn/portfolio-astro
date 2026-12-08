@@ -27,6 +27,8 @@ Ein Umzug kostet Zeit und birgt SEO-Risiken. Drei Fragen vorab:
 
 Laut Shopware auf der Migrationsseite wurde Shopware 5 bis Ende Juli 2024 unterstützt, zuletzt nur noch mit Sicherheitsupdates. Der Wechsel auf Shopware 6 sei keine einfache Aktualisierung mit wenigen Klicks. Ein Neuaufbau steht also in beiden Fällen an. Entscheiden Sie zwischen Shopware 6 und einem anderen System nach Zahlen und Anforderungen, nicht aus Gewohnheit.
 
+Fällt die Wahl auf Shopify, richten Sie Theme, Seiten, Zahlungsarten, Versand und Steuern neu ein. Was das umfasst, wenn Sie den [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen), und [wovon die Kosten abhängen](/de/blog/shopify-shop-erstellen-lassen-kosten), steht dort.
+
 ## Was lässt sich übernehmen, was nicht?
 
 Laut Shopify-Hilfe zur Migration lassen sich diese Daten nach Shopify übernehmen:

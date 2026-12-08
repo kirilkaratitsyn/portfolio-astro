@@ -2,8 +2,8 @@
 order: 1
 kind: migration
 title: "WooCommerce to Shopify migration"
-seoTitle: "Hire a WooCommerce to Shopify Migration Without Losing Rankings"
-description: "WooCommerce to Shopify migration: products, customers, orders and a redirect map, so your Google rankings stay. Fixed price after the briefing."
+seoTitle: "WooCommerce to Shopify Migration: Hire a Developer"
+description: "WooCommerce to Shopify migration by a freelance developer instead of an agency: products, customers, orders and a redirect map, so your Google rankings stay. Fixed price after the briefing."
 lead: "You want to be done with WordPress updates and plugin conflicts without losing Google rankings or regular customers. I migrate your store from WooCommerce to Shopify: the data, the design and every old link."
 audience:
   - "WooCommerce stores tired of maintenance and plugins."
@@ -43,6 +43,10 @@ faq:
     a: "Passwords cannot be moved. Your customers get an invitation and set up their account again."
   - q: "What access do you need for the migration?"
     a: "For WooCommerce, a separate administrator account in WordPress, which you delete after the move. For Shopify, a collaborator request from my Partner account, which you can remove at any time."
+  - q: "Do I need an agency for a WooCommerce to Shopify migration?"
+    a: "Not necessarily. You work directly with me, the developer who does the migration: data, redirect map, theme and launch from the list above, with no account manager in between."
+  - q: "Do you work with stores outside Germany?"
+    a: "Yes. I work from Bad Bentheim, Germany, remotely by video call and email. The Jula Bloom migration above was for a brand in Seattle."
   - q: "What does it cost to have the migration done?"
     a: "It depends on the scope: products and variants, orders and blog, the number of old URLs, a new design or not. After the briefing you get a written fixed-price quote."
 articleSlug: woocommerce-to-shopify

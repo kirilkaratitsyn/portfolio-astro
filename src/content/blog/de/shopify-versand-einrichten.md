@@ -66,7 +66,7 @@ Prüfen Sie das auch auf dem Smartphone. Weiter geht es mit [Shopify Zahlungsart
 
 ## Wann ein Entwickler hilft
 
-Für Zonen und Raten brauchen Sie in der Regel keinen. Hilfe lohnt sich bei vielen Profilen, bei Lieferzeiten- und Versandart-Logik, die die Standardeinstellungen nicht abbilden, oder bei einem Umzug von einem anderen System ([WooCommerce zu Shopify](/de/blog/woocommerce-to-shopify)).
+Für Zonen und Raten brauchen Sie in der Regel keinen. Hilfe lohnt sich bei vielen Profilen, bei Lieferzeiten- und Versandart-Logik, die die Standardeinstellungen nicht abbilden, oder bei einem Umzug von einem anderen System ([WooCommerce zu Shopify](/de/blog/woocommerce-to-shopify)). Bei einem neuen Shop sind Versandzonen Teil der Einrichtung, zusammen mit Zahlungsarten und Steuern, wenn Sie den [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
 
 Wer wofür zuständig ist, erklärt [Shopify Hilfe](/de/blog/shopify-help). Der Text der Versandrichtlinie entsteht aus denselben Einstellungen, siehe [Shopify Rechtstexte und Richtlinien](/de/blog/shopify-rechtstexte-richtlinien).
 

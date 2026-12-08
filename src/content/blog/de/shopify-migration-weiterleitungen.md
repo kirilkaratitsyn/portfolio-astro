@@ -18,6 +18,8 @@ Bei einem Shopify-Umzug ändern sich fast immer die Adressen Ihrer Seiten. Laut 
 
 Shopify gibt die Struktur vor: Produkte liegen unter `/products/…`, Kollektionen unter `/collections/…`, Seiten unter `/pages/…` und Blogartikel unter `/blogs/…`. Andere Systeme nutzen etwa `/product/…` (WooCommerce), Endungen wie `.html` oder Parameter wie `?id=123`. Auch bei gleicher Domain ändern sich also die Pfade. Jede alte Adresse, die Google kennt oder auf die andere Seiten verlinken, braucht eine Weiterleitung auf die passende neue Seite.
 
+Wer den [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen) will und vorher schon einen Shop hatte, sollte den Weiterleitungsplan deshalb von Anfang an ins Angebot schreiben lassen. Wovon der Aufwand sonst abhängt: [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten).
+
 ## Schritt 1: Alle alten Adressen sammeln, solange die alte Seite läuft
 
 Gute Quellen für die Liste:

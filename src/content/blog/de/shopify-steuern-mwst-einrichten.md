@@ -127,7 +127,7 @@ Die Grundeinstellungen setzen Sie selbst. Hilfe lohnt sich hier:
 - USt-IdNr. im Checkout und Rechnungen müssen zum Ablauf mit Geschäftskunden passen.
 - Beim Umzug von einem anderen System werden Sätze und Kundenbefreiungen übernommen.
 
-Siehe auch [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen) und [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Bei einem neuen Shop gehören Steuern zusammen mit Zahlungsarten, Versandzonen und Benachrichtigungs-E-Mails zur Einrichtung, wenn Sie den [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen). Siehe auch [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen) und [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
 

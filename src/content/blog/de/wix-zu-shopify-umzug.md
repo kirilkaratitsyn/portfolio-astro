@@ -24,6 +24,8 @@ Ein Umzug kostet Zeit und birgt SEO-Risiko. Klären Sie vorher drei Fragen:
 - **Was läuft in Wix zusätzlich zum Shop?** Buchungen, Mitgliederbereiche, Formulare oder Veranstaltungen brauchen in Shopify eine App oder eine andere Lösung.
 - **Wie viel hängt an Ihren Google-Rankings?** Je mehr Umsatz über die Suche kommt, desto sorgfältiger muss die Planung sein.
 
+Ein Wechsel zu Shopify heißt in der Praxis: Der Shop wird neu aufgebaut, mit Theme, Seiten, Zahlungsarten, Versand und Steuern. Was dazugehört, wenn Sie den [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen), und [wovon die Kosten abhängen](/de/blog/shopify-shop-erstellen-lassen-kosten), lesen Sie dort.
+
 ## Was lässt sich übernehmen, was nicht?
 
 Nach der Shopify-Anleitung „Migrate from Wix“:
