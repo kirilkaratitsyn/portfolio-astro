@@ -51,7 +51,7 @@ h1, h2, h3, h4 { font-family: 'e-UkraineHead', 'e-UkraineHead Fallback', 'Onest'
 }
 
 /* Header name next to the logo disc. */
-.brand-name { display: block; overflow: hidden; }
+.brand-name { display: flex; overflow: hidden; }
 .brand-text { display: inline-block; padding: 0 8px 0 8px; font-size: 15px; font-weight: 700; line-height: 0.82; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap; }
 @media (max-width: 767px) { .brand-text { font-size: 12px; padding: 0 4px 0 8px; } }
 
