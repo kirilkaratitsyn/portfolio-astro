@@ -1,8 +1,8 @@
 ---
 publishedAt: 2026-10-22
-updatedAt: 2026-11-18
+updatedAt: 2026-12-09
 title: "Shopify-Shop erstellen lassen: Wovon die Kosten abhängen und wie Sie ein Festpreis-Angebot bekommen"
-seoTitle: "Shopify-Shop erstellen lassen: Kosten 2026 & Festpreis"
+seoTitle: "Shopify-Shop erstellen lassen: Kosten & Preis 2026"
 date: 22. Oktober 2026
 readingTime: 5 Min
 excerpt: "Shopify-Shop erstellen lassen ab 500 €: wovon die Kosten abhängen, welche laufenden Kosten dazukommen und wie Sie ein Festpreis-Angebot bekommen."
@@ -14,7 +14,7 @@ tags:
   - Angebot
 ---
 
-Was es kostet, einen Shopify-Shop erstellen zu lassen, hängt vom Umfang ab. Deshalb liegen Angebote so weit auseinander. Ab-Preise stehen weiter unten, den genauen Preis nennt das Angebot nach dem Briefing. Was im Aufbau enthalten ist und wie er abläuft, steht auf der Leistungsseite [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
+Was es kostet, einen Shopify-Shop erstellen zu lassen, hängt vom Umfang ab. Der Preis wird nach dem Briefing als Festpreis festgelegt, und wer einen Shop **einrichten** lassen will, zahlt in der Regel für Theme, Seiten, Produkte, Umzug und Sonderfunktionen. Deshalb liegen Angebote so weit auseinander. Ab-Preise stehen weiter unten, den genauen Preis nennt das Angebot nach dem Briefing. Was im Aufbau enthalten ist und wie er abläuft, steht auf der Leistungsseite [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
 
 **Kurz gesagt:**
 
@@ -65,6 +65,10 @@ Nach der Erstellung laufen weiter:
 
 Je mehr das Theme selbst erledigt, desto weniger Apps brauchen Sie und desto kleiner sind die laufenden Kosten.
 
+## Wie wird ein Shopify-Shop kostengünstig?
+
+Kostengünstig heißt nicht der niedrigste Preis, sondern ein Umfang ohne Überflüssiges. Drei Hebel: ein Theme aus dem Theme Store statt eines individuellen Designs, ein klarer Start mit den Seiten und Funktionen, die Sie wirklich brauchen, und Apps nur dort, wo das Theme eine Aufgabe nicht selbst löst. Alles Weitere kann in Etappen folgen.
+
 ## Festpreis oder Stundensatz?
 
 **Stundensatz:** Sie zahlen für die angefallene Zeit. Das passt bei offenem Umfang, etwa bei laufender Betreuung. Den Endpreis kennen Sie erst am Schluss.
@@ -94,7 +98,7 @@ Angebote sind nur vergleichbar, wenn sie dasselbe beschreiben. Prüfen Sie:
 
 ## Ein Beispiel: Minbie
 
-[Minbie](/de/projects/minbie), eine australische Marke für Baby-Fütterprodukte, läuft auf dem Blum-Theme mit dem Preset Monti. Dort habe ich Sections für die Marke gebaut, einen Farbwähler, der vier getrennte Trinklernbecher-Produkte verknüpft, und Okendo-Sternebewertungen auf Produktkarten und Produktseiten.
+[Minbie](/de/projects/minbie), eine australische Marke für Baby-Fütterprodukte, läuft auf dem Blum-Theme mit dem Preset Monti. Von Januar bis Juli 2026 habe ich dort Sections für die Marke gebaut, einen Farbwähler, der vier getrennte Trinklernbecher-Produkte verknüpft, und Okendo-Sternebewertungen auf Produktkarten und Produktseiten.
 
 ## Wie Sie zu Ihrem Festpreis kommen
 
@@ -111,6 +115,10 @@ Angebote sind nur vergleichbar, wenn sie dasselbe beschreiben. Prüfen Sie:
 **Welche Kosten kommen nach dem Launch dazu?** Der Shopify-Tarif, kostenpflichtige Apps, die Domain, Zahlungsgebühren pro Bestellung und bei Bedarf Pflege und Weiterentwicklung.
 
 **Was kostet ein Shopify-Shop bei Ihnen?** Ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 2.000 € für den Umzug von einem anderen System, jeweils zzgl. MwSt. Die feste Zahl für Ihren Shop bekommen Sie nach dem Briefing.
+
+**Wie hoch ist der Preis, wenn ich einen Shopify-Shop einrichten lassen will?** Er hängt von Theme, Seiten, Produktdaten, Umzug und Sonderfunktionen ab. Ab-Preise stehen im Abschnitt „Was es bei mir ungefähr kostet“, die feste Zahl nennt das Angebot nach dem Briefing.
+
+**Wie bekomme ich einen kostengünstigen Shopify-Shop?** Mit einem Theme aus dem Theme Store, einem klaren Start-Umfang und wenigen, gezielt gewählten Apps. Erweitern können Sie später.
 
 **Kann ich mit einem kleinen Umfang starten und später erweitern?** Ja. Ein Shop wächst gut in Etappen, wenn das Fundament sauber ist.
 
