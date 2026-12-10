@@ -70,6 +70,8 @@ Sie pflegen damit einen kleinen Kreis aus Zugängen und Apps statt eines ganzen 
 
 Welcher Weg passt, hängt davon ab, wer die Seite heute pflegt, was neben dem Shop dazugehört und ob Sonderfunktionen an anderen Systemen hängen.
 
+Für Weg 2 und 3 brauchen Sie jemanden, der den Umzug technisch umsetzt. Als [Shopify-Freelancer](/de/services/shopify-freelancer) übernehme ich den Umzug zu Shopify: Produkte, Kunden, Bestellungen und Inhalte aus dem alten Shop, mit Weiterleitungen der alten Adressen.
+
 ## Wann Sie bei WooCommerce bleiben sollten
 
 Bleiben Sie, wenn:

@@ -88,6 +88,8 @@ Für ein paar Felder mit dynamischen Quellen brauchen Sie keinen. Hilfe lohnt si
 - viele Produkte aus einem alten System kommen,
 - Metaobjekte eigene Seiten werden sollen.
 
+Entsteht der Shop neu, lassen sich die Felder gleich beim Aufbau anlegen: Wenn Sie Ihren [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen), richte ich die Metafelder mit ein, sodass Sie die Werte danach selbst pflegen.
+
 Mehr dazu: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization), Produktdaten im Großhandel unter [Shopify B2B](/de/blog/shopify-b2b-wholesale), laufende Pflege unter [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen

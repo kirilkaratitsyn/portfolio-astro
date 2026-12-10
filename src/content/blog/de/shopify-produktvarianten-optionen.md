@@ -113,6 +113,8 @@ Die Grundlagen legen Sie selbst an. Hilfe lohnt sich in diesen Fällen:
 - Übernahme aus einem anderen System,
 - Apps und Theme müssen zusammenpassen.
 
+Bauen Sie den Shop gerade neu auf, gehört das Anlegen der Varianten zum Projekt: Wenn Sie Ihren [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen), lege ich Produkte, Varianten und Kollektionen an oder importiere sie.
+
 Verwandt: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und [Shopify Lagerbestand verwalten](/de/blog/shopify-lagerbestand-verwalten). Für die laufende Pflege: [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen

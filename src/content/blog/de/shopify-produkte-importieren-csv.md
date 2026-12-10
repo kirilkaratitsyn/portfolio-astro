@@ -114,6 +114,8 @@ Für wenige Dutzend Produkte kommen viele Händler mit Export, Tabelle und Impor
 - bestehende Produkte überschrieben werden sollen, ohne dass Apps oder Bestellungen Schaden nehmen,
 - der Import Teil eines Umzugs mit festem Starttermin ist.
 
+Kommt der Import zusammen mit einem neuen Shop, plane ich ihn als Teil des Aufbaus ein, siehe [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
+
 Wer wofür zuständig ist, erklärt [Shopify Hilfe: Wann das Help Center reicht](/de/blog/shopify-help).
 
 ## Häufige Fragen

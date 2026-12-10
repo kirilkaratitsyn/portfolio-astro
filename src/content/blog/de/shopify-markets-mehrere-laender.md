@@ -104,6 +104,8 @@ Das ist eine Einschätzung aus der Praxis, keine Vorgabe von Shopify:
 
 Zum Versand je Land: [Shopify Versand einrichten](/de/blog/shopify-versand-einrichten).
 
+Ob ein weiterer Markt oder ein eigener Shop besser passt, sollten Sie vor dem Start klären. Wann sich dafür eine [Shopify Beratung](/de/blog/shopify-beratung) lohnt und wie Sie das Gespräch vorbereiten, steht im eigenen Artikel.
+
 ## Häufige Fragen
 
 **Brauche ich für Österreich oder die Schweiz einen eigenen Shop?** Nein, in der Regel reicht ein Shop mit mehreren Märkten.
