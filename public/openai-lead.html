@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Conversion</title>
+<!-- Loaded in a hidden frame after a form was sent, with consent only. Why a frame: src/lib/openai-ads.ts -->
+<script>
+  (function () {
+    var pixel = new URLSearchParams(location.search).get('pixel');
+    var consent = null;
+    try {
+      consent = localStorage.getItem('consent-analytics');
+    } catch (e) {}
+    if (window.parent === window || !pixel || consent !== 'granted-ads-openai') return;
+    var q = (window.oaiq = function () {
+      q.q.push(arguments);
+    });
+    q.q = [];
+    // The visitor's yes; it also lifts a "no" the pixel may have stored earlier. The click ID is read from this address.
+    q('consent', true);
+    q('init', { pixelId: pixel });
+    q('measure', 'lead_created', { type: 'customer_action' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://bzrcdn.openai.com/sdk/oaiq.min.js';
+    document.head.appendChild(s);
+  })();
+</script>
+</html>

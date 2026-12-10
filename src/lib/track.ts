@@ -1,7 +1,8 @@
-// Conversion events. Names only, no personal data: the event goes to Microsoft Clarity and, for a sent form, to Google Ads,
-// and only when the visitor has accepted it (window.clarity and window.gtag exist only after consent, see
-// components/Consent.astro).
+// Conversion events. Names only, no personal data: the event goes to Microsoft Clarity and, for a sent form, to Google Ads
+// and OpenAI ads, and only when the visitor has accepted it (window.clarity and window.gtag exist only after consent, see
+// components/Consent.astro; lib/openai-ads.ts asks for the consent itself).
 import { ADS_FORM_SENT } from './analytics';
+import { reportLead } from './openai-ads';
 
 type Tracker = (command: string, ...args: unknown[]) => void;
 
@@ -9,7 +10,10 @@ export function track(name: string) {
   const w = window as unknown as { clarity?: Tracker; gtag?: Tracker };
   try {
     w.clarity?.('event', name);
-    if (name === 'form_sent') w.gtag?.('event', 'conversion', { send_to: ADS_FORM_SENT });
+    if (name === 'form_sent') {
+      w.gtag?.('event', 'conversion', { send_to: ADS_FORM_SENT });
+      reportLead();
+    }
   } catch {
     // analytics must never break the page
   }

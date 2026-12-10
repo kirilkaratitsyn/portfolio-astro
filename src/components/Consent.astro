@@ -100,23 +100,14 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
 </style>
 
 <script>
-  // 'granted-ads': Clarity and Google Ads. 'granted' is the older answer that covered Clarity only: Clarity keeps
-  // running and the banner asks again, because Google Ads was not part of that question.
-  const KEY = 'consent-analytics';
-  const GRANTED = 'granted-ads';
+  // An older "Accept" keeps running what it covered, and the banner asks again because a service was added since
+  // (lib/consent.ts). OpenAI ads load nothing here: only after a form was sent (lib/openai-ads.ts).
+  import { allows, CONSENT_ALL, CONSENT_KEY, readConsent } from '../lib/consent';
   const box = document.getElementById('consent');
-
-  function read(): string | null {
-    try {
-      return localStorage.getItem(KEY);
-    } catch {
-      return null;
-    }
-  }
 
   function write(value: string) {
     try {
-      localStorage.setItem(KEY, value);
+      localStorage.setItem(CONSENT_KEY, value);
     } catch {
       // Private mode: the choice then lasts for this page only.
     }
@@ -165,27 +156,24 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
   if (box) {
     const id = box.dataset.clarity!;
     const ads = box.dataset.ads || '';
-    const choice = read();
+    const choice = readConsent();
 
-    if (choice === GRANTED) {
-      loadClarity(id);
-      loadAds(ads);
-    } else if (choice === 'granted') {
-      loadClarity(id);
-      box.hidden = false;
-    } else if (choice === null) box.hidden = false;
+    if (allows('clarity', choice)) loadClarity(id);
+    if (allows('google', choice)) loadAds(ads);
+    if (choice !== CONSENT_ALL && choice !== 'denied') box.hidden = false;
 
     box.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach((button) => {
       button.addEventListener('click', () => {
         const granted = button.dataset.consent === 'granted';
-        const before = read();
-        write(granted ? GRANTED : 'denied');
+        const before = readConsent();
+        write(granted ? CONSENT_ALL : 'denied');
         box.hidden = true;
         if (granted) {
           loadClarity(id);
           loadAds(ads);
-        } else if (before === 'granted' || before === GRANTED) {
-          // Withdrawn after it was on: tell Clarity, delete the Google Ads cookies, then reload so the scripts are gone.
+        } else if (allows('clarity', before)) {
+          // Withdrawn after it was on: tell Clarity, delete the ad cookies (Google and OpenAI), then reload so the scripts are
+          // gone.
           try {
             (window as any).clarity?.('consent', false);
           } catch {
@@ -194,12 +182,20 @@ const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
           document.cookie
             .split('; ')
             .map((pair) => pair.split('=')[0])
-            .filter((name) => name.startsWith('_gcl_'))
+            .filter((name) => name.startsWith('_gcl_') || ['__oppref', '__obref', '__oaiq_consent'].includes(name))
             .forEach((name) => {
               for (const domain of ['', '; domain=.karatitsyn.com']) {
                 document.cookie = `${name}=; max-age=0; path=/${domain}`;
               }
             });
+          try {
+            localStorage.removeItem('oaiq_consent');
+            Object.keys(sessionStorage)
+              .filter((key) => key.startsWith('oaiq_'))
+              .forEach((key) => sessionStorage.removeItem(key));
+          } catch {
+            // storage blocked: nothing was kept
+          }
           location.reload();
         }
       });

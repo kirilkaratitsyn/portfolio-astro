@@ -6,3 +6,7 @@ export const CLARITY_ID = 'z464dtme6f';
 // the form reports one conversion after it was sent (lib/track.ts). Enhanced conversions stay off: no form data to Google.
 export const ADS_ID = 'AW-18597779170';
 export const ADS_FORM_SENT = 'AW-18597779170/RLCLCN6LkMAdEOKtjqRF';
+
+// OpenAI (ChatGPT) ads conversion tracking: the Pixel ID from Ads Manager > Conversions > Data sources. Empty = off.
+// Unlike the two above, its script never runs in a page with a form: see lib/openai-ads.ts.
+export const OPENAI_PIXEL_ID = '';

@@ -4,18 +4,16 @@
 // the visit (session storage, entry `first-touch`, gone when the tab closes); without it, only the current page counts.
 // No identifiers, no form input: just the campaign tags, the referring site and the first path. See the privacy policy.
 
-export type Source = { utm: string; ref: string; land: string };
+import { allows } from './consent';
+
+/** `oppref` is the click ID of a ChatGPT ad. It goes to OpenAI only (lib/openai-ads.ts), never into the form message. */
+export type Source = { utm: string; ref: string; land: string; oppref?: string };
 
 const KEY = 'first-touch';
 const UTM = ['utm_source', 'utm_medium', 'utm_campaign'];
 
-const consented = () => {
-  try {
-    return localStorage.getItem('consent-analytics') === 'granted';
-  } catch {
-    return false;
-  }
-};
+// Any "Accept" counts: remembering the source was part of the question from the start.
+const consented = () => allows('clarity');
 
 /** The source this page alone can tell: its campaign tags and a referrer from another site (origin and path only). */
 function here(): Source {
@@ -28,7 +26,7 @@ function here(): Source {
   } catch {
     // an odd referrer is no source
   }
-  return { utm, ref, land: location.pathname };
+  return { utm, ref, land: location.pathname, oppref: params.get('oppref')?.slice(0, 2000) || undefined };
 }
 
 const current = here();
@@ -46,7 +44,9 @@ function stored(): Source | null {
 export function remember() {
   if (!consented()) return;
   try {
-    if (!stored() && (current.utm || current.ref)) sessionStorage.setItem(KEY, JSON.stringify(current));
+    const first = stored();
+    if (!first && (current.utm || current.ref || current.oppref)) sessionStorage.setItem(KEY, JSON.stringify(current));
+    else if (first && current.oppref) sessionStorage.setItem(KEY, JSON.stringify({ ...first, oppref: current.oppref }));
   } catch {
     // storage blocked: the current page still counts
   }
@@ -64,6 +64,9 @@ export function forget() {
 export function source(): Source {
   return (consented() && stored()) || current;
 }
+
+/** The ChatGPT ad click of this visit, if there was one. */
+export const adClick = () => current.oppref || (consented() && stored()?.oppref) || '';
 
 /** Booking buttons carry the source into Cal.com: utm_* go into the booking's tracking, the referrer into its metadata. */
 export function tagBookings() {
