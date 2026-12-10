@@ -109,21 +109,22 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
     <a href={localizePath(locale, '/services')} class="text-sm font-medium text-mute hover:text-ink">← {copy.back}</a>
 
     <div class="relative">
-    <header class="relative z-[2] mt-8 max-w-4xl">
+    {/* Phones: the buttons come before the three points, or the cookie banner covers them on the first screen. */}
+    <header class="relative z-[2] mt-8 flex max-w-4xl flex-col items-start">
       {/* The person first: photo, name and Upwork record above the heading (first-screen check 07.12.2026). */}
       <PersonBadge locale={locale} class="mb-6 md:mb-8" />
       <h1 class="intro-lift font-head text-[clamp(34px,9vw,48px)] font-bold leading-[0.98] tracking-[-0.03em] md:text-[84px]">{service.title}</h1>
       <p class="mt-6 max-w-2xl text-lg leading-relaxed text-mute md:mt-8 md:text-xl">{service.lead}</p>
       {service.points && (
-        <ul class="mt-5 grid max-w-2xl gap-2 text-[16px] leading-snug md:text-lg">
+        <ul class="order-2 mt-7 grid max-w-2xl gap-2 text-[16px] leading-snug md:order-none md:mt-5 md:text-lg">
           {service.points.map((point) => (
             <li class="flex gap-2.5"><span aria-hidden="true" class="mt-[0.15em] text-blue">✓</span>{point.href ? <a href={point.href} class="font-semibold text-blue-dark underline-offset-4 hover:underline">{point.text} →</a> : <span>{point.text}</span>}</li>
           ))}
         </ul>
       )}
-      <div class="mt-8 flex flex-wrap items-center gap-4">
+      <div class="order-1 mt-6 flex flex-wrap items-center gap-4 md:order-none md:mt-8">
         <CalButton class="inline-flex rounded-full bg-blue-deep px-7 py-[15px] text-[16px] font-semibold text-white">{t.header.bookCall}</CalButton>
-        <a href="#contact" class="text-[16px] font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.title} →</a>
+        <a href="#shop-check" class="text-[16px] font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.title} →</a>
       </div>
     </header>
     {
@@ -214,7 +215,7 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
       </ol>
       <div class="mt-10 flex flex-wrap items-center gap-4 md:mt-12">
         <CalButton class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-ink">{t.header.bookCall}</CalButton>
-        <a href="#contact" class="text-[16px] font-semibold text-white hover:underline">{t.contact.shopCheck.title} →</a>
+        <a href="#shop-check" class="text-[16px] font-semibold text-white hover:underline">{t.contact.shopCheck.title} →</a>
       </div>
     </div>
    </section>

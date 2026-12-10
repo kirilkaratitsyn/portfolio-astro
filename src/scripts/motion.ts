@@ -38,9 +38,14 @@ export async function init() {
   // Triggers made in separate tasks: put them in page order, then measure.
   ScrollTrigger.sort();
   ScrollTrigger.refresh();
+  const land = landOnHash(lenis);
+  land();
 
   // Fonts and lazy images move things: measure again.
-  document.fonts.ready.then(() => ScrollTrigger.refresh());
+  document.fonts.ready.then(() => {
+    ScrollTrigger.refresh();
+    land();
+  });
   // Anything that later changes the length of the page (an FAQ answer opened, a Services row on a phone, the editor's
   // demo) moves every trigger below it: measure again once the page has settled at its new length.
   let length = document.documentElement.scrollHeight;
@@ -51,12 +56,41 @@ export async function init() {
     settle = window.setTimeout(() => {
       ScrollTrigger.refresh();
       length = document.documentElement.scrollHeight;
+      land();
     }, 200);
   }).observe(document.body);
   if (lenis) window.addEventListener('resize', () => lenis.resize());
 }
 
 /* ---------------------------------------------------------------- scroll feel */
+
+/**
+ * A link that ends at a section (an ad to /de#shop-check): refresh() above cancels the browser's own smooth scroll and
+ * the visitor stays at the top. Go there at once, and again when the page settles at a new length, until the visitor
+ * scrolls or taps, or five seconds have passed.
+ */
+function landOnHash(lenis: Lenis | null) {
+  let id = location.hash.slice(1);
+  try {
+    id = decodeURIComponent(id);
+  } catch {
+    // A broken % in the address: take it as it is, the rest of the motion must still start.
+  }
+  const target = id ? document.getElementById(id) : null;
+  // A reload or the back button keeps the place the browser restored.
+  const entry = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+  let done = !target || (entry !== undefined && entry.type !== 'navigate');
+  const stop = () => (done = true);
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((type) => addEventListener(type, stop, { once: true, passive: true }));
+  setTimeout(stop, 5000);
+  return () => {
+    if (done || !target) return;
+    const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+    const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - margin);
+    if (lenis) lenis.scrollTo(top, { immediate: true, force: true });
+    else window.scrollTo({ top, behavior: 'instant' });
+  };
+}
 
 function smoothScroll() {
   if (!fine) return null;
