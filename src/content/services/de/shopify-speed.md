@@ -2,8 +2,8 @@
 order: 3
 kind: speed
 title: "Shopify schneller machen"
-seoTitle: "Shopify Ladezeit verbessern: schlankes Theme statt Apps"
-description: "Ich mache Ihren Shopify-Shop schneller: schlankes Theme, weniger Bezahl-Apps, Produktdaten aus Metafeldern, Weiterleitungen aus der Search Console."
+seoTitle: "Shopify Ladezeit verbessern: Performance-Optimierung ohne neue Apps"
+description: "Shopify-Shop langsam? Ich verbessere Ladezeit und Geschwindigkeit: schlankes Theme, weniger App-Skripte, Daten aus Metafeldern. Pedchem: Mobile-PageSpeed live 57 → 82."
 lead: "Ein langsamer Shopify-Shop kostet Umsatz und Rankings, oft wegen eines schweren Themes und vieler Apps. Ich baue den Shop schlank neu auf, während der alte weiter verkauft."
 audience:
   - "Shops, die viele Apps langsam gemacht haben."
@@ -40,12 +40,15 @@ alsoCases:
 caseText:
   - "Ein Shop für Schädlingsbekämpfung, vom Flex-Theme auf Enterprise, ohne Bezahl-Apps."
   - "Datentabellen aus Metafeldern auf 323 Produkten, Weiterleitungen aus Search-Console-Daten."
-  - "Im Labortest erreichte das neue Theme 96 Punkte für Performance, das alte 57."
+  - "Mobile-PageSpeed live von 57 auf 82 (Median aus drei Messungen), LCP von 12,0 auf 4,2 Sekunden."
+  - "28 Tage nach dem Go-live in Googles Felddaten: LCP (p75) von 3,0 auf 1,5 Sekunden."
 faq:
   - q: "Brauche ich ein neues Theme?"
     a: "Nicht immer, manchmal reicht das Aufräumen von Apps und Skripten. Bei Pedchem brachten das Entfernen des Überbleibsels einer deinstallierten App und ein schlankeres Theme den Mobile-PageSpeed live von 57 auf 82."
-  - q: "Was bedeutet 96 statt 57?"
-    a: "Das ist der Performance-Wert im Labortest (Lighthouse), neues Theme gegen altes. Echte Nutzerdaten sammelt Google erst nach dem Go-live."
+  - q: "Warum ist mein Shopify-Shop langsam?"
+    a: "Meist bremsen ein schweres Theme, Skripte vieler Apps und große Bilder. Bei Pedchem lud außerdem noch der Rest einer längst deinstallierten App mit."
+  - q: "Sieht Google den Unterschied?"
+    a: "Ja, mit etwas Verzögerung. Bei Pedchem zeigte die Search Console 28 Tage nach dem Go-live 436 mobile URLs als gut, vorher standen 460 auf «Verbesserung erforderlich»."
   - q: "Verkauft mein Shop während der Arbeit weiter?"
     a: "Ja. Ich baue im unveröffentlichten Test-Theme, live geht es erst nach Ihrer Freigabe."
   - q: "Leidet dabei mein SEO?"

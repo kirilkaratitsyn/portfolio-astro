@@ -2,8 +2,8 @@
 order: 3
 kind: speed
 title: "Making your Shopify store faster"
-seoTitle: "Shopify Speed Optimization: a Lean Theme, Fewer Apps"
-description: "I make your Shopify store faster: a lean theme, fewer paid apps, product data from metafields and redirects from Search Console."
+seoTitle: "Slow Shopify Store? Speed Optimization Without New Apps"
+description: "Why is your Shopify store slow? I fix load time with a lean theme, fewer app scripts and data from metafields. Pedchem: live mobile PageSpeed 57 to 82."
 lead: "A slow Shopify store costs sales and rankings, often because of a heavy theme and many apps. I rebuild the store lean while the old one keeps selling."
 audience:
   - "Stores that many apps have made slow."
@@ -40,12 +40,15 @@ alsoCases:
 caseText:
   - "A pest control store, moved from the Flex theme to Enterprise, with no paid apps."
   - "Spec charts from metafields on 323 products, redirects from Search Console data."
-  - "In a lab test the new theme scored 96 for performance, the old one 57."
+  - "Live mobile PageSpeed from 57 to 82 (median of three runs), LCP from 12.0 to 4.2 seconds."
+  - "28 days after go-live, in Google's field data: LCP (p75) from 3.0 to 1.5 seconds."
 faq:
   - q: "Do I need a new theme?"
     a: "Not always, sometimes cleaning up apps and scripts is enough. At Pedchem, removing the leftover of an uninstalled app and a leaner theme took live mobile PageSpeed from 57 to 82."
-  - q: "What does 96 against 57 mean?"
-    a: "It is the performance score in a lab test (Lighthouse), new theme against old. Google collects real user data only after go-live."
+  - q: "Why is my Shopify store slow?"
+    a: "Usually a heavy theme, scripts from many apps and large images. At Pedchem the leftover of a long-uninstalled app was still loading too."
+  - q: "Will Google see the difference?"
+    a: "Yes, with some delay. 28 days after go-live, Search Console showed 436 mobile URLs as good at Pedchem; before, 460 were marked «needs improvement»."
   - q: "Does my store keep selling during the work?"
     a: "Yes. I build on an unpublished preview theme, and it goes live only after your approval."
   - q: "Will my SEO suffer?"
