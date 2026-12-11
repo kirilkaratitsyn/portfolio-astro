@@ -1,11 +1,11 @@
 ---
 publishedAt: 2026-11-12
-updatedAt: 2026-11-12
+updatedAt: 2026-12-11
 title: "Shopify consulting: when it is worth it and how to prepare for the conversation"
-seoTitle: "Shopify consulting: when it pays off and how to prepare"
+seoTitle: "Shopify Consulting: What You Get and When It Pays Off"
 date: 12 November 2026
 readingTime: 5 min
-excerpt: "Shopify consulting: intro call, Shop-Check, paid session or ongoing support. When you do not need it, what to prepare and what you should get at the end."
+excerpt: "Shopify consulting before you hire: free intro call, store review, paid consultation or ongoing support. When you need it, what to ask and what to get in writing."
 image: /og/projects/lineargent.jpg
 topic: support
 tags:
@@ -14,7 +14,7 @@ tags:
   - Support
 ---
 
-"Shopify consulting" can mean many things: a free intro call, a written review of your store, a paid session on one specific question, or a fixed contact person over months. If you know beforehand what you need, you get more out of the conversation.
+Shopify consulting means that someone looks at your own store and plans and tells you what to do next. The word covers many things: a free intro call, a written review of your store, a paid session on one specific question, or a fixed contact person over months. If you know beforehand what you need, you get more out of the conversation.
 
 ## When consulting is worth it
 
@@ -89,6 +89,10 @@ Write down beforehand:
 I am a Shopify developer, not a marketing, tax or legal consultant. It starts with the [free Shop-Check](#contact): I look at what is visible from the outside, without access to your account, and write down what stands out. Via "Book a Call" you can book a free intro call, in English or German. If the work suits me, you get a fixed-price quote after the briefing.
 
 ## Frequently asked questions
+
+**What does a Shopify consultant do?** They look at your store, your apps and your plans, answer a specific question, such as a platform move or trade prices, and write down the next steps. Some also build the result, others only advise. Ask which of the two you are getting.
+
+**What is the difference between a free and a paid Shopify consultation?** The free call clarifies what this is about and whether the person is a fit. A paid consultation works through one specific question and ends with a written result that another developer can use too.
 
 **Is the intro call really free?** With me, yes.
 

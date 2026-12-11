@@ -55,6 +55,8 @@ Profis brauchen mehr Informationen als Endkunden. Bei Orska kommen Inhaltsstoffe
 
 Nicht unbedingt. Laut Shopify-Hilfe ist Shopify B2B in den Tarifen Basic, Grow, Advanced und Plus verfügbar. Plus ergänzt unter anderem unbegrenzt viele Kataloge, Anzahlungen und Teilzahlungen. Was Sie davon brauchen, kläre ich mit Ihnen im Erstgespräch, bevor Sie den Tarif wechseln. Mehr dazu: [Shopify Plus: Was der Tarif freischaltet](/de/blog/shopify-plus-wann-lohnt).
 
+Sind Tarif, Kataloge und Freigabe der Händler noch offen, klären Sie das vor dem Angebot: [Shopify Beratung: wann sie sich lohnt](/de/blog/shopify-beratung).
+
 ## Checkliste vor dem Start
 
 - Wer gilt als Händler, und wie wird er freigegeben?

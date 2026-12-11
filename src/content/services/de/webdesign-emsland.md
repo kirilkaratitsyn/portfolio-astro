@@ -2,7 +2,7 @@
 order: 106
 title: "Webdesign für das Emsland"
 seoTitle: "Webdesign Emsland: Website erstellen lassen"
-description: "Webdesign Emsland: Website, Produktseiten oder Onlineshop erstellen lassen, für Betriebe von Lingen bis Papenburg. Ein Ansprechpartner, Festpreis nach Briefing."
+description: "Webdesign und Webentwicklung im Emsland: Homepage, Website oder Onlineshop erstellen lassen, von Lingen bis Papenburg. Ein Ansprechpartner, Festpreis."
 lead: "Das Emsland ist groß, von Lingen bis Papenburg. Ich baue Websites und Onlineshops für Betriebe aus dem ganzen Landkreis, die Zusammenarbeit läuft per Videocall und E-Mail. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
 area:
   place: "Emsland"
@@ -47,6 +47,10 @@ articleSlug: shopify-shop-erstellen-lassen-kosten
 faq:
   - q: "Kommen Sie zu uns ins Emsland?"
     a: "Ich arbeite von Bad Bentheim aus, die Projekte laufen per Videocall und E-Mail. Ein Termin im südlichen Emsland ist nach Absprache möglich."
+  - q: "Sind Sie eine Internetagentur?"
+    a: "Nein, ich bin freiberuflicher Entwickler. Sie sprechen direkt mit der Person, die Ihre Website baut. Brauchen Sie Fotos, Texte und Werbung gleichzeitig aus einer Hand, passt eine Agentur besser."
+  - q: "Kann ich im Emsland auch nur eine Homepage erstellen lassen?"
+    a: "Ja. Eine Homepage mit Leistungen, Ansprechpartnern und Anfrageformular baue ich auch ohne Shop."
   - q: "Brauchen wir einen Onlineshop oder reicht eine Website?"
     a: "Für erklärungsbedürftige Produkte reicht oft eine Website mit Anfrageformular. Ein Shop lohnt sich, wenn Kunden direkt bestellen und bezahlen sollen, und lässt sich später ergänzen."
   - q: "Was kostet eine Website?"

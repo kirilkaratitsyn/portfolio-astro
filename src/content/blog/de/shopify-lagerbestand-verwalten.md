@@ -128,7 +128,7 @@ Die Grundeinstellungen setzen Sie selbst. Hilfe lohnt sich, wenn:
 - ein Lager- oder ERP-System per API angebunden wird,
 - mehrere Standorte und Fulfillment-Apps zusammenspielen müssen.
 
-Verwandt sind [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und [Shopify Bundles erstellen](/de/blog/shopify-bundles-erstellen). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Bei diesen Punkten hilft ein [freiberuflicher Shopify-Entwickler](/de/services/shopify-freelancer), der Theme und Schnittstellen kennt. Verwandt sind [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und [Shopify Bundles erstellen](/de/blog/shopify-bundles-erstellen). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
 

@@ -74,6 +74,8 @@ Beim reinen Theme-Wechsel bleiben die Adressen von Produkten und Kollektionen gl
 - **Festpreis nach dem Briefing**, mit festgelegtem Umfang. Wer ohne Gespräch eine Summe nennt, kennt Ihren Shop nicht.
 - **Nach dem Go-live**: ein Zeitfenster für Korrekturen und wer sich danach kümmert, siehe [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).
 
+Wie ich selbst an einem solchen Auftrag arbeite, vom Festpreis-Angebot bis zur Freigabe, steht auf der Seite [Shopify-Freelancer in Deutschland](/de/services/shopify-freelancer).
+
 Niemand kann seriös garantieren, dass ein neues Design mehr verkauft oder höher rankt. Zusagen lässt sich ein klarerer Aufbau, ein Shop, der am Handy wie am Desktop funktioniert, und ein Wechsel ohne Verkaufspause.
 
 ## Der Go-live: so gehen Sie vor

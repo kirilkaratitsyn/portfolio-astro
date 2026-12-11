@@ -131,7 +131,7 @@ Einen einfachen Abo-Plan legen Sie selbst in der App an. Hilfe lohnt sich, wenn:
 - ein bestehendes Abo-System migriert werden soll
 - Checkout und Kundenkonto angepasst werden müssen
 
-Danach gehört die Einrichtung in die laufende Pflege, siehe [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).
+Als [Shopify-Entwickler für Shops in ganz Deutschland](/de/services/shopify-freelancer) baue ich das in einer unveröffentlichten Kopie Ihres Themes, der Live-Shop verkauft weiter. Danach gehört die Einrichtung in die laufende Pflege, siehe [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
 

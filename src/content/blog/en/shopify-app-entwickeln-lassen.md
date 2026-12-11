@@ -51,7 +51,7 @@ Fees of a ready-made app: most go through your Shopify bill, some third-party ap
 
 ## How Shopify custom app development runs, step by step
 
-This is the order I keep for custom app projects. It turns the points above into a plan you can check.
+This is the order I keep for custom app projects. What I build is listed under [custom Shopify app development](/services/shopify-app-entwicklung). It turns the points above into a plan you can check.
 
 1. **Briefing:** what should happen, for whom, with which data. In the same conversation: would a ready-made app or a theme change be enough?
 2. **Written scope:** what the app does and what it doesn't, which API scopes it will request and how you will accept it.

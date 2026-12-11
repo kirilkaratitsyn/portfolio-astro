@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-10-25
-updatedAt: 2026-11-20
+updatedAt: 2026-12-11
 title: "Shopify Flow: Abläufe im Shop automatisieren, ohne Code"
+seoTitle: "Shopify Flow: App, Beispiele und Workflows ohne Code"
 date: 25. Oktober 2026
 readingTime: 7 Min
-excerpt: "Shopify Flow für Händler ohne Technik: Trigger, Bedingungen, Aktionen, Vorlagen, Testen und Fehler. Was die kostenlose App kann und wo ihre Grenzen liegen."
+excerpt: "Shopify Flow ist die kostenlose App für Abläufe ohne Code: Beispiele für Bestellungen, Lager und Versand, Vorlagen, Testen und wo ihre Grenzen liegen."
 image: /og/projects/orska-rituals.jpg
 topic: support
 tags:
@@ -123,7 +124,7 @@ Einfache Workflows aus Vorlagen richten Sie selbst ein. Hilfe lohnt sich, wenn:
 
 - ein Ablauf Daten aus Metafeldern braucht, siehe [Shopify Metafelder und Metaobjekte](/de/blog/shopify-metafelder-metaobjects),
 - Flow mit externen Systemen über HTTP oder die Admin-API sprechen soll,
-- ein Ablauf mehrere Apps verbindet,
+- ein Ablauf mehrere Apps verbindet oder Flow eine Aktion fehlt, siehe [Shopify Automatisierung mit Flow, Webhooks und API](/de/services/shopify-automatisierung),
 - Großhandelskunden automatisch freigeschaltet werden sollen, wie bei [Shopify B2B und Großhandel](/de/services/shopify-b2b).
 
 Danach gehören die Workflows in die laufende Pflege, siehe [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).
@@ -131,6 +132,10 @@ Danach gehören die Workflows in die laufende Pflege, siehe [Shopify Wartung und
 ## Häufige Fragen
 
 **Kostet Shopify Flow etwas?** Laut Hilfe ist Flow eine kostenlose App in den Tarifen Basic, Grow, Advanced und Plus.
+
+**Was kann Flow in der Auftragsabwicklung übernehmen?** Beispiele aus der Hilfe: Bestellungen taggen, riskante Bestellungen stornieren, den Versand zurückhalten oder anfordern, das Logistik-Team bei eiligen Bestellungen informieren und an offene Zahlungen erinnern.
+
+**Brauche ich neben Flow weitere Apps zur Automatisierung?** Für Abläufe innerhalb von Shopify oft nicht. Viele Vorlagen nutzen aber Trigger oder Aktionen anderer Apps, dann muss der passende Connector installiert sein.
 
 **Kann Flow E-Mails an Kunden schicken?** Send internal email ist für das eigene Team gedacht. Für Kunden verweist die Hilfe auf Marketing-Automatisierungen.
 

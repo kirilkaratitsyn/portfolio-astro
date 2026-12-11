@@ -95,7 +95,7 @@ Für Silk Tallow, eine natürliche Hautpflegemarke, habe ich eine Mystery-Gift- 
 
 ## Wann ein Entwickler hilft
 
-Für ein Geschenk, das der Kunde selbst einlegt, brauchen Sie keinen. Eigene Logik lohnt sich erst, wenn der Ablauf für Kunden sonst zu umständlich ist: Das Geschenk soll automatisch erscheinen, Aktionen variieren nach Markt oder Sprache oder mehrere Aktionen spielen zusammen. Siehe [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und für die laufende Pflege [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Für ein Geschenk, das der Kunde selbst einlegt, brauchen Sie keinen. Eigene Logik lohnt sich erst, wenn der Ablauf für Kunden sonst zu umständlich ist: Das Geschenk soll automatisch erscheinen, Aktionen variieren nach Markt oder Sprache oder mehrere Aktionen spielen zusammen. Solche einzelnen Funktionen sind ein typischer Auftrag für einen [Shopify-Freelancer](/de/services/shopify-freelancer): klarer Umfang, gebaut in einer Kopie des Themes. Siehe auch [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und für die laufende Pflege [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
 

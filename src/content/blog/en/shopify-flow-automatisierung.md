@@ -124,7 +124,7 @@ You can set up simple workflows from templates yourself. Help is worth it when:
 
 - a workflow needs data from metafields, see [Shopify metafields and metaobjects](/blog/shopify-metafelder-metaobjects),
 - Flow should talk to external systems via HTTP or the Admin API,
-- a workflow connects several apps,
+- a workflow connects several apps or Flow lacks an action, see [Shopify workflow automation as a service](/services/shopify-automatisierung),
 - wholesale customers should be approved automatically, as with [Shopify B2B and wholesale](/services/shopify-b2b).
 
 After that, the workflows belong to ongoing care, see [Shopify maintenance and support](/blog/shopify-wartung-betreuung).
