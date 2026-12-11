@@ -399,10 +399,10 @@
   },
   "consent": {
     "label": "Cookie settings",
-    "text": "May I use Microsoft Clarity (heatmaps and recordings of visits) and conversion tracking from Google Ads and OpenAI (measures whether an ad on Google or in ChatGPT led to an enquiry)? They set cookies. Without your OK, nothing is loaded.",
+    "text": "May I set cookies to analyse visits and measure ads? Data then goes to Microsoft, Google and OpenAI.",
     "accept": "Accept",
     "decline": "Decline",
-    "more": "Privacy policy",
+    "more": "Details",
     "settings": "Cookie settings"
   },
   "stats": {

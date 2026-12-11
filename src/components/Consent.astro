@@ -8,7 +8,8 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = useTranslations(locale);
-const privacy = locale === 'de' ? '/de/datenschutz' : '/privacy';
+// The notice itself is short; the section it links to names every service, cookie and storage time.
+const privacy = locale === 'de' ? '/de/datenschutz#6-cookies-und-analyse' : '/privacy#6-cookies-and-analytics';
 ---
 
 {

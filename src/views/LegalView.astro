@@ -21,6 +21,6 @@ const { locale, path, title, description, switchLinks } = Astro.props;
 <BaseLayout title={title} description={description} path={path} locale={locale} robots="noindex,follow" alternates={false} switchLinks={switchLinks}>
   <article class="mx-auto max-w-[860px] px-5 pb-24 pt-36 md:px-10 md:pb-32 md:pt-44">
     <h1 class="font-head text-[44px] font-bold leading-[1] tracking-[-0.03em] md:text-[64px]">{title}</h1>
-    <div class="legal mt-10 md:mt-14"><slot /></div>
+    <div class="legal mt-10 md:mt-14 [&_h2]:scroll-mt-24"><slot /></div>
   </article>
 </BaseLayout>
