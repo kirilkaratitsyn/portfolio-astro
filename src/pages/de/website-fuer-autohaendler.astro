@@ -46,7 +46,7 @@ const excluded = [
 
 const steps = [
   { title: 'Sie schreiben mir', text: 'Ein Link zu Ihren Anzeigen und ein paar Zeilen reichen.' },
-  { title: 'Ich antworte', text: 'Innerhalb von zwei Werktagen, mit Rückfragen oder einem Vorschlag.' },
+  { title: 'Ich antworte', text: 'Innerhalb von 24 Stunden, mit Rückfragen oder einem Vorschlag.' },
   { title: 'Umfang und Preis stehen schriftlich', text: 'Bevor ich anfange, wissen Sie, was Sie bekommen und was es kostet.' },
   { title: 'Sie prüfen und zahlen je Etappe', text: 'Sie zahlen Etappe für Etappe, und nur für Ergebnisse, die Sie geprüft haben.' },
 ];
@@ -140,7 +140,7 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
             <a href="#contact" class={`${pill} bg-blue-deep text-white hover:bg-blue-dark`}>Seite für meinen Bestand anfragen</a>
             <a href="#ausprobieren" class={`${pill} bg-white text-ink hover:bg-ink hover:text-white`}>Erst ausprobieren</a>
           </div>
-          <p class="mt-3 text-[15px] text-mute">Die Anfrage ist kostenlos und unverbindlich. Antwort innerhalb von zwei Werktagen.</p>
+          <p class="mt-3 text-[15px] text-mute">Die Anfrage ist kostenlos und unverbindlich. Antwort innerhalb von 24 Stunden.</p>
         </div>
         <TopRated locale={locale} class="shrink-0" />
       </div>
@@ -274,7 +274,7 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
     <div class="on-blue rounded-[28px] bg-blue px-6 py-10 text-white md:px-16 md:py-16">
       <h2 class="max-w-[820px] font-head text-[34px] font-bold leading-[1.02] tracking-[-0.025em] md:text-[64px]">Zeigen Sie mir Ihren Bestand</h2>
       <p class="mt-5 max-w-[620px] text-lg leading-relaxed text-white/90">
-        Ein Link zu Ihren Anzeigen hilft. Sie bekommen innerhalb von zwei Werktagen eine Antwort, kostenlos und unverbindlich.
+        Ein Link zu Ihren Anzeigen hilft. Sie bekommen innerhalb von 24 Stunden eine Antwort, kostenlos und unverbindlich.
       </p>
       <form data-contact-form action="/api/contact" method="post" class="mt-8 grid max-w-[720px] gap-5 md:grid-cols-2">
         <label class="text-[15px] font-medium">{f.email}<input type="email" name="email" required autocomplete="email" class={input} /></label>
@@ -301,8 +301,8 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
         </div>
         <p class="text-[15px] leading-snug text-white/90 md:col-span-2">Umfang und Preis stehen schriftlich, bevor etwas beginnt.</p>
         <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium md:col-span-2" hidden></p>
-        <!-- Own wording: this page promises an answer within two working days; the shared form.sent now promises the Shop-Check in 24 hours. -->
-        <p data-form-sent hidden>Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von zwei Werktagen von mir.</p>
+        <!-- Own wording: this page promises an answer to a dealer enquiry within 24 hours; the shared form.sent speaks of the Shop-Check. -->
+        <p data-form-sent hidden>Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von 24 Stunden von mir.</p>
         <p data-form-failed hidden>{f.failed}</p>
       </form>
       <p class="mt-8 max-w-[720px] border-t border-white/25 pt-6 text-[16px] leading-relaxed text-white/90">
