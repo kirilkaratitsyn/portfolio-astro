@@ -274,7 +274,7 @@
     "sendMessage": "Send Message",
     "shopCheck": {
       "title": "Free store check",
-      "text": "Send your store URL. Within two working days you get a short written list: what slows your store down, what costs you sales and what I would fix first. No call, no obligation, no store access needed.",
+      "text": "Send your store URL. Within 24 hours you get a short written list: what slows your store down, what costs you sales and what I would fix first. No call, no obligation, no store access needed.",
       "cta": "Free store check",
       "hook": "How is your store doing?",
       "button": "Request a store check"
@@ -301,7 +301,7 @@
       "phone": "Phone number for the call",
       "send": "Send",
       "sending": "Sending…",
-      "sent": "Thank you! Your message has arrived. You will hear from me within two working days.",
+      "sent": "Thank you! Your message has arrived. You will hear from me within 24 hours.",
       "failed": "Sorry, that did not work. Please write to me directly at kiril@karatitsyn.com.",
       "privacy": "I use your details only to reply to you. More in the",
       "privacyLink": "privacy policy"
@@ -1061,6 +1061,6 @@
         "text": "The first changes I would make, in order, so you know where to start."
       }
     ],
-    "terms": "Within two working days. A short written list. No obligation, no sales call."
+    "terms": "Within 24 hours. A short written list. No obligation, no sales call."
   }
 }
