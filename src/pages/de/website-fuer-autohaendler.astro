@@ -301,7 +301,8 @@ const pill = 'inline-flex justify-center rounded-full px-7 py-[15px] text-[16px]
         </div>
         <p class="text-[15px] leading-snug text-white/90 md:col-span-2">Umfang und Preis stehen schriftlich, bevor etwas beginnt.</p>
         <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium md:col-span-2" hidden></p>
-        <p data-form-sent hidden>{f.sent}</p>
+        <!-- Own wording: this page promises an answer within two working days; the shared form.sent now promises the Shop-Check in 24 hours. -->
+        <p data-form-sent hidden>Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von zwei Werktagen von mir.</p>
         <p data-form-failed hidden>{f.failed}</p>
       </form>
       <p class="mt-8 max-w-[720px] border-t border-white/25 pt-6 text-[16px] leading-relaxed text-white/90">

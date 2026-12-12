@@ -17,9 +17,9 @@ const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, sou
 
 /** What a visitor sees when the form was sent without scripts (a plain HTML post). */
 const PAGES = {
-  de: { ok: 'Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von zwei Werktagen von mir.', fail: 'Das hat leider nicht geklappt. Schreiben Sie mir bitte direkt an kiril@karatitsyn.com.', back: 'Zurück' },
-  uk: { ok: 'Дякую! Повідомлення надіслано. Я відповім протягом двох робочих днів.', fail: 'На жаль, не вдалося надіслати. Напишіть мені напряму на kiril@karatitsyn.com.', back: 'Назад' },
-  en: { ok: 'Thank you! Your message has arrived. You will hear from me within two working days.', fail: 'Sorry, that did not work. Please write to me directly at kiril@karatitsyn.com.', back: 'Back' },
+  de: { ok: 'Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von 24 Stunden von mir.', fail: 'Das hat leider nicht geklappt. Schreiben Sie mir bitte direkt an kiril@karatitsyn.com.', back: 'Zurück' },
+  uk: { ok: 'Дякую! Повідомлення надіслано. Я відповім протягом 24 годин.', fail: 'На жаль, не вдалося надіслати. Напишіть мені напряму на kiril@karatitsyn.com.', back: 'Назад' },
+  en: { ok: 'Thank you! Your message has arrived. You will hear from me within 24 hours.', fail: 'Sorry, that did not work. Please write to me directly at kiril@karatitsyn.com.', back: 'Back' },
 };
 const CONFIRM = {
   de: { text: 'Fast geschafft: Bitte bestätigen Sie, dass Ihre Nachricht gesendet werden soll.', send: 'Nachricht senden' },
