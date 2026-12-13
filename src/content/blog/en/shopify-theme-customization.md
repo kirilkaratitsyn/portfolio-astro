@@ -91,7 +91,7 @@ When the wish list gets long, the old theme may no longer be the right foundatio
 
 ## Frequently asked questions
 
-**Freelancer or agency for a theme customization?** For individual changes one person who writes Liquid is often enough. Questions to ask any provider: [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur). I am a freelancer myself.
+**Freelancer or agency for a theme customization?** For individual changes one person who writes Liquid is often enough. Questions to ask any provider: [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur). I am a freelancer myself; what I take on is on the [Shopify freelancer](/services/shopify-freelancer) page.
 
 **Can I keep editing my theme in the editor afterwards?** Yes, if the customizations are built as sections and settings. That is how I build them.
 

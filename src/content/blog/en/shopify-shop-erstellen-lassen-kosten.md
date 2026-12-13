@@ -69,7 +69,7 @@ The more the theme itself does, the fewer apps you need and the smaller the runn
 
 **Hourly rate:** you pay for the time spent. That fits an open scope, for example ongoing support. You only know the final price at the end.
 
-**Fixed price:** you know the price beforehand, and the risk of extra effort lies with the developer. For that the scope must be described clearly in the briefing. For projects with a clear scope I work with a **fixed price after the briefing**.
+**Fixed price:** you know the price beforehand, and the risk of extra effort lies with the developer. For that the scope must be described clearly in the briefing. For projects with a clear scope I work with a **fixed price after the briefing**. Who you work with and what else I take on is on the [Shopify freelancer](/services/shopify-freelancer) page.
 
 ## What it roughly costs with me
 
@@ -111,6 +111,8 @@ Quotes are only comparable if they describe the same thing. Check:
 **Which costs come after launch?** The Shopify plan, paid apps, the domain, payment fees per order and, if needed, upkeep and further development.
 
 **What does a Shopify store cost with you?** From €500 for a store on a ready-made theme, from €1,500 with a custom design and from €2,000 for a migration from another system, each excl. VAT. You get the firm number for your store after the briefing.
+
+**How do I get a quote for a Shopify store setup?** After a short intro call we put scope, pages and features in a written briefing. The fixed-price quote is based on that briefing.
 
 **Can I start with a small scope and extend later?** Yes. A store grows well in stages when the foundation is clean.
 

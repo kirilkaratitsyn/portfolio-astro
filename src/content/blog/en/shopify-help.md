@@ -55,7 +55,7 @@ Note down five details:
 
 ## One-off help or ongoing support?
 
-Some stores only need a quick fix now and then. Others change something all the time: new campaigns, new markets, new features. Then a fixed technical contact who knows the store is worth it.
+Some stores only need a quick fix now and then. Others change something all the time: new campaigns, new markets, new features. Then a fixed technical contact who knows the store is worth it. That is how I work as a [Shopify freelancer](/services/shopify-freelancer): one contact for the build, fixes and ongoing support.
 
 More in [Shopify maintenance and support](/blog/shopify-wartung-betreuung). One ongoing example from my work is [Elanora Skin](/projects/elanora-skin), since late 2025.
 
