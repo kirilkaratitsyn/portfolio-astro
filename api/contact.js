@@ -200,7 +200,7 @@ export default {
     const kind = check ? 'Shop-Check' : umzug ? 'Umzug' : 'Anfrage';
     const subject = `${kind}: ${field.shop || field.name || field.email}${source ? ` (via ${source})` : ''}`;
     const text = [
-      check ? 'Kostenloser Shop-Check' : umzug ? 'Umzug zu Shopify: Preis gesichert' : 'Projektanfrage',
+      check ? 'Kostenloser Shop-Check' : umzug ? (field.message.startsWith('Festpreis-Rechner') ? 'Umzug zu Shopify: Preis gesichert' : 'Umzug zu Shopify: Anfrage ohne Rechner') : 'Projektanfrage',
       '',
       `Name: ${field.name || '–'}`,
       `E-Mail: ${field.email}`,
