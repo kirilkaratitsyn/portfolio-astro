@@ -45,6 +45,20 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
     if (callback.checked) phone?.focus();
   });
   form.addEventListener('reset', () => setTimeout(syncPhone));
+  // Coming from the move calculator with a shop already on Shopify (scripts/umzug.ts): its domain goes into the
+  // Shop-Check form, once.
+  const shopField = form.querySelector<HTMLInputElement>('input[name="shop"]');
+  if (shopField && !shopField.value && form.querySelector('input[name="topic"][value="check"]')) {
+    try {
+      const domain = sessionStorage.getItem('shop-check-domain');
+      if (domain) {
+        shopField.value = domain;
+        sessionStorage.removeItem('shop-check-domain');
+      }
+    } catch {
+      /* storage off */
+    }
+  }
   const hidden = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
   hidden('page').value = location.pathname;
   // Filled when the form is sent, so a consent given meanwhile still counts (lib/source.ts).

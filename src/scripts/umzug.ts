@@ -15,7 +15,13 @@ const calc = $('[data-uz-calc]');
 const findings = $('[data-uz-findings]');
 const status = $('[data-uz-status]');
 const nameEl = $('[data-uz-name]');
-const shopifyBox = $('[data-uz-shopify]');
+const scanCard = $('[data-uz-scancard]');
+const shopifyCard = $('[data-uz-shopify]');
+const shopifyFor = $('[data-uz-shopify-for]');
+const shopifyFacts = $('[data-uz-shopify-facts]');
+const grid = $('[data-uz-grid]');
+const aside = $('[data-uz-aside]');
+const wizard = $('[data-uz-wizard]');
 const questions = $<HTMLFormElement>('[data-uz-questions]');
 const steps = $$<HTMLFieldSetElement>('[data-uz-step]', questions);
 const progress = $('[data-uz-progress]');
@@ -287,6 +293,62 @@ function showSamples(domain: string, samples: Record<string, string>) {
   redirectNote.hidden = false;
 }
 
+// ------------------------------------------------------------------------------------------------ already on Shopify
+
+/** A shop on Shopify needs no move: the wizard and the receipt give way to the free Shop-Check (and come back on request). */
+function showShopify(on: boolean) {
+  shopifyCard.hidden = !on;
+  scanCard.hidden = on;
+  wizard.hidden = on;
+  aside.style.display = on ? 'none' : '';
+  grid.style.gridTemplateColumns = on ? 'minmax(0, 1fr)' : '';
+  if (on) barWrap.style.display = 'none';
+  else if (result.hidden) barWrap.style.display = '';
+  if (!on) return;
+  shopifyFor.textContent = scan?.domain ? `für ${scan.domain}` : '';
+  shopifyFactsRender();
+  shopifyCard.focus({ preventScroll: true });
+}
+
+function shopifyFactsRender() {
+  const rows: [string, string][] = [['System', 'Shopify']];
+  const languages = findings.querySelector('[data-key="languages"] > span:last-child')?.textContent;
+  const products = findings.querySelector('[data-key="products"] > span:last-child')?.textContent;
+  if (languages) rows.push(['Sprachen', languages]);
+  if (products) rows.push(['Produkte', products]);
+  shopifyFacts.replaceChildren(
+    ...rows.map(([label, value]) => {
+      const li = document.createElement('li');
+      li.className = 'flex flex-wrap justify-between gap-x-4 border-b border-line pb-2 last:border-0';
+      const a = document.createElement('span');
+      a.className = 'text-mute';
+      a.textContent = label;
+      const b = document.createElement('span');
+      b.className = 'font-semibold';
+      b.textContent = value;
+      li.append(a, b);
+      return li;
+    }),
+  );
+}
+
+// The Shop-Check form on the home page fills its shop field from here (scripts/contact-form.ts); the link itself
+// is counted as cta_shop_check by lib/track.ts.
+$('[data-uz-check]').addEventListener('click', () => {
+  try {
+    if (scan?.domain) sessionStorage.setItem('shop-check-domain', scan.domain);
+  } catch {
+    /* storage off: the visitor types the domain */
+  }
+});
+
+$('[data-uz-move-anyway]').addEventListener('click', () => {
+  showShopify(false);
+  setRadio('system', 'other');
+  render();
+  showStep(0);
+});
+
 // ------------------------------------------------------------------------------------------------ the scan
 
 const FAIL: Record<string, string> = {
@@ -305,7 +367,7 @@ const SYSTEM_FROM_SCAN: Record<string, string> = { shopware5: 'shopware5', shopw
 function open(domain: string) {
   calc.hidden = false;
   findings.replaceChildren();
-  shopifyBox.hidden = true;
+  showShopify(false);
   nameEl.textContent = domain || 'Ihrem Shop';
   // A new scan starts without a product tier; the scan sets one only when it can read the count.
   for (const input of questions.querySelectorAll<HTMLInputElement>('input[name="products"]')) input.checked = false;
@@ -326,7 +388,7 @@ function onEvent(event: string, data: any) {
     finding('platform', 'System', data.label);
     setRadio('system', SYSTEM_FROM_SCAN[data.id] || 'other');
     if (SYSTEM_FROM_SCAN[data.id]) prefilled.set(0, data.label);
-    if (data.id === 'shopify') shopifyBox.hidden = false;
+    if (data.id === 'shopify') showShopify(true);
   } else if (event === 'languages') {
     scan.languages = data.count;
     finding('languages', 'Sprachen', `${data.count}${data.list?.length ? ` (${data.list.join(', ')})` : ''}`);
@@ -364,6 +426,7 @@ function onEvent(event: string, data: any) {
     } else status.textContent = FAIL[data.reason] || FAIL.failed;
   }
   showHint();
+  if (!shopifyCard.hidden) shopifyFactsRender();
   render();
 }
 

@@ -167,15 +167,27 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
 
     <!-- 2.–4. Calculator: scan result, the quiz, receipt. Shown by scripts/umzug.ts. -->
     <section id="rechner" data-uz-calc class={`${wrap} mt-12 scroll-mt-24 md:mt-16`} aria-label="Rechner" hidden>
-      <div class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
+      <div data-uz-grid class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
         <div class="grid gap-5">
-          <div class={card} aria-live="polite">
+          <div data-uz-scancard class={card} aria-live="polite">
             <h2 class="font-head text-[22px] font-bold md:text-[28px]">Scan von <span data-uz-name class="[overflow-wrap:anywhere]">Ihrem Shop</span></h2>
             <ul data-uz-findings class="mt-5 grid gap-2 text-[17px]"></ul>
             <p data-uz-status class="mt-4 text-[15px] text-mute"></p>
-            <div data-uz-shopify class="mt-5 rounded-2xl bg-bg p-5 text-[17px] leading-relaxed" hidden>
-              Ihr Shop läuft schon auf Shopify. Ein Umzug ist nicht nötig. Wenn es um Ladezeit, Theme oder Verkäufe geht:
-              <a href="/de#shop-check" class="font-semibold text-blue-dark underline underline-offset-4">kostenloser Shop-Check</a>.
+          </div>
+
+          <!-- The shop already runs on Shopify: no move to price, so instead of the wizard the free Shop-Check. -->
+          <div data-uz-shopify tabindex="-1" class={`${card} scroll-mt-28 focus:outline-none md:scroll-mt-32`} role="region" aria-labelledby="uz-shopify-title" hidden>
+            <p class="text-[15px] font-semibold uppercase tracking-[0.08em] text-blue-dark">Ergebnis des Scans</p>
+            <h2 id="uz-shopify-title" class="mt-3 font-head text-[26px] font-bold leading-tight md:text-[36px]">Ihr Shop läuft schon auf Shopify</h2>
+            <p data-uz-shopify-for class="mt-1 [overflow-wrap:anywhere] text-[15px] text-mute"></p>
+            <p class="mt-5 max-w-[620px] text-[17px] leading-relaxed text-[#3d4152] md:text-lg">
+              Ein Umzug ist also nicht nötig. Was ich Ihnen stattdessen anbiete, ist der kostenlose Shop-Check: Innerhalb von
+              24 Stunden schicke ich Ihnen 2–3 konkrete Punkte, was Ihren Shop bremst oder Umsatz kostet. Per E-Mail, ohne Anruf.
+            </p>
+            <ul data-uz-shopify-facts class="mt-6 grid max-w-[620px] gap-2 text-[17px]"></ul>
+            <div class="mt-8 flex flex-col items-start gap-5">
+              <a href="/de#shop-check" data-uz-check class={`${pill} w-full text-center bg-blue-deep text-white hover:bg-ink sm:w-auto`}>Kostenlosen Shop-Check anfordern</a>
+              <button type="button" data-uz-move-anyway class="text-left text-[15px] font-medium text-mute underline underline-offset-4 hover:text-ink">Doch einen Umzug rechnen (z. B. anderes Theme oder zweiter Shop)</button>
             </div>
           </div>
 
@@ -309,7 +321,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
         </div>
 
         <!-- Desktop: the receipt fills as the visitor answers; the same lines go into the message of "Preis sichern". -->
-        <aside id="uz-receipt" class="on-blue hidden rounded-[28px] bg-blue-dark p-6 text-white md:p-8 lg:sticky lg:top-28 lg:block" aria-labelledby="uz-receipt-title">
+        <aside id="uz-receipt" data-uz-aside class="on-blue hidden rounded-[28px] bg-blue-dark p-6 text-white md:p-8 lg:sticky lg:top-28 lg:block" aria-labelledby="uz-receipt-title">
           <h2 id="uz-receipt-title" class="font-head text-[22px] font-bold md:text-[26px]">Ihr Beleg</h2>
           <p data-uz-receipt-for class="mt-1 [overflow-wrap:anywhere] text-[15px] text-white/75"></p>
           <ul data-uz-lines class="mt-5 grid gap-2 border-t border-white/20 pt-4 text-[15px]"></ul>
