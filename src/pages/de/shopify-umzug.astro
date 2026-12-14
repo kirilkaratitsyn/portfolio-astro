@@ -3,7 +3,7 @@
 // shop's domain, the server reads its public pages (server/umzug-scan.mjs, a stream of events), four questions fill in
 // the rest (Kiril's quiz of 14.12), and the price adds up on screen from the open price list (data/umzug-preise.json via lib/umzug-price.ts).
 // "Preis sichern" sends domain, scan, answers and total to Kiril through the site's contact handler (topic umzug).
-// DRAFT: prices, the 30-day plan and the 15-minute check wait for Kiril's yes (plans/migration-check-2026-12-14.md).
+// Prices: Kiril's yes on 14.12.2026 (no VAT, § 19 UStG). The 30-day plan and the 15-minute check still wait for his yes.
 // Structure modelled on a competitor's calculator page; every sentence and all code here are our own.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CalButton from '../../components/CalButton.astro';
@@ -19,7 +19,7 @@ const f = t.contact.form;
 const path = '/shopify-umzug';
 const title = 'Umzug zu Shopify zum Festpreis: Preis in 60 Sekunden';
 const description =
-  `Shopware, WooCommerce, Gambio, JTL-Shop oder Magento zu Shopify, ab ${formatEuro(PRICES.basis.price)} netto: Domain eingeben, kurzes Quiz, Festpreis sehen. Offene Preisliste, 301 für jede alte Adresse.`;
+  `Shopware, WooCommerce, Gambio, JTL-Shop oder Magento zu Shopify, ab ${formatEuro(PRICES.basis.price)}: Domain eingeben, kurzes Quiz, Festpreis sehen. Offene Preisliste, 301 für jede alte Adresse.`;
 const UPWORK = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
 
 const systems = PRICES.systems;
@@ -68,7 +68,7 @@ const faq = [
   },
   {
     q: 'Läuft meine JTL-Wawi oder mein Billbee weiter?',
-    a: `Ja, über die Standard-Anbindung für ${formatEuro(PRICES.erp.find((e) => e.id === 'jtl-billbee')!.price!)} netto. Bei einer anderen Warenwirtschaft prüfe ich erst die Schnittstelle, dann bekommen Sie den Preis.`,
+    a: `Ja, über die Standard-Anbindung für ${formatEuro(PRICES.erp.find((e) => e.id === 'jtl-billbee')!.price!)}. Bei einer anderen Warenwirtschaft prüfe ich erst die Schnittstelle, dann bekommen Sie den Preis.`,
   },
   {
     q: 'Welche laufenden Kosten kommen dazu?',
@@ -98,7 +98,7 @@ const structuredData = {
       serviceType: 'E-commerce platform migration',
       areaServed: { '@type': 'Country', name: 'Deutschland' },
       provider: BUSINESS,
-      offers: { '@type': 'Offer', price: PRICES.basis.price, priceCurrency: 'EUR', description: 'Basispreis netto, bis 100 Produkte' },
+      offers: { '@type': 'Offer', price: PRICES.basis.price, priceCurrency: 'EUR', description: 'Basispreis bis 500 Produkte, keine Umsatzsteuer nach § 19 UStG' },
     },
     {
       '@type': 'FAQPage',
@@ -146,7 +146,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
         Geben Sie die Domain Ihres Shops ein. Der Scan liest System, Sprachen, Produkte und alte Adressen aus den öffentlichen
         Seiten, ein kurzes Quiz ergänzt den Rest. Ohne Anmeldung, ohne Anruf.
       </p>
-      <p class="mt-4 font-head text-[22px] font-bold md:text-[26px]">ab {formatEuro(PRICES.basis.price)} netto</p>
+      <p class="mt-4 font-head text-[22px] font-bold md:text-[26px]">ab {formatEuro(PRICES.basis.price)}</p>
       <form data-uz-scan class="mt-7 flex max-w-[720px] flex-col gap-3 sm:flex-row" novalidate>
         <label class="sr-only" for="uz-domain">Domain Ihres Shops</label>
         <input id="uz-domain" name="domain" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" required placeholder="ihrshop.de" class="min-w-0 flex-1 rounded-full border-2 border-ink bg-white px-6 py-[13px] text-[17px] text-ink placeholder:text-[#8a8fa3] focus:border-blue-deep focus:outline-none" />
@@ -261,7 +261,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
           <p data-uz-receipt-for class="mt-1 [overflow-wrap:anywhere] text-[15px] text-white/75"></p>
           <ul data-uz-lines class="mt-5 grid gap-2 border-t border-white/20 pt-4 text-[15px]"></ul>
           <div class="mt-4 flex items-baseline justify-between gap-4 border-t border-white/20 pt-4">
-            <span class="text-[15px] text-white/80">Summe, netto</span>
+            <span class="text-[15px] text-white/80">Summe</span>
             <span data-uz-total class="font-head text-[34px] font-bold leading-none md:text-[40px]">–</span>
           </div>
           <p data-uz-total-note class="mt-2 text-[14px] leading-snug text-white/80"></p>
@@ -335,7 +335,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
     <!-- 7. Open price list, from the same JSON as the calculator. -->
     <section id="preisliste" class={`${wrap} mt-24 scroll-mt-24 md:mt-32`}>
       <h2 class={h2}>Alle Preise auf einen Blick</h2>
-      <p class={prose}>Alle Preise netto. Der Rechner oben zählt genau diese Positionen zusammen.</p>
+      <p class={prose}>Alle Preise sind Endpreise: Als Kleinunternehmer berechne ich keine Umsatzsteuer (§ 19 UStG). Der Rechner oben zählt genau diese Positionen zusammen.</p>
       <div class="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <table class="w-full overflow-hidden rounded-[28px] bg-white text-left text-[16px]">
           <caption class="sr-only">Preisliste Umzug zu Shopify</caption>
@@ -355,7 +355,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
               <div class="rounded-3xl border border-line p-5">
                 <p class="font-semibold leading-snug">{ex.title}</p>
                 <p class="mt-1 text-[15px] text-mute">{ex.quote.lines.filter((l) => l.price).map((l) => `${l.label} ${formatEuro(l.price!)}`).join(' + ')}</p>
-                <p class="mt-2 font-head text-2xl font-bold">{formatEuro(ex.quote.total)} <span class="text-[15px] font-normal text-mute">netto</span></p>
+                <p class="mt-2 font-head text-2xl font-bold">{formatEuro(ex.quote.total)}</p>
               </div>
             ))}
           </div>

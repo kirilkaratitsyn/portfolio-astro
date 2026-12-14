@@ -104,19 +104,19 @@ function render() {
   } else if (q.individual) {
     totalEl.textContent = 'Preis nach kurzem Check';
     totalEl.classList.add('text-[24px]', 'md:text-[28px]');
-    totalNote.textContent = `Die übrigen Positionen ergeben ${formatEuro(q.total)} netto. Für die Punkte mit „individuelles Angebot“ nenne ich den Preis nach einem kurzen Blick in Ihr Backend.`;
+    totalNote.textContent = `Die übrigen Positionen ergeben ${formatEuro(q.total)}. Für die Punkte mit „individuelles Angebot“ nenne ich den Preis nach einem kurzen Blick in Ihr Backend.`;
   } else {
     totalEl.textContent = formatEuro(q.total);
     totalEl.classList.remove('text-[24px]', 'md:text-[28px]');
-    totalNote.textContent = 'Festpreis netto, ohne Shopify-Abo und Apps.';
+    totalNote.textContent = 'Festpreis ohne Umsatzsteuer (§ 19 UStG), ohne Shopify-Abo und Apps.';
   }
   leadSummary.textContent = q.individual
     ? `Ihr Ergebnis${domain ? ` für ${domain}` : ''}: Preis nach kurzem Check.`
     : q.missing
       ? 'Bitte wählen Sie im Rechner noch die Anzahl Ihrer Produkte.'
-      : `Ihr Festpreis${domain ? ` für ${domain}` : ''}: ${formatEuro(q.total)} netto.`;
+      : `Ihr Festpreis${domain ? ` für ${domain}` : ''}: ${formatEuro(q.total)}.`;
   leadSummary.hidden = false;
-  bar.textContent = q.individual ? 'nach kurzem Check' : q.missing ? 'Produktzahl wählen' : `${formatEuro(q.total)} netto`;
+  bar.textContent = q.individual ? 'nach kurzem Check' : q.missing ? 'Produktzahl wählen' : `${formatEuro(q.total)}`;
 
   // The message Kiril gets with "Preis sichern".
   const scanLines = scan?.platform
@@ -145,10 +145,10 @@ function render() {
     'Beleg:',
     ...q.lines.map((l) => `- ${l.label}: ${l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'offen' ? 'offen' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!)}`),
     q.individual
-      ? `Ergebnis: Preis nach kurzem Check (übrige Positionen ${formatEuro(q.total)} netto)`
+      ? `Ergebnis: Preis nach kurzem Check (übrige Positionen ${formatEuro(q.total)})`
       : q.missing
-        ? `Ergebnis: Produktzahl nicht gewählt (übrige Positionen ${formatEuro(q.total)} netto)`
-        : `Summe: ${formatEuro(q.total)} netto`,
+        ? `Ergebnis: Produktzahl nicht gewählt (übrige Positionen ${formatEuro(q.total)})`
+        : `Summe: ${formatEuro(q.total)}`,
     '',
     `Preisliste: ${PRICES.status}`,
   ].join('\n');
