@@ -69,7 +69,7 @@ Entwicklung und Marketing müssen nicht beim selben Anbieter liegen. Gängig ist
 
 **Sind Freelancer günstiger als Agenturen?** Nicht pauschal. Eine Agentur finanziert Projektleitung, Vertrieb und Team mit. Was günstiger ist, hängt von Umfang und Anbieter ab. Vergleichen Sie nur Angebote, die dasselbe beschreiben.
 
-**Kann ein Freelancer einen großen Shop betreuen?** Ja, wenn die Arbeit in Etappen läuft. Muss alles gleichzeitig zu einem festen Stichtag fertig sein, zählt Kapazität.
+**Kann ein Freelancer einen großen Shop betreuen?** Ja, wenn die Arbeit in Etappen läuft. Muss alles gleichzeitig zu einem festen Stichtag fertig sein, zählt Kapazität. Wovon die Dauer eines Shop-Projekts abhängt, steht in [Wie lange dauert es, einen Shopify-Shop erstellen zu lassen?](/de/blog/shopify-shop-erstellen-lassen-dauer)
 
 **Was passiert, wenn der Freelancer ausfällt?** Liegt der Shop auf Ihrem Konto und sind die Änderungen nachvollziehbar, kann ein anderer Entwickler übernehmen.
 

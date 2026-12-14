@@ -69,7 +69,7 @@ I have looked after [Elanora Skin](/projects/elanora-skin), a skincare brand fro
 
 **Are freelancers cheaper than agencies?** Not as a rule. An agency also finances project management, sales and a team. Which is cheaper depends on the scope and the provider. Only compare quotes that describe the same thing.
 
-**Can a freelancer look after a large store?** Yes, if the work runs in stages. If everything is due at once by a fixed date, capacity counts.
+**Can a freelancer look after a large store?** Yes, if the work runs in stages. If everything is due at once by a fixed date, capacity counts. What the timeline of a store project depends on is in [How long does it take to have a Shopify store built?](/blog/shopify-shop-erstellen-lassen-dauer)
 
 **What happens if the freelancer drops out?** If the store sits on your account and the changes are traceable, another developer can take over.
 
