@@ -178,7 +178,7 @@ const RADIO_ONLY = new Set(steps.flatMap((fieldset, i) => (fieldset.querySelecto
 function showHint() {
   const hint = steps[step].querySelector<HTMLElement>('[data-uz-hint]');
   if (!hint) return;
-  hint.textContent = prefilled.has(step) ? `Vom Scan erkannt: ${prefilled.get(step)}. Stimmt das, dann einfach weiter.` : '';
+  hint.textContent = prefilled.has(step) ? `Vom Scan erkannt: ${prefilled.get(step)}.` : '';
   hint.hidden = !prefilled.has(step);
 }
 
@@ -210,7 +210,7 @@ function keepInView() {
 
 function stepValid(index: number) {
   if (steps[index].querySelector('input[name="products"]') && !answers().products) {
-    stepError.textContent = 'Bitte wählen Sie eine Anzahl. Ohne sie lässt sich der Preis nicht berechnen.';
+    stepError.textContent = 'Bitte eine Anzahl wählen.';
     stepError.hidden = false;
     steps[index].querySelector<HTMLInputElement>('input[name="products"]')?.focus();
     return false;
@@ -353,13 +353,13 @@ $('[data-uz-move-anyway]').addEventListener('click', () => {
 
 const FAIL: Record<string, string> = {
   domain: 'Bitte eine Domain wie ihrshop.de eingeben.',
-  rate: 'Von Ihrem Anschluss kamen gerade viele Scans. Bitte beantworten Sie die Fragen unten von Hand.',
-  busy: 'Gerade laufen viele Scans gleichzeitig. Bitte beantworten Sie die Fragen unten von Hand.',
-  protected: 'Der Shop blockt automatische Abrufe. Bitte beantworten Sie die Fragen unten von Hand.',
-  blocked: 'Diese Adresse kann der Scan nicht abrufen. Bitte beantworten Sie die Fragen unten von Hand.',
-  unreachable: 'Den Shop konnte der Scan nicht erreichen. Bitte beantworten Sie die Fragen unten von Hand.',
+  rate: 'Von Ihrem Anschluss kamen gerade viele Scans. Bitte die Fragen unten von Hand beantworten.',
+  busy: 'Gerade laufen viele Scans gleichzeitig. Bitte die Fragen unten von Hand beantworten.',
+  protected: 'Der Shop blockt automatische Abrufe. Bitte die Fragen unten von Hand beantworten.',
+  blocked: 'Diese Adresse kann der Scan nicht abrufen. Bitte die Fragen unten von Hand beantworten.',
+  unreachable: 'Den Shop konnte der Scan nicht erreichen. Bitte die Fragen unten von Hand beantworten.',
   timeout: 'Der Scan hat länger als 30 Sekunden gedauert. Was bis dahin gefunden wurde, ist eingetragen; den Rest bitte von Hand.',
-  failed: 'Der Scan ist abgebrochen. Bitte beantworten Sie die Fragen unten von Hand.',
+  failed: 'Der Scan ist abgebrochen. Bitte die Fragen unten von Hand beantworten.',
 };
 
 const SYSTEM_FROM_SCAN: Record<string, string> = { shopware5: 'shopware5', shopware6: 'shopware6', woocommerce: 'woocommerce', magento: 'magento' };
@@ -414,8 +414,8 @@ function onEvent(event: string, data: any) {
     if (data.urls) finding('urls', 'Alte Adressen für Weiterleitungen', `${data.partial ? 'mindestens ' : '~'}${num(data.urls)}`);
     else finding('urls', 'Alte Adressen', 'keine Sitemap gefunden');
     status.textContent = data.products
-      ? 'Scan fertig. Was er erkannt hat, ist unten vorausgefüllt: 8 kurze Schritte, dann steht Ihr Preis.'
-      : 'Scan fertig. Die Produktzahl wählen Sie in Schritt 2; der Rest ist vorausgefüllt.';
+      ? 'Scan fertig. Die erkannten Angaben sind vorausgefüllt.'
+      : 'Scan fertig. Die Produktzahl wählen Sie in Schritt 2.';
     if (data.samples) showSamples(scan.domain, data.samples);
   } else if (event === 'fail') {
     scan.note = data.reason;
@@ -506,18 +506,15 @@ scanForm.addEventListener('submit', (event) => {
   runScan(value);
 });
 
-for (const button of document.querySelectorAll<HTMLButtonElement>('[data-uz-system]')) {
-  button.addEventListener('click', () => {
-    controller?.abort();
-    scan = { domain: '', note: 'nicht gelaufen, System gewählt' };
-    open('');
-    finding('platform', 'System', button.textContent || '');
-    setRadio('system', button.dataset.uzSystem!);
-    status.textContent = 'Ohne Scan: 8 kurze Schritte, dann steht Ihr Preis.';
-    render();
-    steps[0].focus({ preventScroll: true });
-  });
-}
+// Without a domain: straight to the questions, no scan card.
+$('[data-uz-manual]').addEventListener('click', () => {
+  controller?.abort();
+  scan = { domain: '', note: 'nicht gelaufen, ohne Domain' };
+  open('');
+  scanCard.hidden = true;
+  render();
+  steps[0].focus({ preventScroll: true });
+});
 
 render();
 showStep(0, false);
