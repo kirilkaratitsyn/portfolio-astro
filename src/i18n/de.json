@@ -1,8 +1,8 @@
 {
   "hero": {
     "preview": {
-      "heading": "Ihr Shopify-Shop lädt schneller.",
-      "line": "Ich zeige Ihnen in 24 Stunden, was Ihren Shop bremst.",
+      "heading": "Ihr Shop lädt schneller.",
+      "line": "Ich zeige Ihnen in 24 Stunden, was Ihren Shopify-Shop bremst.",
       "proof": "100% Job Success auf 50+ Upwork-Projekten, Top Rated"
     },
     "eyebrow": "Shopify Entwickler",
@@ -42,7 +42,7 @@
       "facts": "Ich bin Kiril, E-Commerce-Solutions-Experte in Deutschland: 4+ Jahre Onlineshop-Entwicklung, 50+ umgesetzte Projekte. Sie zahlen Etappe für Etappe, und nur für Ergebnisse, die Sie geprüft haben.",
       "factsShort": "Ich bin Kiril, E-Commerce-Solutions-Experte in Deutschland. Sie zahlen Etappe für Etappe, nur für geprüfte Ergebnisse.",
       "orCall": "oder Termin vereinbaren",
-      "umzug": "Umzug zu Shopify: Festpreis in 60 Sekunden",
+      "umzug": "Shopify-Umzug berechnen",
       "caption": "Kiril Karatitsyn · Deutschland",
       "photoAlt": "Kiril Karatitsyn, Shopify-Entwickler in Deutschland",
       "cases": [
@@ -280,12 +280,15 @@
     "sendMessage": "Nachricht senden",
     "shopCheck": {
       "title": "Kostenloser Shop-Check",
-      "text": "Innerhalb von 24 Stunden erhalten Sie eine kurze Liste zu Ihrem Shopify-Shop: was bremst, was Umsatz kostet und was ich zuerst angehen würde. Unverbindlich, ohne Verkaufsgespräch.",
+      "text": "Ich prüfe Ihren Shop und schicke Ihnen in 24 Stunden die wichtigsten Verbesserungen per E-Mail. Kostenlos und ohne Termin.",
       "cta": "Kostenloser Shop-Check",
       "hook": "Wie steht es um Ihren Shop?",
       "button": "Shop-Check anfordern"
     },
     "form": {
+      "shortCheck": "Shop-Check",
+      "details": "Nachricht und weitere Angaben",
+      "missing": "Bitte geben Sie Ihre Shop-Adresse ein oder schreiben Sie eine Nachricht.",
       "check": "Kostenloser Shop-Check",
       "project": "Projektanfrage",
       "name": "Name (optional)",
@@ -303,7 +306,7 @@
         "Empfehlung",
         "Andere"
       ],
-      "callback": "Ja, rufen Sie mich zur Besprechung des Shop-Checks an",
+      "callback": "Bitte rufen Sie mich zurück.",
       "phone": "Telefonnummer für den Rückruf",
       "send": "Senden",
       "sending": "Wird gesendet…",
@@ -315,7 +318,7 @@
   },
   "blog": {
     "title": "Blog",
-    "subtitle": "Gedanken zur Schaffung hochperformanter Online-Erlebnisse.",
+    "subtitle": "Anleitungen zu Shopify, vom ersten Produkt bis zum Umzug.",
     "readMore": "Weiterlesen",
     "backToList": "Zurück zu allen Artikeln",
     "notFound": "Artikel nicht gefunden.",

@@ -9,12 +9,17 @@ const DAY_HALF = 12 * 60 * 60 * 1000;
 for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-form]')) {
   let token: Promise<string> | null = null;
   let tokenAt = 0;
+  let readyAt = 0;
   const getToken = () => {
     if (!token || Date.now() - tokenAt > DAY_HALF) {
       tokenAt = Date.now();
       token = fetch(form.action, { headers: { accept: 'application/json' }, cache: 'no-store' })
         .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
-        .then((data: { token?: string }) => data.token || '')
+        .then((data: { token?: string }) => {
+          // api/contact.js drops submissions within 3s of issue, including fast autofill.
+          readyAt = performance.now() + 3100;
+          return data.token || '';
+        })
         .catch(() => {
           token = null;
           return '';
@@ -59,6 +64,18 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
       /* storage off */
     }
   }
+  const extra = form.querySelector<HTMLDetailsElement>('[data-extra]');
+  const message = form.querySelector<HTMLTextAreaElement>('textarea[name="message"]');
+  if (extra && shopField && message) {
+    const project = form.querySelector<HTMLInputElement>('input[value="project"]')!;
+    const clearError = () => shopField.setCustomValidity('');
+    form.addEventListener('input', clearError);
+    project.addEventListener('change', () => { extra.open = true; });
+    form.addEventListener('reset', () => {
+      extra.open = false;
+      clearError();
+    });
+  }
   const hidden = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
   hidden('page').value = location.pathname;
   // Filled when the form is sent, so a consent given meanwhile still counts (lib/source.ts).
@@ -72,18 +89,25 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
   form.addEventListener('focusin', fillSource);
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
+    if (button.disabled) return;
+    if (extra && shopField && !shopField.value.trim() && !message?.value.trim()) {
+      shopField.setCustomValidity(form.dataset.missing!);
+      shopField.reportValidity();
+      return;
+    }
     button.disabled = true;
     button.textContent = button.dataset.sending!;
     status.hidden = true;
     try {
-      // A tab left open for half a day gets a new token, and then waits the few seconds the server asks for.
-      const stale = token !== null && Date.now() - tokenAt > DAY_HALF;
+      const fields = Object.fromEntries(new FormData(form).entries());
       const t = await getToken();
-      if (stale) await new Promise((resolve) => setTimeout(resolve, 3500));
+      if (!t) throw new Error('Contact form unavailable');
+      const remaining = readyAt - performance.now();
+      if (remaining > 0) await new Promise((resolve) => setTimeout(resolve, remaining));
       const response = await fetch(form.action, {
         method: 'POST',
         headers: { accept: 'application/json', 'content-type': 'application/json' },
-        body: JSON.stringify({ ...Object.fromEntries(new FormData(form).entries()), t }),
+        body: JSON.stringify({ ...fields, t }),
       });
       if (!response.ok) throw new Error(String(response.status));
       token = null;

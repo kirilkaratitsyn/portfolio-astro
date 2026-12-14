@@ -1,5 +1,4 @@
 ---
-import TopRated from '../components/TopRated.astro';
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Contact from '../sections/Contact.astro';
@@ -62,9 +61,9 @@ const structuredData = {
 ---
 
 <BaseLayout title={post.seoTitle ?? post.title} description={post.excerpt} type="article" image={post.image} path={`/blog/${post.slug}`} locale={locale} structuredData={structuredData}>
-  <article class="mx-auto max-w-[1440px] px-5 pt-32 md:px-10 md:pt-44">
+  <article class="mx-auto max-w-[1440px] px-5 pt-24 md:px-10 md:pt-32">
     <a href={localizePath(locale, '/blog')} class="text-sm font-medium text-mute hover:text-ink">← {t.blog.backToList}</a>
-    <p class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-mute">
+    <p class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-mute">
       {post.topic && (
         <span class="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 font-medium text-ink">
           <Icon name={TOPIC_ICONS[post.topic]} size={14} />
@@ -74,12 +73,19 @@ const structuredData = {
       <span>{post.date}</span>
       <span class="inline-flex items-center gap-1.5"><Icon name="clock" size={14} />{interpolate(t.blog.estimatedRead, { time: post.readingTime })}</span>
     </p>
-    <h1 class="intro-lift mt-4 max-w-4xl font-head text-[38px] font-bold leading-[1] tracking-[-0.03em] md:text-[72px]">{post.title}</h1>
-    <TopRated locale={locale} class="mt-8" />
-    <img src={ogThumb(post.image, '1200')} alt="" width="1200" height="630" fetchpriority="high" decoding="async" class="mt-10 aspect-[1200/630] w-full max-w-4xl rounded-2xl border border-line object-cover md:mt-14" />
-    <div class="post mt-10 max-w-2xl md:mt-14" data-post>
-      <Content />
-      <ShopCheckCta locale={locale} />
+    <h1 class="intro-lift mt-4 max-w-[1080px] font-head text-[clamp(26px,7.3vw,34px)] font-bold leading-[1.13] tracking-[-0.025em] md:text-[48px] lg:text-[54px]">{post.title}</h1>
+    <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1 text-[15px]">
+      <a href={localizePath(locale, '/about')} class="inline-flex min-h-11 items-center gap-2 text-mute hover:text-ink">
+        <img src="/source/kiril/avatar-96.webp" alt="" width="34" height="34" class="rounded-xl" />Kiril Karatitsyn
+      </a>
+      <a href="#shop-check" class="inline-flex min-h-11 items-center whitespace-nowrap font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.cta} →</a>
+    </div>
+    <div class="mt-5 grid items-start gap-12 border-t border-line pt-6 lg:grid-cols-[minmax(0,42rem)_1fr] lg:gap-16">
+      <div class="post min-w-0 max-w-2xl" data-post>
+        <Content />
+        <ShopCheckCta locale={locale} />
+      </div>
+      <img src={ogThumb(post.image, '800')} alt="" width="800" height="420" loading="lazy" decoding="async" class="hidden w-full rounded-2xl border border-line lg:block" />
     </div>
   </article>
   {

@@ -1,0 +1,15 @@
+---
+import CalButton from './CalButton.astro';
+import { useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const t = useTranslations(Astro.props.locale);
+---
+
+<div class="mt-4 md:mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 md:gap-x-6">
+  <a href="#shop-check" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-blue-deep px-4 py-[15px] text-[15px] font-semibold text-white hover:bg-ink sm:px-7 sm:text-base">{t.contact.shopCheck.cta} →</a>
+  <CalButton class="min-h-11 whitespace-nowrap font-semibold text-blue-dark hover:underline">{t.header.bookCall}</CalButton>
+</div>

@@ -5,15 +5,11 @@ import PersonBadge from '../components/PersonBadge.astro';
 // proves it, FAQ and the two doors (a call, or the free store check by email in the Contact block). Laid out like a
 // case study, so the two kinds of page read as one site.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ShopActions from '../components/ShopActions.astro';
 import CalButton from '../components/CalButton.astro';
 import Contact from '../sections/Contact.astro';
-import Feature from '../sections/Feature.astro';
 import Numbers from '../sections/Numbers.astro';
-import ClientStrip from '../sections/ClientStrip.astro';
-import Globe from '../sections/Globe.astro';
-import About from '../sections/About.astro';
 import Services from '../sections/Services.astro';
-import Stack from '../sections/Stack.astro';
 import Reviews from '../sections/Reviews.astro';
 import { LOCALES, localizePath, useTranslations, type Locale } from '../i18n';
 import { getCaseStudies, getLocalPages, getPosts, getServiceLocales, getWorks, type ServicePage } from '../lib/content';
@@ -28,7 +24,6 @@ const { locale, service } = Astro.props;
 const t = useTranslations(locale);
 const copy = t.servicePage;
 const caseStudies = await getCaseStudies(locale);
-// A local page is a full landing page: after its own text it shows the same sections as the home page.
 // Service pages are read by local businesses: the intimate wellness store stays in the portfolio only.
 const works = (await getWorks(locale)).filter((work) => work.id !== 'nimfa' && work.title !== 'Nimfa');
 const proof = caseStudies.find((item) => item.slug === service.caseSlug);
@@ -92,7 +87,7 @@ const structuredData = {
 };
 // The scope cards alternate cobalt, paper, ink and mist like the review cards, each with a 3D icon.
 const scopeTones = [
-  { box: 'bg-blue text-white', text: 'text-white/85' },
+  { box: 'bg-blue-dark text-white', text: 'text-white/90' },
   { box: 'bg-white text-ink', text: 'text-mute' },
   { box: 'bg-ink text-white', text: 'text-white/75' },
   { box: 'bg-[#dfe2f0] text-ink', text: 'text-[#474c60]' },
@@ -105,27 +100,24 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
 <BaseLayout title={service.seoTitle} description={service.description} path={`/services/${service.slug}`} locale={locale} structuredData={structuredData} alternates={alternates} switchLinks={switchLinks}>
   <article>
-   <div class="mx-auto max-w-[1440px] px-5 pt-32 md:px-10 md:pt-44">
+   <div class="mx-auto max-w-[1440px] px-5 pt-24 md:px-10 md:pt-32">
     <a href={localizePath(locale, '/services')} class="text-sm font-medium text-mute hover:text-ink">← {copy.back}</a>
 
     <div class="relative">
     {/* Phones: the buttons come before the three points, or the cookie banner covers them on the first screen. */}
-    <header class="relative z-[2] mt-8 flex max-w-4xl flex-col items-start">
+    <header class="relative z-[2] mt-4 flex max-w-4xl flex-col items-start">
       {/* The person first: photo, name and Upwork record above the heading (first-screen check 07.12.2026). */}
-      <PersonBadge locale={locale} class="mb-6 md:mb-8" />
-      <h1 class="intro-lift font-head text-[clamp(34px,9vw,48px)] font-bold leading-[0.98] tracking-[-0.03em] md:text-[84px]">{service.title}</h1>
-      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-mute md:mt-8 md:text-xl">{service.lead}</p>
+      <PersonBadge locale={locale} class="mb-3 md:mb-6" />
+      <h1 class="intro-lift font-head text-[clamp(29px,8vw,42px)] font-bold leading-[1.08] tracking-[-0.025em] md:text-[56px] lg:text-[64px]">{service.title}</h1>
+      <p class="mt-3 md:mt-4 max-w-2xl text-[16px] leading-normal text-mute md:text-xl">{service.lead}</p>
+      <ShopActions locale={locale} />
       {service.points && (
-        <ul class="order-2 mt-7 grid max-w-2xl gap-2 text-[16px] leading-snug md:order-none md:mt-5 md:text-lg">
+        <ul class="mt-7 grid max-w-2xl gap-2 text-[16px] leading-snug md:mt-5 md:text-lg">
           {service.points.map((point) => (
             <li class="flex gap-2.5"><span aria-hidden="true" class="mt-[0.15em] text-blue">✓</span>{point.href ? <a href={point.href} class="font-semibold text-blue-dark underline-offset-4 hover:underline">{point.text} →</a> : <span>{point.text}</span>}</li>
           ))}
         </ul>
       )}
-      <div class="order-1 mt-6 flex flex-wrap items-center gap-4 md:order-none md:mt-8">
-        <CalButton class="inline-flex rounded-full bg-blue-deep px-7 py-[15px] text-[16px] font-semibold text-white">{t.header.bookCall}</CalButton>
-        <a href="#shop-check" class="text-[16px] font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.title} →</a>
-      </div>
     </header>
     {
       /* A local page carries the puzzle cube from the home hero (scripts/stage.ts swaps the poster for the live cube). */
@@ -148,12 +140,12 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
     </div>
    </div>
 
-   {/* Order for a visitor from search: the numbers, what the page offers, who does it and the work, reviews, then how it runs. */}
+   {/* Order for a visitor from search: scope, reviews, process and a service-specific case study. */}
    <Numbers locale={locale} />
 
-   <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="audience-title">
+   <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="audience-title">
     <div class="grid gap-8 rounded-[32px] bg-white p-6 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:gap-12 md:p-12">
-      <h2 id="audience-title" data-split class="font-head text-[40px] font-bold leading-none tracking-[-0.02em] md:text-[56px]">{copy.audience}</h2>
+      <h2 id="audience-title" data-split class="font-head text-[32px] font-bold leading-none tracking-[-0.02em] md:text-[56px]">{copy.audience}</h2>
       <ul>
         {
           service.audience.map((item, i) => (
@@ -167,8 +159,8 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
     </div>
    </section>
 
-   <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="scope-title">
-    <h2 id="scope-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.scope}</h2>
+   <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="scope-title">
+    <h2 id="scope-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.scope}</h2>
     <ul class="mt-8 grid gap-4 md:mt-10 md:grid-cols-6 md:gap-5">
       {
         service.scope.map((item, i) => {
@@ -186,7 +178,7 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
                 class={`pointer-events-none -mr-2 -mt-2 mb-auto h-auto self-end ${wide ? 'w-[110px] md:w-[180px]' : 'w-[96px] md:w-[130px]'}`}
               />
               <span class={`mt-4 font-head text-base font-bold ${tone.text}`}>{String(i + 1).padStart(2, '0')}</span>
-              <h3 class={`mt-2 max-w-[18ch] font-head font-bold leading-[1.05] tracking-[-0.02em] ${wide ? 'text-[30px] md:text-[44px]' : 'text-[26px] md:text-[32px]'}`}>{item.title}</h3>
+              <h3 class={`mt-2 max-w-[18ch] font-head font-bold leading-[1.05] tracking-[-0.02em] ${wide ? 'text-[25px] md:text-[36px]' : 'text-[23px] md:text-[30px]'}`}>{item.title}</h3>
               <p class={`mt-4 max-w-[52ch] text-base leading-relaxed md:text-lg ${tone.text}`}>{item.text}</p>
             </li>
           );
@@ -195,18 +187,16 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
     </ul>
    </section>
 
-   <About locale={locale} />
-   <Feature locale={locale} caseStudies={caseStudies.filter((item) => item.slug !== 'nimfa')} works={works} />
    <Reviews locale={locale} />
 
-   <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="steps-title">
+   <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="steps-title">
     <div class="rounded-[32px] bg-ink p-6 text-white md:p-12">
-      <h2 id="steps-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.steps}</h2>
+      <h2 id="steps-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.steps}</h2>
       <ol class="mt-8 grid gap-8 md:mt-12 md:grid-cols-2 md:gap-x-10 md:gap-y-12 xl:grid-cols-4">
         {
           service.steps.map((step, i) => (
             <li data-reveal class="border-t border-white/20 pt-5">
-              <span class="font-head text-[40px] font-bold leading-none tracking-[-0.02em] text-blue md:text-[48px]">{String(i + 1).padStart(2, '0')}</span>
+              <span class="font-head text-[32px] font-bold leading-none tracking-[-0.02em] text-blue md:text-[48px]">{String(i + 1).padStart(2, '0')}</span>
               <h3 class="mt-5 font-head text-2xl font-bold leading-tight">{step.title}</h3>
               <p class="mt-3 text-base leading-relaxed text-white/75 md:text-lg">{step.text}</p>
             </li>
@@ -222,8 +212,8 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
    {
      !service.area && (
-       <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="proof-title">
-        <h2 id="proof-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.proof}</h2>
+       <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="proof-title">
+        <h2 id="proof-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.proof}</h2>
         <a data-reveal href={localizePath(locale, `/projects/${proof.slug}`)} class="group mt-8 grid gap-6 rounded-3xl bg-white p-5 md:mt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-center md:gap-10 md:p-8">
           <img src={thumb(proof.image, '1000')} alt={proof.title} width="1000" height="694" loading="lazy" decoding="async" class="w-full rounded-2xl border border-line object-cover object-top" />
           <span class="block">
@@ -238,9 +228,9 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
    {
      service.faq.length > 0 && (
-       <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="faq-title">
+       <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="faq-title">
         <div class="grid gap-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-12">
-          <h2 id="faq-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.faq}</h2>
+          <h2 id="faq-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.faq}</h2>
           <div class="grid gap-3">
             {service.faq.map((item, i) => (
               <details data-reveal class="group rounded-3xl bg-white" open={i === 0}>
@@ -259,8 +249,8 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
    {
      article && (
-       <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="article-title">
-        <h2 id="article-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.article}</h2>
+       <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="article-title">
+        <h2 id="article-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.article}</h2>
         <ul class="mt-8 grid gap-4 md:mt-10 md:grid-cols-2 md:gap-5 xl:grid-cols-3">
           {[article, ...alsoArticles].map((post) => (
             <li data-reveal>
@@ -277,8 +267,8 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
    {
      places.length > 0 && (
-       <section class="mx-auto mt-24 max-w-[1440px] px-5 md:mt-32 md:px-10" aria-labelledby="places-title">
-        <h2 id="places-title" data-split class="font-head text-[40px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.places}</h2>
+       <section class="mx-auto mt-16 max-w-[1440px] px-5 md:mt-24 md:px-10" aria-labelledby="places-title">
+        <h2 id="places-title" data-split class="font-head text-[32px] font-bold tracking-[-0.02em] md:text-[56px]">{copy.places}</h2>
         <ul class="mt-8 flex flex-wrap gap-3 md:mt-10">
           {places.map((item) => (
             <li data-reveal>
@@ -292,16 +282,7 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
      )
    }
 
-   {
-     (
-       <>
-         <ClientStrip locale={locale} works={works} />
-         <Services locale={locale} works={works} />
-         <Stack locale={locale} />
-         <Globe locale={locale} works={works} />
-       </>
-     )
-   }
+   <Services locale={locale} works={works} />
   </article>
 
   <Contact locale={locale} />

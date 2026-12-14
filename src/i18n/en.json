@@ -1,8 +1,8 @@
 {
   "hero": {
     "preview": {
-      "heading": "I make your Shopify store faster.",
-      "line": "In 24 hours, I’ll show you what’s slowing your store down.",
+      "heading": "Your store loads faster.",
+      "line": "In 24 hours, I’ll show you what’s slowing your Shopify store down.",
       "proof": "100% Job Success on 50+ Upwork projects, Top Rated"
     },
     "eyebrow": "Shopify Developer",
@@ -280,12 +280,15 @@
     "sendMessage": "Send Message",
     "shopCheck": {
       "title": "Free store check",
-      "text": "Send your store URL. Within 24 hours you get a short written list: what slows your store down, what costs you sales and what I would fix first. No call, no obligation, no store access needed.",
+      "text": "I’ll email you the most important fixes for your store within 24 hours. Free, no call required.",
       "cta": "Free store check",
       "hook": "How is your store doing?",
       "button": "Request a store check"
     },
     "form": {
+      "shortCheck": "Store check",
+      "details": "Message and other details",
+      "missing": "Enter your store URL or write a message.",
       "check": "Free store check",
       "project": "Project enquiry",
       "name": "Name (optional)",
@@ -303,7 +306,7 @@
         "Recommendation",
         "Other"
       ],
-      "callback": "Yes, call me to discuss the store check",
+      "callback": "Please call me back.",
       "phone": "Phone number for the call",
       "send": "Send",
       "sending": "Sending…",
@@ -315,7 +318,7 @@
   },
   "blog": {
     "title": "Blog",
-    "subtitle": "Thoughts on creating high-performing online experiences.",
+    "subtitle": "Practical Shopify guides, from your first product to moving your store.",
     "readMore": "Read more",
     "backToList": "Back to all articles",
     "notFound": "Article not found.",

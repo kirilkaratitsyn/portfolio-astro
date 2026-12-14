@@ -3,7 +3,7 @@ import TopRated from '../components/TopRated.astro';
 // /services: every service as a card (what it is, what it covers, real projects of that kind), then how the work
 // starts and the free store check. The home page keeps the compact accordion; this page is where the links point.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import CalButton from '../components/CalButton.astro';
+import ShopActions from '../components/ShopActions.astro';
 import Icon from '../components/Icon.astro';
 import Contact from '../sections/Contact.astro';
 import { localizePath, useTranslations, type Locale } from '../i18n';
@@ -55,13 +55,10 @@ const structuredData = {
 ---
 
 <BaseLayout title={copy.seoTitle} description={copy.seoDescription} path="/services" locale={locale} structuredData={structuredData}>
-  <section class="mx-auto max-w-[1440px] px-5 pt-32 md:px-10 md:pt-44">
+  <section class="mx-auto max-w-[1440px] px-5 pt-24 md:px-10 md:pt-32">
     <h1 class="intro-lift font-head text-[clamp(38px,10vw,52px)] font-bold leading-[0.98] tracking-[-0.03em] md:text-[96px]">{t.services.title}</h1>
     <p class="mt-6 max-w-2xl text-lg leading-relaxed text-mute md:mt-8 md:text-xl">{t.services.subtitle}</p>
-    <div class="mt-8 flex flex-wrap items-center gap-4">
-      <CalButton class="inline-flex rounded-full bg-blue-deep px-7 py-[15px] text-[16px] font-semibold text-white">{t.header.bookCall}</CalButton>
-      <a href="#contact" class="text-[16px] font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.title} →</a>
-    </div>
+    <ShopActions locale={locale} />
     <TopRated locale={locale} class="mt-8" />
 
     <ul class="mt-14 grid gap-5 md:mt-20 md:grid-cols-2 md:gap-6">

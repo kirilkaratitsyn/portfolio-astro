@@ -1,5 +1,4 @@
 ---
-import TopRated from '../components/TopRated.astro';
 import CaseFlair from '../components/CaseFlair.astro';
 import Phone from '../components/Phone.astro';
 import Icon from '../components/Icon.astro';
@@ -83,18 +82,15 @@ const facts = [
 
 <BaseLayout {...seo} path={`/projects/${caseStudy.slug}`} locale={locale}>
   <div class={theme ? `case case--${theme}` : undefined}>
-  <article class="mx-auto max-w-[1440px] px-5 pt-32 md:px-10 md:pt-44">
+  <article class="mx-auto max-w-[1440px] px-5 pt-24 md:px-10 md:pt-32">
     <a href={localizePath(locale, '/projects')} class="text-sm font-medium text-mute hover:text-ink">← {copy.backToCases}</a>
 
     <!-- Hero in the manner of DACH agency case pages: name and result first, big numbers on the stage, facts below. -->
-    <header class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-[1.3fr_0.7fr] md:items-end md:gap-16">
+    <header class="mt-5 grid grid-cols-1 gap-5 md:grid-cols-[1.3fr_0.7fr] md:items-end md:gap-16">
       <div class="min-w-0">
-        <ul class="case-tags flex flex-wrap gap-2 text-[13px] font-semibold uppercase tracking-[0.06em]">
-          {caseStudy.tags.map((tag) => <li class="rounded-full bg-white px-3 py-1.5 text-ink">{tag}</li>)}
-        </ul>
         <!-- Scales with the screen on phones, so a one-word name like MarinePatches still fits the line. -->
-        <h1 class="case-title intro-lift mt-6 font-head text-[clamp(32px,11vw,48px)] font-bold leading-[0.95] tracking-[-0.03em] md:text-[104px]">{caseStudy.title}</h1>
-        <p class="mt-6 max-w-3xl text-lg leading-relaxed text-mute md:mt-8 md:text-xl">{caseStudy.summary}</p>
+        <h1 class="case-title intro-lift font-head text-[clamp(32px,11vw,48px)] font-bold leading-[0.95] tracking-[-0.03em] md:text-[104px]">{caseStudy.title}</h1>
+        <p class="mt-4 max-w-3xl text-[17px] leading-normal text-mute md:mt-8 md:text-xl">{caseStudy.summary}</p>
       </div>
       <div class="flex flex-wrap items-center gap-4 md:justify-end">
         {
@@ -104,9 +100,13 @@ const facts = [
             </a>
           )
         }
-        <TopRated locale={locale} />
+        <a href="#shop-check" class="inline-flex min-h-11 items-center gap-2 whitespace-nowrap font-semibold text-blue-dark hover:underline">{t.contact.shopCheck.cta} →</a>
       </div>
     </header>
+    <ul class="case-tags mt-5 flex flex-wrap gap-2 text-[13px] font-semibold uppercase tracking-[0.06em]">
+      {caseStudy.tags.map((tag) => <li class="rounded-full bg-white px-3 py-1.5 text-ink">{tag}</li>)}
+    </ul>
+
 
     <div class="relative mt-10 md:mt-14">
       <div class="case-stage relative aspect-[760/540] overflow-hidden rounded-[28px] bg-blue md:aspect-[1360/700]">
@@ -141,7 +141,7 @@ const facts = [
       }
     </div>
 
-    <ul class="case-facts mt-3 grid grid-cols-2 gap-x-6 gap-y-4 rounded-[28px] bg-white px-6 py-5 text-[15px] md:flex md:flex-wrap md:items-center md:justify-between md:px-10 md:py-6">
+    <ul class="case-facts mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-4 rounded-[28px] bg-white px-6 py-5 text-[15px] md:flex md:flex-wrap md:items-center md:justify-between md:px-10 md:py-6">
       {facts.map((fact) => (
         <li class="flex min-w-0 items-center gap-3">
           <span class="case-fact-icon flex size-9 shrink-0 items-center justify-center rounded-full bg-[#eef1fa] text-blue-deep"><Icon name={fact.icon} size={18} /></span>

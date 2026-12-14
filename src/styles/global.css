@@ -138,12 +138,16 @@ h1, h2, h3, h4 { font-family: 'e-UkraineHead', 'e-UkraineHead Fallback', 'Onest'
 @media (min-width: 768px) { .legal h2 { font-size: 28px; } .legal p { font-size: 18px; } }
 
 /* Contact form (sections/Contact.astro): the two topics as pills, and a field only bots see. */
-.cf-topic span { display: inline-flex; cursor: pointer; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.8); padding: 9px 18px; font-size: 15px; font-weight: 600; transition: background-color 0.2s, color 0.2s; }
-.cf-topic input:checked + span { background: #fff; color: #3072d8; border-color: #fff; }
+.cf-topic span { display: inline-flex; min-height: 44px; align-items: center; cursor: pointer; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.8); padding: 9px 12px; font-size: 15px; font-weight: 600; transition: background-color 0.2s, color 0.2s; }
+.cf-topic input:checked + span { background: #fff; color: #213554; border-color: #fff; }
 .cf-topic input:focus-visible + span { outline: 2px solid #fff; outline-offset: 2px; }
 .cf-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 /* Blog article text (views/BlogPostView.astro): headings, lists and links from Markdown. */
+.post, .legal, main :is(h1,h2,h3,h4) { overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  main :is(h1,h2,h3,h4) { hyphens: auto; }
+}
 .post { font-size: 18px; line-height: 1.7; color: #1d2030; }
 .post > * + * { margin-top: 20px; }
 .post h2 { margin-top: 48px; font: 700 26px/1.15 'e-UkraineHead', 'Onest', sans-serif; letter-spacing: -0.015em; color: #0e1018; }
@@ -217,6 +221,12 @@ h1, h2, h3, h4 { font-family: 'e-UkraineHead', 'e-UkraineHead Fallback', 'Onest'
 .feat-shot { position: absolute; inset: 0; transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
 .feat-shot:not(.is-on) { opacity: 0; transform: translateY(5%) scale(0.97); visibility: hidden; transition: opacity 0.4s ease, transform 0.8s ease, visibility 0s 0.5s; }
 .feat-controls { display: flex; align-items: center; gap: 12px; margin-top: 40px; }
+@media (max-width: 639px) {
+  .feat-controls ol { min-width: 0; flex: 1; gap: 2px; }
+  .feat-controls li { min-width: 0; flex: 1; }
+  .feat-controls li:has([aria-current="true"]) { flex-grow: 2; }
+  .feat-controls .feat-dot, .feat-controls .feat-dot .feat-bar { width: 100%; }
+}
 .feat-controls[hidden] { display: none; }
 .feat-arrow { display: grid; width: 44px; height: 44px; flex: none; place-items: center; border-radius: 999px; background: #fff; font-size: 18px; transition: background-color 0.2s, color 0.2s; }
 .feat-arrow:hover { background: var(--feat-accent, #0e1018); color: #fff; }
