@@ -23,12 +23,12 @@ const description =
 const UPWORK = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
 
 const systems = PRICES.systems;
-const base: Omit<Answers, 'system'> = { products: '500', variants: 'few', languages: 1, content: [], erp: 'none', design: 'theme', special: [] };
+const base: Omit<Answers, 'system'> = { products: '500', variants: 'no', languages: 1, content: [], erp: 'none', design: 'theme', special: [] };
 
 // Worked examples, computed from the price list so they change with it. Made-up shops, not clients.
 const exampleShops: { title: string; answers: Answers }[] = [
   { title: 'WooCommerce, 90 Produkte, nur Deutsch', answers: { ...base, system: 'woocommerce' } },
-  { title: 'Shopware 5, 350 Produkte in vielen Varianten, Deutsch und Englisch, Bewertungen', answers: { ...base, system: 'shopware5', variants: 'many', languages: 2, content: ['reviews'] } },
+  { title: 'Shopware 5, 350 Produkte mit Größen und Farben, Deutsch und Englisch, Bewertungen', answers: { ...base, system: 'shopware5', variants: 'yes', languages: 2, content: ['reviews'] } },
   { title: 'Shopware 6, 1.800 Produkte, JTL-Wawi, B2B-Preise', answers: { ...base, system: 'shopware6', products: '2000', erp: 'jtl-billbee', special: ['b2b'] } },
 ];
 const examples = exampleShops.map((example) => ({ ...example, quote: quote(example.answers) }));
@@ -199,10 +199,10 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
               </div>
             </fieldset>
             <fieldset>
-              <legend class="font-head text-lg font-bold md:text-xl">3. Varianten (Größen, Farben)</legend>
+              <legend class="font-head text-lg font-bold md:text-xl">3. Haben Ihre Produkte Varianten wie Größe oder Farbe?</legend>
               <div class="mt-4 grid gap-2 sm:grid-cols-2">
                 {PRICES.variants.map((v, i) => (
-                  <label class={choice}><input type="radio" name="variants" value={v.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{v.id === 'few' ? 'keine oder wenige' : 'viele, mit Eigenschaften und Filtern'}</span><span class="text-[14px] text-mute">{priceText(v)}</span></label>
+                  <label class={choice}><input type="radio" name="variants" value={v.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{v.id === 'no' ? 'Nein' : 'Ja'}</span><span class="text-[14px] text-mute">{priceText(v)}</span></label>
                 ))}
               </div>
             </fieldset>
