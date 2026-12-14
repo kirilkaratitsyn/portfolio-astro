@@ -1,9 +1,5 @@
 ---
-// First screen of the home page, kept light: who I am and why to trust me. A small real photo with the Upwork record,
-// the heading, one line of facts and one button. The offer itself, the free store check, is the next section
-// (ShopCheckWhat), so the two thoughts do not crowd each other.
 import CalButton from '../components/CalButton.astro';
-import PersonBadge from '../components/PersonBadge.astro';
 import { useTranslations, type Locale } from '../i18n';
 
 interface Props {
@@ -12,76 +8,37 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = useTranslations(locale);
-const c = t.hero.check;
-const preview = t.hero.preview;
-// A long heading gets a smaller size, so it stays at three or four lines (the Ukrainian and German texts run longer).
-const len = t.hero.claim.length;
-const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px] md:text-[46px]' : 'text-[36px] md:text-[54px]';
+const offer = t.hero.preview;
 ---
 
 <section data-hero class="relative lg:pb-16">
   <div class="relative z-[2] mx-auto max-w-[1440px] px-5 pt-28 md:px-10 md:pt-32">
-    <!-- Phones and tablets: the words, then the cube under them. From 1024px: the cube to the right. -->
+    <!-- The cube follows the offer on mobile and sits beside it on desktop. -->
     <div class="lg:grid lg:grid-cols-[minmax(0,600px)_minmax(0,1fr)] lg:items-center lg:gap-10">
-      <div class="relative z-[4]">
-        <PersonBadge locale={locale} class="hero-sub" />
-        <h1 class:list={["mt-6 max-w-[600px] font-head font-bold leading-[1.05] tracking-[-0.025em] md:mt-7", h1Size]}>
-          {/* Static text, no word-by-word reveal: visitors from ads must read the heading on the first paint (07.12.2026). */}
-          {t.hero.claim}
-        </h1>
-        {/* The earlier main promise (Kiril 23.11) stays as the subheading under the service heading (07.12.2026). */}
-        <p class="hero-sub mt-4 max-w-[560px] font-head text-[20px] font-bold leading-snug md:mt-5 md:text-[24px]">{t.hero.claimSub}</p>
-        {/* English has no subhead until its new text is approved; the line is skipped while it is empty. */}
-        {/* Phones get the shorter line, so the button stays near the top of the screen. */}
-        <p class="hero-sub mt-4 max-w-[560px] text-[17px] leading-snug text-mute md:hidden">{c.factsShort}</p>
-        <p class="hero-sub mt-5 hidden max-w-[560px] text-[20px] leading-snug text-mute md:block">{c.facts}</p>
-        <div class="hero-cta mt-7 flex flex-wrap items-center gap-x-7 gap-y-4 md:mt-8">
-          <a href="#shop-check" class="inline-flex items-center gap-3 rounded-full bg-blue-deep px-7 py-[17px] text-[17px] font-semibold text-white transition-colors hover:bg-ink max-[359px]:gap-2 max-[359px]:px-5">
-            <span class="sm:hidden">{t.contact.shopCheck.cta}</span><span class="hidden sm:inline">{c.button}</span><span aria-hidden="true">→</span>
-          </a>
-          <CalButton class="inline-block text-[16px] font-semibold text-blue-dark underline-offset-4 hover:underline">{c.orCall}&nbsp;<span aria-hidden="true">→</span></CalButton>
-        </div>
-        {/* The second offer, the move calculator (German only, /de/shopify-umzug); empty in the other languages. */}
-        {c.umzug && (
-          <a href={`/${locale}/shopify-umzug`} class="hero-cta mt-4 inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white px-5 py-3 text-[16px] font-semibold text-ink transition-colors hover:bg-ink hover:text-white">
-            {c.umzug}<span aria-hidden="true">→</span>
-          </a>
-        )}
+      <div class="wm-wrap mb-7 lg:col-span-2 lg:mb-2" aria-hidden="true">
+        <span class="wm">Karatitsyn</span>
       </div>
-      <!-- Inert until explicitly selected. Swap before motion and the cube initialise. -->
-      <template id="hero-preview">
-        <div class="wm-wrap mb-7 lg:col-span-2 lg:mb-2" aria-hidden="true">
-          <span class="wm">Karatitsyn</span>
+      <div class="relative z-[4]">
+        <div class="flex items-center gap-3">
+          <img src="/source/kiril/avatar-192.webp" alt="" width="192" height="192" class="size-12 rounded-2xl object-cover md:size-16" />
+          <div class="leading-snug">
+            <p class="font-head text-[16px] font-bold md:text-lg">Kiril Karatitsyn</p>
+            <p class="text-[14px] text-mute md:text-base">E-commerce Solutions Expert</p>
+          </div>
         </div>
-        <div class="relative z-[4]">
-          <div class="flex items-center gap-3">
-            <img src="/source/kiril/avatar-192.webp" alt="" width="192" height="192" class="size-12 rounded-2xl object-cover md:size-16" />
-            <div class="leading-snug">
-              <p class="font-head text-[16px] font-bold md:text-lg">Kiril Karatitsyn</p>
-              <p class="text-[14px] text-mute md:text-base">E-commerce Solutions Expert</p>
-            </div>
-          </div>
-          <h1 class="mt-5 text-balance font-head text-[32px] font-bold leading-[1.08] tracking-[-0.025em] md:text-[50px]">{preview.heading}</h1>
-          <p class="mt-4 max-w-[560px] text-[17px] leading-snug text-mute md:text-xl">{preview.line}</p>
-          <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-7">
-            <a href="#shop-check" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-blue-deep px-4 py-[15px] text-[15px] font-semibold text-white transition-colors hover:bg-ink sm:px-7 sm:py-[17px] sm:text-[17px]">
-              {t.contact.shopCheck.cta}<span aria-hidden="true">→</span>
-            </a>
-            <CalButton class="min-h-11 whitespace-nowrap text-[16px] font-semibold text-blue-dark underline-offset-4 hover:underline">{t.header.bookCall}</CalButton>
-          </div>
-          <a href="https://www.upwork.com/freelancers/~0165dda3529105e6f3" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-start gap-2 text-[14px] font-medium leading-snug text-mute hover:text-ink md:text-base">
-            <img src="/source/logos/upwork-top-rated.svg" alt="" width="20" height="20" class="size-5 shrink-0" />
-            <span>{preview.proof}</span>
+        <h1 class="mt-5 text-balance font-head text-[32px] font-bold leading-[1.08] tracking-[-0.025em] md:text-[50px]">{offer.heading}</h1>
+        <p class="mt-4 max-w-[560px] text-[17px] leading-snug text-mute md:text-xl">{offer.line}</p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-7">
+          <a href="#shop-check" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-blue-deep px-4 py-[15px] text-[15px] font-semibold text-white transition-colors hover:bg-ink sm:px-7 sm:py-[17px] sm:text-[17px]">
+            {t.contact.shopCheck.cta}<span aria-hidden="true">→</span>
           </a>
+          <CalButton class="min-h-11 whitespace-nowrap text-[16px] font-semibold text-blue-dark underline-offset-4 hover:underline">{t.header.bookCall}</CalButton>
         </div>
-      </template>
-      <script is:inline>
-        if (new URLSearchParams(location.search).get('hero') === 'new') {
-          const preview = document.getElementById('hero-preview');
-          preview.parentElement.classList.add('hero-preview');
-          preview.previousElementSibling.replaceWith(preview.content);
-        }
-      </script>
+        <a href="https://www.upwork.com/freelancers/~0165dda3529105e6f3" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-start gap-2 text-[14px] font-medium leading-snug text-mute hover:text-ink md:text-base">
+          <img src="/source/logos/upwork-top-rated.svg" alt="" width="20" height="20" class="size-5 shrink-0" />
+          <span>{offer.proof}</span>
+        </a>
+      </div>
       <!-- The puzzle cube (src/lib/cube.ts): the poster is the first paint and the fallback, scripts/stage.ts swaps in
            the live cube that turns, twists its layers and can be dragged. -->
       <span data-pebble="cube" class="pebble relative z-[3] mx-auto mb-4 mt-8 block w-[min(260px,62vw)] md:mb-10 md:w-[320px] lg:m-0 lg:ml-auto lg:w-[min(400px,100%)] xl:mr-[6%]">
@@ -105,6 +62,6 @@ const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px]
 
 <style>
   @media (max-width: 767px) {
-    .hero-preview [data-pebble] { width: min(52vw, 202px); margin-top: 1.25rem; }
+    [data-hero] [data-pebble] { width: min(52vw, 202px); margin-top: 1.25rem; }
   }
 </style>
