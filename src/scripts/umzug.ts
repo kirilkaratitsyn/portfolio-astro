@@ -16,6 +16,7 @@ const findings = $('[data-uz-findings]');
 const status = $('[data-uz-status]');
 const nameEl = $('[data-uz-name]');
 const scanCard = $('[data-uz-scancard]');
+const confirmScan = $('[data-uz-confirm]');
 const shopifyCard = $('[data-uz-shopify]');
 const shopifyFor = $('[data-uz-shopify-for]');
 const shopifyFacts = $('[data-uz-shopify-facts]');
@@ -107,7 +108,7 @@ function render() {
       const label = document.createElement('span');
       label.textContent = l.label;
       const price = document.createElement('span');
-      price.className = 'shrink-0 text-right font-semibold';
+      price.className = 'max-w-[45%] shrink-0 text-right font-semibold';
       price.textContent = l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'offen' ? 'offen' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!);
       li.append(label, price);
       return li;
@@ -125,7 +126,7 @@ function render() {
     ? `Die übrigen Positionen ergeben ${formatEuro(q.total)}. Für die Punkte mit „individuelles Angebot“ nenne ich den Preis nach einem kurzen Blick in Ihr Backend.`
     : q.missing
       ? 'Wählen Sie in Schritt 2 die Anzahl Ihrer Produkte, dann steht hier Ihr Festpreis.'
-      : 'Festpreis ohne Umsatzsteuer (§ 19 UStG), ohne Shopify-Abo und Apps.';
+      : 'Endpreise, keine Umsatzsteuer nach § 19 UStG';
   for (const el of totalNotes) el.textContent = note;
   bar.textContent = q.individual ? 'nach kurzem Check' : q.missing ? `ab ${formatEuro(q.total)}` : formatEuro(q.total);
   mini.textContent = bar.textContent;
@@ -244,7 +245,11 @@ questions.addEventListener('submit', (event) => {
 });
 backButton.addEventListener('click', () => showStep(step - 1));
 $('[data-uz-edit]').addEventListener('click', () => showStep(0));
-$('[data-uz-to-result]').addEventListener('click', showResult);
+confirmScan.addEventListener('click', () => {
+  scanCard.hidden = true;
+  wizard.hidden = false;
+  showStep(0);
+});
 
 questions.addEventListener('change', () => {
   stepError.hidden = true;
@@ -280,6 +285,7 @@ function showSamples(domain: string, samples: Record<string, string>) {
   if (!rows.length) return;
   for (const [kind, from, to] of rows.reverse()) {
     const tr = document.createElement('tr');
+    tr.dataset.sample = '';
     tr.className = 'border-b border-line bg-[#edf3fc]';
     for (const [text, mono] of [[kind, false], [from, true], [to, true]] as const) {
       const td = document.createElement('td');
@@ -366,12 +372,17 @@ const SYSTEM_FROM_SCAN: Record<string, string> = { shopware5: 'shopware5', shopw
 
 function open(domain: string) {
   calc.hidden = false;
+  questions.reset();
   findings.replaceChildren();
   showShopify(false);
   nameEl.textContent = domain || 'Ihrem Shop';
   // A new scan starts without a product tier; the scan sets one only when it can read the count.
   for (const input of questions.querySelectorAll<HTMLInputElement>('input[name="products"]')) input.checked = false;
-  if (domain) leadShop.value = domain;
+  leadShop.value = domain;
+  confirmScan.hidden = true;
+  wizard.hidden = !!domain;
+  redirectNote.hidden = true;
+  redirectsBody.querySelectorAll('[data-sample]').forEach((row) => row.remove());
   prefilled.clear();
   showStep(0, false);
   calc.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
@@ -424,6 +435,10 @@ function onEvent(event: string, data: any) {
       domainError.hidden = false;
       status.textContent = FAIL.domain;
     } else status.textContent = FAIL[data.reason] || FAIL.failed;
+  }
+  if (event === 'done' || event === 'fail') {
+    confirmScan.textContent = event === 'done' ? 'Angaben prüfen →' : 'Von Hand ausfüllen →';
+    confirmScan.hidden = false;
   }
   showHint();
   if (!shopifyCard.hidden) shopifyFactsRender();
@@ -506,15 +521,26 @@ scanForm.addEventListener('submit', (event) => {
   runScan(value);
 });
 
-// Without a domain: straight to the questions, no scan card.
-$('[data-uz-manual]').addEventListener('click', () => {
-  controller?.abort();
-  scan = { domain: '', note: 'nicht gelaufen, ohne Domain' };
-  open('');
-  scanCard.hidden = true;
-  render();
-  steps[0].focus({ preventScroll: true });
+const finalForm = $<HTMLFormElement>('[data-uz-final]');
+finalForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  domainInput.value = $<HTMLInputElement>('input', finalForm).value;
+  scanForm.requestSubmit();
 });
+
+// Without a domain: straight to the questions, no scan card.
+for (const button of $$('[data-uz-manual]')) {
+  button.addEventListener('click', () => {
+    controller?.abort();
+    controller = null;
+    scan = { domain: '', note: 'nicht gelaufen, ohne Domain' };
+    open('');
+    scanCard.hidden = true;
+    setRadio('system', button.dataset.uzManual!);
+    render();
+    steps[0].focus({ preventScroll: true });
+  });
+}
 
 render();
 showStep(0, false);
