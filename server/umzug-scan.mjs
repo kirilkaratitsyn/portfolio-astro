@@ -6,7 +6,8 @@
 // refuses private, loopback, link-local, metadata and other special addresses (custom `lookup`, so the address that
 // was checked is the one connected to; this runs again on every redirect hop). Size caps on every body, also after
 // gunzip; one request at most 8 s, the whole scan at most 28 s; a few scans per IP and a few at a time per instance.
-// Served by server.mjs (Railway). Kept out of api/ so the old vercel.json setup never turns it into a function.
+// Served by server.mjs (Railway) and by the Vercel function api/umzug-scan.js (previews of dev); both go through
+// runScan, so the limits are the same. `?format=json` returns all events at once, for clients that cannot stream.
 import http from 'node:http';
 import https from 'node:https';
 import dns from 'node:dns';
@@ -441,43 +442,56 @@ function overLimit(ip) {
   return false;
 }
 
+/**
+ * One scan with all limits: per-IP rate, concurrency, 28 s in total, aborted when `signal` fires (the visitor left).
+ * Used by the Railway route below and by the Vercel function (api/umzug-scan.js).
+ */
+export async function runScan(domain, ip, emit, signal) {
+  if (overLimit(ip)) return emit('fail', { reason: 'rate' });
+  if (running >= MAX_RUNNING) return emit('fail', { reason: 'busy' });
+  running++;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), LIMIT.total);
+  const stop = () => controller.abort();
+  signal?.addEventListener('abort', stop);
+  try {
+    await scan(domain, emit, controller.signal);
+  } catch (error) {
+    if (!controller.signal.aborted) console.error('umzug-scan:', error?.message || error);
+    emit('fail', { reason: controller.signal.aborted ? 'timeout' : 'failed' });
+  } finally {
+    clearTimeout(timer);
+    signal?.removeEventListener('abort', stop);
+    running--;
+  }
+}
+
+export const SSE_HEADERS = {
+  'content-type': 'text/event-stream; charset=utf-8',
+  'cache-control': 'no-store',
+  'x-accel-buffering': 'no',
+  'x-robots-tag': 'noindex',
+};
+
 /** Node handler for server.mjs: writes the events straight to the response (no buffering, no compression). */
 export async function handleScan(req, res, url) {
   if (req.method !== 'GET') {
     res.writeHead(405, { allow: 'GET' });
     return res.end();
   }
-  res.writeHead(200, {
-    'content-type': 'text/event-stream; charset=utf-8',
-    'cache-control': 'no-store',
-    'x-accel-buffering': 'no',
-    'x-robots-tag': 'noindex',
-    connection: 'keep-alive',
-  });
+  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || '';
+  const gone = new AbortController();
+  res.on('close', () => gone.abort());
+  if (url.searchParams.get('format') === 'json') {
+    const events = [];
+    await runScan(url.searchParams.get('domain'), ip, (event, data) => events.push([event, data]), gone.signal);
+    res.writeHead(200, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' });
+    return res.end(JSON.stringify({ events }));
+  }
+  res.writeHead(200, { ...SSE_HEADERS, connection: 'keep-alive' });
   const emit = (event, data) => {
     if (!res.writableEnded) res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
   };
-  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || '';
-  if (overLimit(ip)) {
-    emit('fail', { reason: 'rate' });
-    return res.end();
-  }
-  if (running >= MAX_RUNNING) {
-    emit('fail', { reason: 'busy' });
-    return res.end();
-  }
-  running++;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), LIMIT.total);
-  res.on('close', () => controller.abort());
-  try {
-    await scan(url.searchParams.get('domain'), emit, controller.signal);
-  } catch (error) {
-    if (!controller.signal.aborted) console.error('umzug-scan:', error?.message || error);
-    emit('fail', { reason: controller.signal.aborted ? 'timeout' : 'failed' });
-  } finally {
-    clearTimeout(timer);
-    running--;
-    res.end();
-  }
+  await runScan(url.searchParams.get('domain'), ip, emit, gone.signal);
+  res.end();
 }
