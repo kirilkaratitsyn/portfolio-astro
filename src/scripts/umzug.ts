@@ -67,7 +67,7 @@ function answers(): Answers {
   const data = new FormData(questions);
   return {
     system: String(data.get('system') || 'other'),
-    products: String(data.get('products') || PRICES.products[0].id),
+    products: String(data.get('products') || ''),
     variants: String(data.get('variants') || PRICES.variants[0].id),
     languages: Number(data.get('languages') || 1),
     content: data.getAll('content').map(String),
@@ -90,14 +90,18 @@ function render() {
       label.textContent = l.label;
       const price = document.createElement('span');
       price.className = 'shrink-0 text-right font-semibold';
-      price.textContent = l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!);
+      price.textContent = l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'offen' ? 'offen' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!);
       li.append(label, price);
       return li;
     }),
   );
   const domain = scan?.domain || leadShop.value.trim();
   receiptFor.textContent = domain ? `für ${domain}` : '';
-  if (q.individual) {
+  if (q.missing && !q.individual) {
+    totalEl.textContent = 'Produktzahl wählen';
+    totalEl.classList.add('text-[24px]', 'md:text-[28px]');
+    totalNote.textContent = 'Wählen Sie im Quiz unter 2. die Anzahl Ihrer Produkte, dann steht hier Ihr Festpreis.';
+  } else if (q.individual) {
     totalEl.textContent = 'Preis nach kurzem Check';
     totalEl.classList.add('text-[24px]', 'md:text-[28px]');
     totalNote.textContent = `Die übrigen Positionen ergeben ${formatEuro(q.total)} netto. Für die Punkte mit „individuelles Angebot“ nenne ich den Preis nach einem kurzen Blick in Ihr Backend.`;
@@ -108,9 +112,11 @@ function render() {
   }
   leadSummary.textContent = q.individual
     ? `Ihr Ergebnis${domain ? ` für ${domain}` : ''}: Preis nach kurzem Check.`
-    : `Ihr Festpreis${domain ? ` für ${domain}` : ''}: ${formatEuro(q.total)} netto.`;
+    : q.missing
+      ? 'Bitte wählen Sie im Rechner noch die Anzahl Ihrer Produkte.'
+      : `Ihr Festpreis${domain ? ` für ${domain}` : ''}: ${formatEuro(q.total)} netto.`;
   leadSummary.hidden = false;
-  bar.textContent = q.individual ? 'nach kurzem Check' : `${formatEuro(q.total)} netto`;
+  bar.textContent = q.individual ? 'nach kurzem Check' : q.missing ? 'Produktzahl wählen' : `${formatEuro(q.total)} netto`;
 
   // The message Kiril gets with "Preis sichern".
   const scanLines = scan?.platform
@@ -128,7 +134,7 @@ function render() {
     '',
     'Antworten:',
     `1. System: ${labelOf(PRICES.systems, a.system)}`,
-    `2. Produkte: ${labelOf(PRICES.products, a.products)}`,
+    `2. Produkte: ${a.products ? labelOf(PRICES.products, a.products) : 'nicht gewählt'}`,
     `3. Varianten: ${labelOf(PRICES.variants, a.variants)}`,
     `4. Sprachen: ${a.languages}`,
     `5. Zieht mit um: ${PRICES.content.filter((c) => c.fixed || a.content.includes(c.id)).map((c) => c.label).join('; ')}`,
@@ -137,8 +143,12 @@ function render() {
     `8. Besonderheiten: ${PRICES.special.filter((s) => a.special.includes(s.id)).map((s) => s.label).join('; ') || 'keine'}`,
     '',
     'Beleg:',
-    ...q.lines.map((l) => `- ${l.label}: ${l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!)}`),
-    q.individual ? `Ergebnis: Preis nach kurzem Check (übrige Positionen ${formatEuro(q.total)} netto)` : `Summe: ${formatEuro(q.total)} netto`,
+    ...q.lines.map((l) => `- ${l.label}: ${l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'offen' ? 'offen' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!)}`),
+    q.individual
+      ? `Ergebnis: Preis nach kurzem Check (übrige Positionen ${formatEuro(q.total)} netto)`
+      : q.missing
+        ? `Ergebnis: Produktzahl nicht gewählt (übrige Positionen ${formatEuro(q.total)} netto)`
+        : `Summe: ${formatEuro(q.total)} netto`,
     '',
     `Preisliste: ${PRICES.status}`,
   ].join('\n');
@@ -200,6 +210,8 @@ function open(domain: string) {
   findings.replaceChildren();
   shopifyBox.hidden = true;
   nameEl.textContent = domain || 'Ihrem Shop';
+  // A new scan starts without a product tier; the scan sets one only when it can read the count.
+  for (const input of questions.querySelectorAll<HTMLInputElement>('input[name="products"]')) input.checked = false;
   if (domain) leadShop.value = domain;
   calc.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
 }

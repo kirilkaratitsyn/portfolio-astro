@@ -11,7 +11,7 @@ export const PRICES = prices;
 
 export interface Answers {
   system: string; // info only, no surcharge
-  products: string; // id of a products tier
+  products: string; // id of a products tier, '' while not chosen
   variants: string;
   languages: number; // 1 = one language
   content: string[]; // ids from prices.content (the fixed one is always in)
@@ -23,13 +23,14 @@ export interface Answers {
 export interface Line {
   label: string;
   price: number | null; // null: individual
-  note?: 'inklusive' | 'individuell';
+  note?: 'inklusive' | 'individuell' | 'offen';
 }
 
 export interface Quote {
   lines: Line[];
   total: number;
   individual: boolean; // no fixed price on screen: an individual offer after a short check
+  missing: boolean; // the product count is not chosen yet: no total either
 }
 
 type Item = { id: string; label: string; price?: number; individual?: boolean; included?: boolean };
@@ -60,7 +61,9 @@ const pick = <T extends { id: string }>(list: T[], id: string) => list.find((ite
 
 export function quote(answers: Answers): Quote {
   const lines: Line[] = [{ label: prices.basis.label, price: prices.basis.price }];
-  lines.push(line(pick(prices.products, answers.products) as Item));
+  // No tier chosen (a scan that could not read the product count): no total until the visitor picks one.
+  const tier = prices.products.find((t) => t.id === answers.products);
+  lines.push(tier ? line(tier as Item) : { label: 'Produkte: Anzahl noch nicht gewählt', price: null, note: 'offen' });
   lines.push(line(pick(prices.variants, answers.variants) as Item));
 
   const extra = Math.max(0, Math.round(answers.languages || 1) - 1);
@@ -79,5 +82,6 @@ export function quote(answers: Answers): Quote {
     lines,
     total: lines.reduce((sum, l) => sum + (l.price ?? 0), 0),
     individual: lines.some((l) => l.note === 'individuell'),
+    missing: !tier,
   };
 }

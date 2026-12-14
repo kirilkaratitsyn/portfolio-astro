@@ -51,36 +51,36 @@ const redirects = [
 
 const faq = [
   {
-    q: 'Verliere ich meine Google-Rankings?',
-    a: 'Jede alte Adresse aus Ihrer Sitemap bekommt eine 301-Weiterleitung auf die neue Seite, und die Liste sehen Sie vor dem Start. Wie Google danach rankt, entscheidet Google: Eine Platzierung verspreche ich nicht.',
+    q: 'Warum möchten Sie in mein Backend schauen?',
+    a: 'Der Scan sieht nur die öffentlichen Seiten. Varianten, Kundengruppen oder Plugins zeigen sich erst im Backend. 15 Minuten reichen mir, danach bestätige ich den Preis oder nenne Ihnen vor dem Auftrag, was abweicht. Konfigurator, Abos, eine andere Warenwirtschaft und mehr als 5.000 Produkte bekommen ein individuelles Angebot.',
   },
   {
-    q: 'Was passiert mit den Kundenkonten?',
-    a: 'Kundendaten und Bestellungen ziehen mit um. Passwörter lassen sich technisch nicht übertragen: Ihre Kunden vergeben beim ersten Login in Shopify ein neues.',
+    q: 'Wie läuft die Bezahlung?',
+    a: 'Sie zahlen Etappe für Etappe, und nur für Ergebnisse, die Sie geprüft haben. Welche Etappen es gibt, steht im schriftlichen Angebot.',
   },
   {
-    q: 'Ich arbeite mit JTL-Wawi oder Billbee. Geht das?',
-    a: `Ja. Die Standard-Anbindung kostet ${formatEuro(PRICES.erp.find((e) => e.id === 'jtl-billbee')!.price!)} netto zusätzlich. Bei einer anderen Warenwirtschaft prüfe ich zuerst die Schnittstelle und nenne den Preis danach.`,
+    q: 'Findet Google meine Produkte nach dem Umzug noch?',
+    a: 'Jede alte Adresse aus Ihrer Sitemap leitet per 301 auf die neue Seite in Shopify, und die Liste sehen Sie vor dem Start. Eine bestimmte Platzierung kann niemand zusagen, auch ich nicht.',
   },
   {
-    q: 'Was, wenn mein Shop komplizierter ist als der Scan zeigt?',
-    a: 'Der Scan liest nur, was öffentlich ist. Deshalb schaue ich vor dem Auftrag 15 Minuten in Ihr Backend. Weicht etwas ab, sage ich es Ihnen vorher, mit Preis. Konfigurator, Abos, eine andere Warenwirtschaft und mehr als 5.000 Produkte bekommen ein individuelles Angebot.',
+    q: 'Müssen meine Kunden ein neues Passwort vergeben?',
+    a: 'Ja. Kundendaten und Bestellungen ziehen um, Passwörter lassen sich technisch nicht mitnehmen. Ihre Kunden legen beim ersten Login in Shopify ein neues fest.',
   },
   {
-    q: 'Was kostet Shopify danach?',
-    a: 'Das Shopify-Abo und eventuelle Apps zahlen Sie direkt an Shopify und die App-Anbieter. Sie sind nicht im Festpreis. Die aktuellen Tarife stehen auf shopify.com.',
+    q: 'Läuft meine JTL-Wawi oder mein Billbee weiter?',
+    a: `Ja, über die Standard-Anbindung für ${formatEuro(PRICES.erp.find((e) => e.id === 'jtl-billbee')!.price!)} netto. Bei einer anderen Warenwirtschaft prüfe ich erst die Schnittstelle, dann bekommen Sie den Preis.`,
   },
   {
-    q: 'Wer macht den Umzug?',
-    a: 'Ich, Kiril Karatitsyn, aus Bad Bentheim. Ich arbeite allein: Wer mit Ihnen spricht, baut auch den Shop.',
+    q: 'Welche laufenden Kosten kommen dazu?',
+    a: 'Das Shopify-Abo und Apps, falls Sie welche brauchen. Beides zahlen Sie direkt an Shopify und die App-Anbieter; die Tarife stehen auf shopify.com. Von mir kommt nach dem Start keine Monatsrechnung.',
   },
   {
-    q: 'Bin ich danach an Sie gebunden?',
-    a: 'Nein. Der Shop läuft in Ihrem eigenen Shopify-Konto. Nach den 30 Tagen Fehlerbehebung gibt es keinen Vertrag, der weiterläuft.',
+    q: 'Was gehört mir, wenn wir fertig sind?',
+    a: 'Alles: Der Shop läuft in Ihrem eigenen Shopify-Konto, mit Ihren Daten und Ihrem Theme. Nach den 30 Tagen Fehlerbehebung läuft kein Vertrag weiter.',
   },
   {
-    q: 'Wann zahle ich?',
-    a: 'Sie zahlen Etappe für Etappe, und nur für Ergebnisse, die Sie geprüft haben. Die Etappen stehen im schriftlichen Angebot.',
+    q: 'Mit wem habe ich es zu tun?',
+    a: 'Mit mir, Kiril Karatitsyn, aus Bad Bentheim. Ich arbeite allein: Wer mit Ihnen spricht, baut auch den Shop.',
   },
 ];
 
@@ -138,7 +138,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
   <main class="pt-[104px] md:pt-[140px]">
     <!-- 1. Hero: the domain field starts the scan. -->
     <header class={wrap}>
-      <p class="text-[15px] font-semibold uppercase tracking-[0.08em] text-blue-dark">Für Shops auf Shopware, WooCommerce, Gambio, JTL-Shop und Magento</p>
+      <p class="text-[15px] font-semibold uppercase tracking-[0.08em] text-blue-dark">Von Shopware, WooCommerce, Gambio, JTL-Shop oder Magento</p>
       <h1 class="mt-4 max-w-[1000px] break-words font-head text-[30px] font-bold leading-[1.08] tracking-[-0.025em] min-[360px]:text-[35px] min-[420px]:text-[40px] md:text-[64px] md:leading-[1.04]">
         Umzug zu Shopify zum Festpreis: Ihr Preis in 60 Sekunden
       </h1>
@@ -154,7 +154,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
       </form>
       <p data-uz-domain-error class="mt-3 text-[15px] font-medium text-[#b3261e]" hidden>Bitte eine Domain wie ihrshop.de eingeben.</p>
       <div class="mt-5 max-w-[720px]">
-        <p class="text-[15px] text-mute">Domain nicht zur Hand? System wählen und ohne Scan rechnen:</p>
+        <p class="text-[15px] text-mute">Ohne Domain rechnen: Welches System nutzen Sie?</p>
         <div class="mt-3 flex flex-wrap gap-2">
           {systems.map((s) => <button type="button" data-uz-system={s.id} class="rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium hover:border-ink">{s.label}</button>)}
         </div>
@@ -193,8 +193,8 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
             <fieldset>
               <legend class="font-head text-lg font-bold md:text-xl">2. Anzahl Produkte</legend>
               <div class="mt-4 grid gap-2 sm:grid-cols-2">
-                {PRICES.products.map((p, i) => (
-                  <label class={choice}><input type="radio" name="products" value={p.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{p.label}</span><span class="text-[14px] text-mute">{priceText(p)}</span></label>
+                {PRICES.products.map((p) => (
+                  <label class={choice}><input type="radio" name="products" value={p.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{p.label}</span><span class="text-[14px] text-mute">{priceText(p)}</span></label>
                 ))}
               </div>
             </fieldset>
@@ -273,7 +273,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
 
     <!-- 5. In the price and not. -->
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Was im Preis steckt und was nicht</h2>
+      <h2 class={h2}>Was der Basispreis abdeckt und was extra kommt</h2>
       <div class="mt-8 grid gap-5 md:grid-cols-2">
         <div class={card}>
           <h3 class="font-head text-xl font-bold md:text-2xl">Im Basispreis von {formatEuro(PRICES.basis.price)}</h3>
@@ -284,7 +284,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
           </ul>
         </div>
         <div class="rounded-[28px] border border-line p-6 md:p-9">
-          <h3 class="font-head text-xl font-bold md:text-2xl">Nicht im Preis</h3>
+          <h3 class="font-head text-xl font-bold md:text-2xl">Extra oder nicht dabei</h3>
           <ul class="mt-5 grid gap-3">
             {[...PRICES.excluded, 'Konfigurator, Abos, mehr als 5.000 Produkte: individuelles Angebot'].map((item) => (
               <li class="flex gap-3 text-[17px] leading-snug text-[#3d4152]"><span class="mt-[3px] shrink-0 text-mute" aria-hidden="true">–</span>{item}</li>
@@ -296,7 +296,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
 
     <!-- 6. Plan: 30 days. -->
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>In 30 Tagen von heute bis zum Start</h2>
+      <h2 class={h2}>Ablauf: vier Etappen, 30 Tage</h2>
       <p class={prose}>Mit Warenwirtschaft dauert es länger; den Termin nenne ich im Angebot.</p>
       <ol class="mt-8 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((step) => (
@@ -334,7 +334,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
 
     <!-- 7. Open price list, from the same JSON as the calculator. -->
     <section id="preisliste" class={`${wrap} mt-24 scroll-mt-24 md:mt-32`}>
-      <h2 class={h2}>Die Preisliste, offen zum Nachrechnen</h2>
+      <h2 class={h2}>Alle Preise auf einen Blick</h2>
       <p class={prose}>Alle Preise netto. Der Rechner oben zählt genau diese Positionen zusammen.</p>
       <div class="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <table class="w-full overflow-hidden rounded-[28px] bg-white text-left text-[16px]">
@@ -348,8 +348,8 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
           </tbody>
         </table>
         <div>
-          <h3 class="font-head text-xl font-bold md:text-2xl">Drei Rechenbeispiele</h3>
-          <p class="mt-1 text-[15px] text-mute">Ausgedachte Shops, keine Kunden.</p>
+          <h3 class="font-head text-xl font-bold md:text-2xl">So setzt sich ein Preis zusammen</h3>
+          <p class="mt-1 text-[15px] text-mute">Drei ausgedachte Shops, keine Kunden.</p>
           <div class="mt-4 grid gap-3">
             {examples.map((ex) => (
               <div class="rounded-3xl border border-line p-5">
@@ -392,7 +392,7 @@ const choice = 'uz-choice flex cursor-pointer items-center gap-3 rounded-2xl bor
 
     <!-- 9. FAQ -->
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Was Shop-Betreiber vorher wissen wollen</h2>
+      <h2 class={h2}>Häufige Fragen zum Umzug</h2>
       <div class="mt-8 grid max-w-[860px] gap-3">
         {faq.map((item) => (
           <details class="group rounded-3xl bg-white">
