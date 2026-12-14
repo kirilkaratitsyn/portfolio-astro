@@ -18,13 +18,10 @@ const UPWORK = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
 const systems = PRICES.systems;
 const tax = 'Endpreise, keine Umsatzsteuer nach § 19 UStG';
 const steps = [
-  ['Heute', 'Preis berechnen', 'Sie prüfen die Scan-Ergebnisse und ergänzen Ihre Angaben.'],
-  ['Tag 1–3', 'Shop prüfen', 'Ich gleiche Ihre Angaben mit dem Backend ab und bestätige den Preis schriftlich.'],
-  ['Tag 4–20', 'Shop aufbauen', 'Ich übertrage Ihre Daten und richte Theme, Zahlung und Versand ein.'],
-  ['Tag 21–27', 'Alles testen', 'Sie bestellen zur Probe. Ich setze Ihre Korrekturen um.'],
-  ['Tag 28–29', 'Reserve', 'Diese zwei Tage bleiben für letzte Änderungen frei.'],
+  ['Tag 1–3', 'Shop prüfen', 'Ich prüfe Ihre Angaben und bestätige den Preis.'],
+  ['Tag 4–14', 'Shop aufbauen', 'Ich übertrage Ihre Daten und richte den Shop ein.'],
+  ['Tag 15–29', 'Testen und anpassen', 'Sie bestellen zur Probe. Ich setze Ihre Korrekturen um.'],
   ['Tag 30', 'Go-live', 'Ich stelle die Domain um und prüfe die Weiterleitungen.'],
-  ['Tag 31–60', 'Nach dem Start', '30 Tage lang behebe ich Fehler im Rahmen des Festpreises.'],
 ];
 
 function example(system: string, count: number, languages = 1, variants = 'no', erp = 'none') {
@@ -51,15 +48,15 @@ const redirects = [
 ];
 
 const faq = [
-  { question: 'Was passiert mit meinen Google-Rankings?', answer: 'Ich ordne jeder alten Adresse das passende Ziel zu und prüfe die Weiterleitungen beim Start. Platzierungen können sich trotzdem ändern.' },
-  { question: 'Können meine Kunden ihre Konten weiter nutzen?', answer: 'Ich übertrage Kundendaten und Bestellungen. Die bisherigen Passwörter ziehen nicht mit. Wie sich Ihre Kunden wieder anmelden, hängt vom gewählten Kontotyp ab.' },
+  { question: 'Was passiert mit meinen Google-Rankings?', answer: 'Ich prüfe alle Weiterleitungen beim Start. Ihre Platzierungen können trotzdem schwanken.' },
+  { question: 'Können meine Kunden ihre Konten weiter nutzen?', answer: 'Kundendaten und Bestellungen bleiben erhalten. Passwörter lassen sich nicht übertragen.' },
   { question: 'Kann ich JTL-Wawi oder Billbee behalten?', answer: `Ja, die Standardanbindung kostet zusätzlich ${formatEuro(PRICES.erp.find((e) => e.id === 'jtl-billbee')!.price!)}. Eigene Anpassungen prüfe ich vorab.` },
-  { question: 'Was ist, wenn der Aufwand höher ausfällt?', answer: 'Bleibt der vereinbarte Umfang gleich, bleibt auch der Preis gleich. Zusätzliche Funktionen bespreche ich vor der Umsetzung mit Ihnen.' },
-  { question: 'Welche laufenden Kosten hat mein Shopify-Shop?', answer: 'Sie zahlen das Shopify-Abo und gegebenenfalls Gebühren für Apps direkt an die jeweiligen Anbieter.' },
-  { question: 'Bin ich nach dem Umzug an Sie gebunden?', answer: 'Nein. Ich baue den Shop in Ihrem eigenen Shopify-Konto auf. Sie können ihn danach selbst verwalten.' },
-  { question: 'Wer zieht meinen Shop um?', answer: 'Ich bin Kiril Karatitsyn. Vom ersten Blick ins Backend bis zum Start arbeiten Sie direkt mit mir.' },
-  { question: 'Übernehmen Sie anschließend auch Google Ads?', answer: 'Die Betreuung von Google Ads ist im Umzugspreis nicht enthalten. Wenn Sie bereits Anzeigen schalten, besprechen wir vor dem Wechsel die Zieladressen.' },
-  { question: 'Wann muss ich bezahlen?', answer: 'Die Berechnung ist kostenlos. Die Zahlungstermine entnehmen Sie meinem Angebot, bevor Sie den Auftrag erteilen.' },
+  { question: 'Was ist, wenn der Aufwand höher ausfällt?', answer: 'Mehrarbeit übernehme ich. Neue Wünsche besprechen wir vorab.' },
+  { question: 'Welche laufenden Kosten hat mein Shopify-Shop?', answer: 'Sie zahlen das Shopify-Abo und Ihre Apps direkt beim Anbieter.' },
+  { question: 'Bin ich nach dem Umzug an Sie gebunden?', answer: 'Nein. Der Shop gehört Ihnen und läuft in Ihrem Konto.' },
+  { question: 'Wer zieht meinen Shop um?', answer: 'Ich, Kiril Karatitsyn. Sie sprechen bei jedem Schritt direkt mit mir.' },
+  { question: 'Übernehmen Sie anschließend auch Google Ads?', answer: 'Die Betreuung von Google Ads ist im Festpreis nicht enthalten.' },
+  { question: 'Wann muss ich bezahlen?', answer: 'Der Rechner ist kostenlos. Die Zahlungstermine stehen im Angebot.' },
 ];
 
 const site = Astro.site!;
@@ -117,8 +114,8 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       <div>
         <PersonBadge locale={locale} />
         <h1 class="mt-6 max-w-[600px] font-head text-[36px] font-bold leading-[1.05] tracking-[-0.025em] md:mt-7 md:text-[54px]">Was kostet Ihr Umzug zu Shopify?</h1>
-        <p class="mt-4 font-head text-[20px] font-bold leading-snug md:text-[24px]">Umzug ab {formatEuro(PRICES.basis.price)} · 30-Tage-Plan</p>
-        <p class="mt-4 max-w-[600px] text-[17px] leading-snug text-mute md:text-xl">Ich scanne Ihren Shop. Sie prüfen die Angaben und sehen sofort Ihren Preis – ohne Anmeldung, ohne Verkaufsgespräch.</p>
+        <p class="mt-4 font-head text-[20px] font-bold leading-snug md:text-[24px]">Ab {formatEuro(PRICES.basis.price)} · Start in 30 Tagen</p>
+        <p class="mt-4 max-w-[600px] text-[17px] leading-snug text-mute md:text-xl">Domain eingeben, Angaben prüfen, Preis sehen. Ohne Anmeldung, ohne Verkaufsgespräch.</p>
         <form data-uz-scan class="mt-7 flex max-w-[720px] flex-col gap-3 sm:flex-row" novalidate>
           <label class="sr-only" for="uz-domain">Domain Ihres Shops</label>
           <input id="uz-domain" name="domain" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" required placeholder="ihrshop.de" class="min-w-0 flex-1 rounded-full border-2 border-ink bg-white px-6 py-[13px] text-[17px] text-ink placeholder:text-[#8a8fa3] focus:border-blue-deep focus:outline-none" />
@@ -143,7 +140,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
         </ul>
         <p class="flex items-baseline justify-between font-semibold">Festpreis <strong class="font-head text-[34px] md:text-[40px]">{formatEuro(sample.total)}</strong></p>
         <p class="mt-2 text-sm text-white/80">{tax}</p>
-        <p class="mt-5 text-[16px]">Ihre Kontaktdaten brauche ich erst, wenn Sie den Preis sichern möchten.</p>
+        <p class="mt-5 text-[16px]">Erst zum Sichern brauche ich Ihre E-Mail-Adresse.</p>
       </aside>
     </header>
 
@@ -161,7 +158,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           <div data-uz-shopify tabindex="-1" class={`${card} scroll-mt-28 focus:outline-none md:scroll-mt-32`} role="region" aria-labelledby="uz-shopify-title" hidden>
             <h2 id="uz-shopify-title" class="font-head text-[26px] font-bold leading-tight md:text-[36px]">Ihr Shop läuft schon auf Shopify</h2>
             <p data-uz-shopify-for class="mt-1 [overflow-wrap:anywhere] text-[15px] text-mute"></p>
-            <p class="mt-5 max-w-[620px] text-[17px] leading-relaxed text-[#3d4152]">Kein Umzug nötig. Im kostenlosen Shop-Check schicke ich Ihnen in 24 Stunden 2–3 Punkte, was Ihren Shop bremst.</p>
+            <p class="mt-5 max-w-[620px] text-[17px] leading-relaxed text-[#3d4152]">Mein kostenloser Shop-Check zeigt Ihnen, was Ihren Shop bremst.</p>
             <ul data-uz-shopify-facts class="mt-6 grid max-w-[620px] gap-2 text-[17px]"></ul>
             <div class="mt-8 flex flex-col items-start gap-5">
               <a href="/de#shop-check" data-uz-check class={`${pill} w-full text-center bg-blue-deep text-white hover:bg-ink sm:w-auto`}>Shop-Check anfordern</a>
@@ -173,33 +170,32 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           <div data-uz-wizard class={`${card} scroll-mt-28 md:scroll-mt-32`}>
             <div class="flex items-center justify-between gap-4">
               <p data-uz-progress class="text-[15px] font-semibold text-blue-dark">Schritt 1 von 8</p>
-              <p class="text-[14px] text-mute">Preis: <span data-uz-mini class="font-semibold text-ink">–</span></p>
+              <p class="text-[14px] text-mute lg:hidden">Preis: <span data-uz-mini class="font-semibold text-ink">–</span></p>
             </div>
             <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-bg" aria-hidden="true"><div data-uz-progress-bar class="h-full w-[12.5%] rounded-full bg-blue-deep transition-[width] duration-300 motion-reduce:transition-none"></div></div>
             <p data-uz-live class="sr-only" aria-live="polite"></p>
 
             <form data-uz-questions class="mt-7" novalidate>
               <fieldset data-uz-step="1" tabindex="-1" class="focus:outline-none">
-                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Welches System nutzt Ihr Shop heute?</legend>
+                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Welches Shopsystem nutzen Sie?</legend>
                 <p data-uz-hint class="mt-3 rounded-2xl bg-[#edf3fc] px-4 py-3 text-[15px] leading-snug text-blue-dark" hidden></p>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {systems.map((s, i) => (
                     <label class={choice}><input type="radio" name="system" value={s.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{s.id === 'other' ? 'ein anderes' : s.label}</span></label>
                   ))}
                 </div>
-                <p class="mt-3 text-[14px] text-mute">Nur zur Info, kein Aufpreis.</p>
               </fieldset>
               <fieldset data-uz-step="2" tabindex="-1" class="focus:outline-none" hidden>
-                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie viele Produkte haben Sie?</legend>
+                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie viele Produkte ziehen um?</legend>
                 <p data-uz-hint class="mt-3 rounded-2xl bg-[#edf3fc] px-4 py-3 text-[15px] leading-snug text-blue-dark" hidden></p>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {PRICES.products.map((p) => (
-                    <label class={choice}><input type="radio" name="products" value={p.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{p.label}</span><span class="text-[14px] text-mute">{priceText(p)}</span></label>
+                    <label class={choice}><input type="radio" name="products" value={p.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{p.label.replace(' Produkte', '')}</span><span class="text-[14px] text-mute">{priceText(p)}</span></label>
                   ))}
                 </div>
               </fieldset>
               <fieldset data-uz-step="3" tabindex="-1" class="focus:outline-none" hidden>
-                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Haben Ihre Produkte Varianten wie Größe oder Farbe?</legend>
+                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Gibt es Varianten wie Größe oder Farbe?</legend>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {PRICES.variants.map((v, i) => (
                     <label class={choice}><input type="radio" name="variants" value={v.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{v.id === 'no' ? 'Nein' : 'Ja'}</span><span class="text-[14px] text-mute">{priceText(v)}</span></label>
@@ -209,7 +205,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
               <fieldset data-uz-step="4" tabindex="-1" class="focus:outline-none" hidden>
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">In wie vielen Sprachen verkaufen Sie?</legend>
                 <p data-uz-hint class="mt-3 rounded-2xl bg-[#edf3fc] px-4 py-3 text-[15px] leading-snug text-blue-dark" hidden></p>
-                <p class="mt-2 text-[15px] text-mute">Eine Sprache ist inklusive, jede weitere +{formatEuro(PRICES.language.price)}.</p>
+                <p class="mt-2 text-[15px] text-mute">Je weitere Sprache +{formatEuro(PRICES.language.price)}.</p>
                 <div class="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-6">
                   {[1, 2, 3, 4, 5, 6].map((n) => (
                     <label class={choice}><input type="radio" name="languages" value={n} checked={n === 1} class="size-5 accent-[#3072d8]" /><span>{n === 6 ? '6+' : n}</span></label>
@@ -237,13 +233,13 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie soll der neue Shop aussehen?</legend>
                 <div class="mt-5 grid gap-2">
                   {PRICES.design.map((d, i) => (
-                    <label class={choice}><input type="radio" name="design" value={d.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{d.id === 'theme' ? 'Wie heute: Ihr Look in einem Shopify-Theme, mit Ihren Farben und Schriften' : 'Frischer Look: das Theme geht über Farben und Schriften hinaus'}</span><span class="text-[14px] text-mute">{priceText(d)}</span></label>
+                    <label class={choice}><input type="radio" name="design" value={d.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{d.id === 'theme' ? 'Wie bisher, mit Ihren Farben und Schriften' : 'Neues Design'}</span><span class="text-[14px] text-mute">{priceText(d)}</span></label>
                   ))}
                 </div>
               </fieldset>
               <fieldset data-uz-step="8" tabindex="-1" class="focus:outline-none" hidden>
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Gibt es Besonderheiten?</legend>
-                <p class="mt-2 text-[15px] text-mute">Nichts davon? Dann lassen Sie beides leer.</p>
+                <p class="mt-2 text-[15px] text-mute">Optional</p>
                 <div class="mt-5 grid gap-2">
                   {PRICES.special.map((sp) => (
                     <label class={choice}><input type="checkbox" name="special" value={sp.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{sp.label}</span><span class="text-[14px] text-mute">{priceText(sp)}</span></label>
@@ -264,12 +260,12 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
               <ul data-uz-lines class="mt-5 grid gap-2 border-t border-line pt-4 text-[15px]"></ul>
               <div class="mt-4 flex items-baseline justify-between gap-4 border-t border-line pt-4">
                 <span class="text-[15px] text-mute">Summe</span>
-                <span data-uz-total class="font-head text-[34px] font-bold leading-none md:text-[40px]">–</span>
+                <span data-uz-total class="font-head text-[26px] font-bold leading-none md:text-[32px]">–</span>
               </div>
               <p data-uz-total-note class="mt-2 text-[14px] leading-snug text-mute"></p>
               <div class="on-blue mt-7 rounded-3xl bg-blue px-5 py-6 text-white md:px-7">
                 <p class="font-head text-[22px] font-bold">Preis sichern</p>
-                <p class="mt-1 text-[15px] leading-snug text-white/90">Nach dem Abgleich mit Ihrem Backend erhalten Sie mein Angebot per E-Mail.</p>
+                <p class="mt-1 text-[15px] leading-snug text-white/90">Ich prüfe Ihren Shop und sende Ihnen das Angebot per E-Mail.</p>
                 <form data-contact-form data-uz-lead action="/api/contact" method="post" class="mt-5 grid gap-4">
                   <label class="text-[15px] font-medium">Name<input type="text" name="name" required autocomplete="name" class={input} /></label>
                   <label class="text-[15px] font-medium">{f.email}<input type="email" name="email" required autocomplete="email" class={input} /></label>
@@ -300,12 +296,12 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
 
         <!-- Desktop: the receipt fills as the visitor answers; the same lines go into the message of "Preis sichern". -->
         <aside id="uz-receipt" data-uz-aside class="on-blue hidden rounded-[28px] bg-blue-dark p-6 text-white md:p-8 lg:sticky lg:top-28 lg:block" aria-labelledby="uz-receipt-title">
-          <h2 id="uz-receipt-title" class="font-head text-[22px] font-bold md:text-[26px]">Ihr Beleg</h2>
+          <h2 id="uz-receipt-title" class="font-head text-[22px] font-bold md:text-[26px]">Ihr Preis</h2>
           <p data-uz-receipt-for class="mt-1 [overflow-wrap:anywhere] text-[15px] text-white/75"></p>
           <ul data-uz-lines class="mt-5 grid gap-2 border-t border-white/20 pt-4 text-[15px]"></ul>
           <div class="mt-4 flex items-baseline justify-between gap-4 border-t border-white/20 pt-4">
             <span class="text-[15px] text-white/80">Summe</span>
-            <span data-uz-total class="font-head text-[34px] font-bold leading-none md:text-[40px]">–</span>
+            <span data-uz-total class="font-head text-[26px] font-bold leading-none md:text-[32px]">–</span>
           </div>
           <p data-uz-total-note class="mt-2 text-[14px] leading-snug text-white/80"></p>
         </aside>
@@ -315,20 +311,20 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
     <section class={`${wrap} mt-10`}>
       <div class={`${card} grid gap-4 md:grid-cols-[1fr_2fr] md:items-center`}>
         <h2 class="font-head text-2xl font-bold text-blue-dark md:text-3xl">Festpreis-Garantie</h2>
-        <p class="text-lg">Ich prüfe Ihre Angaben im Backend und bestätige den Preis vor dem Auftrag. Brauche ich für den vereinbarten Umfang mehr Zeit, trage ich die Mehrkosten. Sie entscheiden erst nach der Prüfung.</p>
+        <p class="text-lg">Vor dem Auftrag bestätige ich Ihren Preis schriftlich. Bleibt der Umfang gleich, zahlen Sie auch bei mehr Aufwand keinen Cent extra.</p>
       </div>
     </section>
 
     <section class={`${wrap} mt-24 grid items-center gap-8 md:mt-32 md:grid-cols-2`}>
       <div>
         <p class="mb-4 font-semibold text-blue-dark">PED · pedchem.com</p>
-        <h2 class={h2}>Mobiler PageSpeed beim Theme-Wechsel</h2>
+        <h2 class={h2}>PageSpeed auf dem Handy</h2>
         <div class="mt-7 flex items-center gap-6 font-head text-5xl font-bold md:text-7xl">
           <div>57<span class="mt-2 block font-sans text-base font-normal text-mute">Vorher</span></div>
           <span aria-hidden="true" class="pb-7 text-mute">→</span>
           <div class="text-blue-deep">82<span class="mt-2 block font-sans text-base font-normal text-mute">Nachher</span></div>
         </div>
-        <p class={prose}>PED war schon auf Shopify. Für den Theme-Wechsel habe ich 323 Seiten verglichen. Die Werte stammen aus dem Live-Shop.</p>
+        <p class={prose}>Beim Shopify-Theme-Wechsel habe ich 323 Seiten verglichen. Die Werte stammen aus dem Live-Shop.</p>
         <a href="/de/projects/pedchem" class="mt-5 inline-block font-semibold text-blue-dark hover:underline">Fallstudie lesen →</a>
       </div>
       <img src="/source/thumbs/pedchem-1000.webp" alt="Startseite von PED" loading="lazy" class="w-full rounded-[28px]" />
@@ -340,7 +336,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
         <div class="px-6 pb-8 md:py-10 md:pl-0">
           <p class="mb-3 font-semibold text-blue-dark">Ihr Ansprechpartner</p>
           <h2 class={h2}>Kiril Karatitsyn</h2>
-          <p class={prose}>Ich ziehe Ihren Shop persönlich um. Bei Funduino habe ich am Shopware-Frontend gearbeitet und beim Umzug zu Shopify geholfen.</p>
+          <p class={prose}>Bei Funduino habe ich am Shopware-Frontend gearbeitet und beim Umzug zu Shopify geholfen.</p>
           <a href={UPWORK} class="mt-5 inline-block font-semibold text-blue-dark hover:underline">100% Job Success auf 50+ Upwork-Projekten, Top Rated ↗</a>
           <div class="mt-6 flex flex-wrap gap-4 font-medium"><a href={`tel:${PHONE.replace(/ /g, '')}`}>{PHONE}</a><a href={`mailto:${EMAIL}`}>{EMAIL}</a></div>
         </div>
@@ -348,8 +344,8 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
     </section>
 
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Ihr Plan für die ersten 30 Tage</h2>
-      <p class={prose}>So plane ich einen Standardumzug. Bei einer Warenwirtschaft kann es länger dauern. Den Starttermin vereinbaren wir vorab.</p>
+      <h2 class={h2}>In 30 Tagen zu Shopify</h2>
+      <p class={prose}>Mit Warenwirtschaft kann der Umzug länger dauern.</p>
       <ol class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map(([days, title, text]) => (
           <li class:list={['rounded-[28px] p-6', days === 'Tag 30' ? 'on-blue bg-blue-deep text-white' : 'bg-white']}>
@@ -359,11 +355,12 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           </li>
         ))}
       </ol>
+      <p class="mt-5 text-mute">Nach dem Start behebe ich 30 Tage lang Fehler ohne Aufpreis.</p>
     </section>
 
     <!-- 5. In the price and not. -->
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Was ist im Festpreis enthalten?</h2>
+      <h2 class={h2}>Was ist dabei?</h2>
       <div class="mt-8 grid gap-5 md:grid-cols-2">
         <div class={card}>
           <h3 class="font-head text-xl font-bold md:text-2xl">Im Festpreis ab {formatEuro(PRICES.basis.price)}</h3>
@@ -386,7 +383,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
 
     <section id="preisliste" class={`${wrap} mt-24 scroll-mt-24 md:mt-32`}>
       <h2 class={h2}>Preisliste</h2>
-      <p class={prose}>Der Rechner addiert zum Basispreis nur die gewählten Extras. {tax}</p>
+      <p class={prose}>{tax}</p>
       <div class="mt-8 grid items-start gap-5 lg:grid-cols-[1.3fr_1fr]">
         <table class="w-full overflow-hidden rounded-[28px] bg-white text-left text-[16px]">
           <caption class="sr-only">Preisliste Umzug zu Shopify</caption>
@@ -400,29 +397,33 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
         </table>
         <div class="grid gap-5">
           {examples.map((ex, i) => (
-            <article class={card}>
-              <p class="text-sm font-semibold text-blue-dark">Beispielrechnung {i + 1}</p>
-              <h3 class="mt-2 font-head text-xl font-bold">{ex.title}</h3>
-              <p class="mt-1 text-mute">{ex.summary}</p>
+            <details class={`group ${card}`}>
+              <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                <span class="flex items-center justify-between text-sm font-semibold text-blue-dark">
+                  Beispielrechnung {i + 1}
+                  <span aria-hidden="true" class="text-xl leading-none group-open:rotate-45">+</span>
+                </span>
+                <span class="mt-2 flex flex-wrap justify-between gap-2 font-head text-xl font-bold">{ex.title}<span>{formatEuro(ex.total)}</span></span>
+                <span class="mt-1 block text-mute">{ex.summary}</span>
+              </summary>
               <ul class="mt-4 grid gap-2 text-[15px]">
                 {ex.lines.map(line => <li class="flex justify-between gap-3">{line.label}<span class="whitespace-nowrap">{formatEuro(line.price!)}</span></li>)}
               </ul>
               <p class="mt-4 flex justify-between border-t border-line pt-3 font-bold">Festpreis <span>{formatEuro(ex.total)}</span></p>
-            </article>
+            </details>
           ))}
         </div>
       </div>
     </section>
 
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Warum ist der Umzug so günstig?</h2>
-      <p class={prose}>Ich richte ein vorhandenes Shopify-Theme mit Ihren Farben und Schriften ein. So müssen Sie kein komplett neues Design bezahlen. Eine Korrekturrunde ist dabei.</p>
-      <p class={prose}>Sie arbeiten direkt mit mir. Eine zusätzliche Sprache oder eine Warenwirtschaft zahlen Sie nur, wenn Sie sie brauchen. Nach dem Start entscheiden Sie selbst, wie Sie den Shop weiterführen.</p>
+      <h2 class={h2}>Warum so günstig?</h2>
+      <p class={prose}>Ich passe ein fertiges Shopify-Theme an Ihre Marke an. Das spart Entwicklungszeit. Sie zahlen nur für die Extras, die Sie brauchen.</p>
     </section>
 
     <section class={`${wrap} mt-24 md:mt-32`}>
-      <h2 class={h2}>Ranking-Schutz: 301 für jede alte Adresse</h2>
-      <p class={prose}>Ich leite alte Links direkt zum passenden Produkt, zur Kategorie oder zur Inhaltsseite. Vor dem Start sehen Sie die Zuordnung. So sieht sie zum Beispiel aus.</p>
+      <h2 class={h2}>Was passiert mit alten Links?</h2>
+      <p class={prose}>Ich leite jede alte Adresse per 301 auf die passende Shopify-Seite weiter.</p>
       <p data-uz-redirect-note class="[overflow-wrap:anywhere] mt-3 max-w-[640px] text-[16px] font-medium text-blue-dark" hidden></p>
       <div class="mt-8 overflow-hidden rounded-[28px] bg-white">
         <table class="redirects w-full text-left text-[15px]">
@@ -447,7 +448,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           <input aria-label="Domain Ihres Shops" name="domain" inputmode="url" autocomplete="url" required placeholder="ihrshop.de" class="min-w-0 flex-1 rounded-full bg-white px-6 py-3 text-[17px] text-ink" />
           <button class={`${pill} bg-ink text-white hover:bg-blue-dark`}>Festpreis berechnen →</button>
         </form>
-        <p class="mt-6 max-w-[620px] text-lg">Ich scanne Ihren Shop. Sie prüfen die Werte und ergänzen, was fehlt. Nach acht kurzen Fragen sehen Sie den Preis. Erst zum Sichern geben Sie Ihre E-Mail-Adresse an.</p>
+        <p class="mt-6 max-w-[620px] text-lg">Acht kurze Fragen. Ihr Preis erscheint sofort, ohne Anmeldung.</p>
         <p class="mt-6">Noch Fragen? <a href={`tel:${PHONE.replace(/ /g, '')}`} class="whitespace-nowrap underline underline-offset-4">{PHONE}</a></p>
       </div>
     </section>

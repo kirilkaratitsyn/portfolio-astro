@@ -102,34 +102,27 @@ const labelOf = (list: { id: string; label: string }[], id: string) => list.find
 function render() {
   const a = answers();
   const q = quote(a);
-  const items = q.lines.map((l) => {
+  // Keep the full breakdown in the lead. Only show charges and custom items in the receipt.
+  const items = q.lines.filter((line) => line.price || line.note === 'individuell').map((line) => {
     const li = document.createElement('li');
-      li.className = 'flex justify-between gap-4';
-      const label = document.createElement('span');
-      label.textContent = l.label;
-      const price = document.createElement('span');
-      price.className = 'max-w-[45%] shrink-0 text-right font-semibold';
-      price.textContent = l.note === 'individuell' ? 'individuelles Angebot' : l.note === 'offen' ? 'offen' : l.note === 'inklusive' ? 'inklusive' : formatEuro(l.price!);
-      li.append(label, price);
-      return li;
+    li.className = 'flex justify-between gap-4';
+    const label = document.createElement('span');
+    label.textContent = line.label;
+    const price = document.createElement('span');
+    price.className = 'shrink-0 text-right font-semibold';
+    price.textContent = line.price === null ? 'auf Anfrage' : formatEuro(line.price);
+    li.append(label, price);
+    return li;
   });
   for (const list of linesEls) list.replaceChildren(...items.map((item) => item.cloneNode(true)));
   const domain = scan?.domain || leadShop.value.trim();
   for (const el of receiptFors) el.textContent = domain ? `für ${domain}` : '';
-  const small = q.missing || q.individual;
-  for (const el of totalEls) {
-    el.textContent = q.individual ? 'Preis nach kurzem Check' : q.missing ? 'Produktzahl wählen' : formatEuro(q.total);
-    el.classList.toggle('text-[24px]', small);
-    el.classList.toggle('md:text-[28px]', small);
-  }
+  const amount = q.individual ? 'Auf Anfrage' : q.missing ? `ab ${formatEuro(q.total)}` : formatEuro(q.total);
+  for (const el of [...totalEls, bar, mini]) el.textContent = amount;
   const note = q.individual
-    ? `Die übrigen Positionen ergeben ${formatEuro(q.total)}. Für die Punkte mit „individuelles Angebot“ nenne ich den Preis nach einem kurzen Blick in Ihr Backend.`
-    : q.missing
-      ? 'Wählen Sie in Schritt 2 die Anzahl Ihrer Produkte, dann steht hier Ihr Festpreis.'
-      : 'Endpreise, keine Umsatzsteuer nach § 19 UStG';
+    ? `Zwischensumme ohne Sonderleistungen: ${formatEuro(q.total)}. Den Rest prüfe ich persönlich.`
+    : 'Endpreise, keine Umsatzsteuer nach § 19 UStG';
   for (const el of totalNotes) el.textContent = note;
-  bar.textContent = q.individual ? 'nach kurzem Check' : q.missing ? `ab ${formatEuro(q.total)}` : formatEuro(q.total);
-  mini.textContent = bar.textContent;
 
   // The message Kiril gets with "Preis sichern".
   const scanLines = scan?.platform
@@ -187,6 +180,7 @@ function showStep(index: number, focus = true) {
   step = Math.max(0, Math.min(steps.length - 1, index));
   result.hidden = true;
   questions.hidden = false;
+  aside.style.display = '';
   barWrap.style.display = '';
   stepError.hidden = true;
   steps.forEach((fieldset, i) => (fieldset.hidden = i !== step));
@@ -228,6 +222,7 @@ function showResult() {
   }
   render();
   questions.hidden = true;
+  aside.style.display = 'none';
   barWrap.style.display = 'none'; // the result shows the total itself
   result.hidden = false;
   progress.textContent = 'Ihr Ergebnis';
