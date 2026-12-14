@@ -40,6 +40,12 @@ const h1Size = len > 75 ? 'text-[30px] md:text-[42px]' : len > 50 ? 'text-[34px]
           </a>
           <CalButton class="inline-block text-[16px] font-semibold text-blue-dark underline-offset-4 hover:underline">{c.orCall}&nbsp;<span aria-hidden="true">→</span></CalButton>
         </div>
+        {/* The second offer, the move calculator (German only, /de/shopify-umzug); empty in the other languages. */}
+        {c.umzug && (
+          <a href={`/${locale}/shopify-umzug`} class="hero-cta mt-4 inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white px-5 py-3 text-[16px] font-semibold text-ink transition-colors hover:bg-ink hover:text-white">
+            {c.umzug}<span aria-hidden="true">→</span>
+          </a>
+        )}
       </div>
       <!-- The puzzle cube (src/lib/cube.ts): the poster is the first paint and the fallback, scripts/stage.ts swaps in
            the live cube that turns, twists its layers and can be dragged. -->
