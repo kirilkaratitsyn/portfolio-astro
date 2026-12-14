@@ -1,4 +1,5 @@
-// The contact form (sections/Contact.astro) posts here: a store check request or a project enquiry. The message goes
+// The contact form (sections/Contact.astro) posts here: a store check request, a project enquiry or a fixed price
+// from the move calculator (pages/de/shopify-umzug.astro, topic umzug). The message goes
 // to Kiril by email through Resend, with the visitor's address as Reply-To; nothing is stored on the site.
 // Settings in Vercel: RESEND_API_KEY (required), CONTACT_TO and CONTACT_FROM (optional). The sender is on
 // updates.karatitsyn.com, the domain verified in Resend (DNS records on that subdomain only; the mail of the main
@@ -187,6 +188,8 @@ export default {
     if (overLimit(ip)) return drop(request, 'rate', lang);
 
     const check = field.topic === 'check';
+    // The move calculator of /de/shopify-umzug: the shop's domain in the subject, the scan and the price in the message.
+    const umzug = field.topic === 'umzug';
     let refHost = '';
     try {
       refHost = field.ref ? new URL(field.ref).host.replace(/^www\./, '') : '';
@@ -194,9 +197,10 @@ export default {
       refHost = '';
     }
     const source = new URLSearchParams(field.utm).get('utm_source') || refHost;
-    const subject = `${check ? 'Shop-Check' : 'Anfrage'}: ${field.shop || field.name || field.email}${source ? ` (via ${source})` : ''}`;
+    const kind = check ? 'Shop-Check' : umzug ? 'Umzug' : 'Anfrage';
+    const subject = `${kind}: ${field.shop || field.name || field.email}${source ? ` (via ${source})` : ''}`;
     const text = [
-      check ? 'Kostenloser Shop-Check' : 'Projektanfrage',
+      check ? 'Kostenloser Shop-Check' : umzug ? 'Umzug zu Shopify: Preis gesichert' : 'Projektanfrage',
       '',
       `Name: ${field.name || '–'}`,
       `E-Mail: ${field.email}`,

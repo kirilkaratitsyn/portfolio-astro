@@ -1,4 +1,5 @@
-// Serves the built site (dist/) and the contact form (api/contact.js) on Railway, the way Vercel served them:
+// Serves the built site (dist/), the contact form (api/contact.js) and the shop scan of /de/shopify-umzug
+// (server/umzug-scan.mjs, a stream of server-sent events) on Railway, the way Vercel served them:
 // clean URLs without .html, no trailing slash, the redirects from vercel.json, 404.html with status 404,
 // long caching for hashed files in /_astro, compression, and karatitsyn.com -> www.karatitsyn.com.
 // No dependencies: plain Node (>= 22). Start with `node server.mjs`; the port comes from PORT (Railway sets it).
@@ -8,6 +9,7 @@ import { join, extname, resolve, sep } from 'node:path';
 import { brotliCompressSync, gzipSync, constants as zlib } from 'node:zlib';
 import { Readable } from 'node:stream';
 import contact from './api/contact.js';
+import { handleScan } from './server/umzug-scan.mjs';
 
 const ROOT = resolve('dist');
 const PORT = Number(process.env.PORT) || 4321;
@@ -155,6 +157,8 @@ const server = createServer(async (req, res) => {
     }
 
     if (path === '/api/contact') return await api(req, res, url);
+    // Streams its events straight to the response, so it does not go through api() (which buffers) or compression.
+    if (path === '/api/umzug-scan') return await handleScan(req, res, url);
     // Vercel Web Analytics exists only on Vercel; here its script is an empty no-op instead of a 404 page.
     if (path.startsWith('/_vercel/')) {
       res.writeHead(204, { 'cache-control': 'public, max-age=3600' });

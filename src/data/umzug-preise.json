@@ -1,0 +1,144 @@
+{
+  "status": "Von Kiril bestätigt am 14.12.2026 (da kviz). Keine USt., § 19 UStG.",
+  "basis": {
+    "price": 1000,
+    "label": "Basis: Umzug zu Shopify",
+    "includes": [
+      "bis 500 Produkte mit Bildern",
+      "Kategorien, Kundenkonten und Bestellungen",
+      "Ihr Look in einem Shopify-Theme: Ihre Farben und Schriften, eine Korrekturrunde",
+      "301-Weiterleitung für jede alte Adresse",
+      "Zahlung, Versand und Steuern eingerichtet",
+      "30 Tage Fehlerbehebung nach dem Start"
+    ]
+  },
+  "systems": [
+    {
+      "id": "shopware5",
+      "label": "Shopware 5"
+    },
+    {
+      "id": "shopware6",
+      "label": "Shopware 6"
+    },
+    {
+      "id": "woocommerce",
+      "label": "WooCommerce"
+    },
+    {
+      "id": "magento",
+      "label": "Magento"
+    },
+    {
+      "id": "other",
+      "label": "anderes"
+    }
+  ],
+  "products": [
+    {
+      "id": "500",
+      "max": 500,
+      "price": 0,
+      "label": "bis 500 Produkte"
+    },
+    {
+      "id": "2000",
+      "max": 2000,
+      "price": 200,
+      "label": "501–2.000 Produkte"
+    },
+    {
+      "id": "5000",
+      "max": 5000,
+      "price": 500,
+      "label": "2.001–5.000 Produkte"
+    },
+    {
+      "id": "more",
+      "max": null,
+      "individual": true,
+      "label": "über 5.000 Produkte"
+    }
+  ],
+  "variants": [
+    {
+      "id": "no",
+      "price": 0,
+      "label": "keine Varianten"
+    },
+    {
+      "id": "yes",
+      "price": 100,
+      "label": "Varianten wie Größe oder Farbe"
+    }
+  ],
+  "language": {
+    "price": 100,
+    "label": "jede weitere Sprache"
+  },
+  "content": [
+    {
+      "id": "base",
+      "price": 0,
+      "included": true,
+      "fixed": true,
+      "label": "Produkte, Kategorien, Kunden, Bestellungen"
+    },
+    {
+      "id": "reviews",
+      "price": 50,
+      "label": "Bewertungen"
+    },
+    {
+      "id": "pages",
+      "price": 50,
+      "label": "Blog und Inhaltsseiten, mehr als 10"
+    }
+  ],
+  "erp": [
+    {
+      "id": "none",
+      "price": 0,
+      "label": "keine Warenwirtschaft"
+    },
+    {
+      "id": "jtl-billbee",
+      "price": 300,
+      "label": "JTL-Wawi oder Billbee"
+    },
+    {
+      "id": "other",
+      "individual": true,
+      "label": "andere Warenwirtschaft"
+    }
+  ],
+  "design": [
+    {
+      "id": "theme",
+      "price": 0,
+      "label": "Ihr Look in einem Shopify-Theme"
+    },
+    {
+      "id": "fresh",
+      "price": 300,
+      "label": "frischer Look"
+    }
+  ],
+  "special": [
+    {
+      "id": "b2b",
+      "price": 200,
+      "label": "B2B-Preise"
+    },
+    {
+      "id": "configurator",
+      "individual": true,
+      "label": "Konfigurator oder Abos"
+    }
+  ],
+  "excluded": [
+    "Shopify-Abo und Apps (zahlen Sie direkt an Shopify und die App-Anbieter)",
+    "Rechtstexte",
+    "neue Texte und Fotos"
+  ]
+}
