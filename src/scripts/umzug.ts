@@ -43,7 +43,6 @@ const leadMessage = $<HTMLTextAreaElement>('textarea[name="message"]', lead);
 const redirectsBody = $('[data-uz-redirects]');
 const redirectNote = $('[data-uz-redirect-note]');
 const bar = $('[data-uz-bar]');
-const barWrap = $('[data-uz-barwrap]');
 const mini = $('[data-uz-mini]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -179,9 +178,9 @@ function showHint() {
 function showStep(index: number, focus = true) {
   step = Math.max(0, Math.min(steps.length - 1, index));
   result.hidden = true;
+  mini.parentElement!.hidden = false;
   questions.hidden = false;
   aside.style.display = '';
-  barWrap.style.display = '';
   stepError.hidden = true;
   steps.forEach((fieldset, i) => (fieldset.hidden = i !== step));
   const fieldset = steps[step];
@@ -223,8 +222,8 @@ function showResult() {
   render();
   questions.hidden = true;
   aside.style.display = 'none';
-  barWrap.style.display = 'none'; // the result shows the total itself
   result.hidden = false;
+  mini.parentElement!.hidden = true;
   progress.textContent = 'Ihr Ergebnis';
   progressBar.style.width = '100%';
   live.textContent = `Ihr Ergebnis: ${totalEls[0].textContent}`;
@@ -303,8 +302,6 @@ function showShopify(on: boolean) {
   wizard.hidden = on;
   aside.style.display = on ? 'none' : '';
   grid.style.gridTemplateColumns = on ? 'minmax(0, 1fr)' : '';
-  if (on) barWrap.style.display = 'none';
-  else if (result.hidden) barWrap.style.display = '';
   if (!on) return;
   shopifyFor.textContent = scan?.domain ? `für ${scan.domain}` : '';
   shopifyFactsRender();
@@ -531,7 +528,7 @@ for (const button of $$('[data-uz-manual]')) {
     scan = { domain: '', note: 'nicht gelaufen, ohne Domain' };
     open('');
     scanCard.hidden = true;
-    setRadio('system', button.dataset.uzManual!);
+    if (button.dataset.uzManual) setRadio('system', button.dataset.uzManual);
     render();
     steps[0].focus({ preventScroll: true });
   });

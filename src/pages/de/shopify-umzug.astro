@@ -97,6 +97,7 @@ const prose = 'mt-5 max-w-[640px] text-lg leading-relaxed text-[#3d4152]';
 const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16px] text-ink placeholder:text-[#8a8fa3] focus:outline-none focus:ring-2 focus:ring-white/70';
 const pill = 'inline-flex justify-center whitespace-nowrap rounded-full px-7 py-[15px] text-[16px] font-semibold';
 const card = 'rounded-[28px] bg-white p-6 md:p-9';
+const optionPrice = (item: Parameters<typeof priceText>[0]) => item.individual ? 'auf Anfrage' : priceText(item);
 const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl border border-line bg-white px-4 py-3 text-[16px] leading-snug hover:border-ink has-[:checked]:border-blue-deep has-[:checked]:bg-[#edf3fc] has-[:disabled]:cursor-default has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-blue-deep';
 ---
 
@@ -114,7 +115,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       <div>
         <PersonBadge locale={locale} />
         <h1 class="mt-6 max-w-[600px] font-head text-[36px] font-bold leading-[1.05] tracking-[-0.025em] md:mt-7 md:text-[54px]">Was kostet Ihr Umzug zu Shopify?</h1>
-        <p class="mt-4 font-head text-[20px] font-bold leading-snug md:text-[24px]">Ab {formatEuro(PRICES.basis.price)} · Start in 30 Tagen</p>
+        <p class="mt-4 font-head text-[18px] font-bold leading-snug sm:text-[20px] md:text-[24px]">Ab {formatEuro(PRICES.basis.price)} · Start in 30 Tagen</p>
         <p class="mt-4 max-w-[600px] text-[17px] leading-snug text-mute md:text-xl">Domain eingeben, Angaben prüfen, Preis sehen. Ohne Anmeldung, ohne Verkaufsgespräch.</p>
         <form data-uz-scan class="mt-7 flex max-w-[720px] flex-col gap-3 sm:flex-row" novalidate>
           <label class="sr-only" for="uz-domain">Domain Ihres Shops</label>
@@ -122,15 +123,16 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           <button type="submit" class={`${pill} bg-blue-deep text-white hover:bg-ink disabled:opacity-60`}>Festpreis berechnen →</button>
         </form>
         <p data-uz-domain-error class="mt-3 text-[15px] font-medium text-[#b3261e]" hidden>Bitte eine Domain wie ihrshop.de eingeben.</p>
-        <p class="mt-5 text-[15px] text-mute">Ohne Domain? Wählen Sie Ihr Shopsystem.</p>
-        <div class="mt-2 flex flex-wrap gap-2">
+        <button type="button" data-uz-manual class="mt-2 min-h-11 text-base font-medium text-blue-dark underline underline-offset-4 sm:hidden">Ohne Domain berechnen</button>
+        <p class="mt-5 hidden text-[15px] text-mute sm:block">Ohne Domain? Wählen Sie Ihr Shopsystem.</p>
+        <div class="mt-2 hidden flex-wrap gap-2 sm:flex">
           {systems.map(system => (
             <button type="button" data-uz-manual={system.id} class="whitespace-nowrap rounded-full border border-ink/15 bg-white px-3 py-2 text-sm font-medium hover:bg-ink hover:text-white">{system.id === 'other' ? 'Anderes' : system.label}</button>
           ))}
         </div>
         <noscript>Der Rechner benötigt JavaScript. <a href="#preisliste" class="underline">Zur Preisliste</a></noscript>
       </div>
-      <aside class="on-blue rounded-[28px] bg-blue-dark p-6 text-white md:p-9">
+      <aside data-uz-example class="on-blue rounded-[28px] bg-blue-dark p-6 text-white md:p-9">
         <p class="text-sm font-semibold uppercase tracking-wider text-white/80">Beispielrechnung</p>
         <h2 class="mt-3 font-head text-2xl font-bold md:text-3xl">{sample.title}</h2>
         <p class="mt-1 text-white/80">{sample.summary}</p>
@@ -144,13 +146,14 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       </aside>
     </header>
 
-    <section id="rechner" data-uz-calc class={`${wrap} mt-12 scroll-mt-24 md:mt-16`} aria-label="Rechner" hidden>
+    <section id="rechner" data-uz-calc class={`${wrap} mt-24 scroll-mt-24 sm:mt-12 md:mt-16`} aria-label="Rechner" hidden>
       <div data-uz-grid class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
         <div class="grid gap-5">
           <div data-uz-scancard class={card} aria-live="polite">
             <h2 class="font-head text-[22px] font-bold md:text-[28px]">Scan von <span data-uz-name class="[overflow-wrap:anywhere]">Ihrem Shop</span></h2>
             <ul data-uz-findings class="mt-5 grid gap-2 text-[17px]"></ul>
             <p data-uz-status class="mt-4 text-[15px] text-mute"></p>
+            <p class="mt-4 font-semibold lg:hidden">Preis: <span data-uz-bar></span></p>
             <button type="button" data-uz-confirm class={`${pill} mt-5 bg-blue-deep text-white hover:bg-ink`} hidden>Angaben prüfen →</button>
           </div>
 
@@ -167,10 +170,10 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
           </div>
 
           <!-- The quiz as a wizard: one question per screen, Weiter/Zurück, answers from the scan pre-filled. -->
-          <div data-uz-wizard class={`${card} scroll-mt-28 md:scroll-mt-32`}>
+          <div data-uz-wizard class="min-w-0 scroll-mt-28 rounded-[28px] bg-white px-4 py-6 sm:px-6 md:scroll-mt-32 md:p-9">
             <div class="flex items-center justify-between gap-4">
               <p data-uz-progress class="text-[15px] font-semibold text-blue-dark">Schritt 1 von 8</p>
-              <p class="text-[14px] text-mute lg:hidden">Preis: <span data-uz-mini class="font-semibold text-ink">–</span></p>
+              <p class="text-[15px] text-mute lg:hidden">Preis: <span data-uz-mini class="font-semibold text-ink">–</span></p>
             </div>
             <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-bg" aria-hidden="true"><div data-uz-progress-bar class="h-full w-[12.5%] rounded-full bg-blue-deep transition-[width] duration-300 motion-reduce:transition-none"></div></div>
             <p data-uz-live class="sr-only" aria-live="polite"></p>
@@ -181,16 +184,16 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <p data-uz-hint class="mt-3 rounded-2xl bg-[#edf3fc] px-4 py-3 text-[15px] leading-snug text-blue-dark" hidden></p>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {systems.map((s, i) => (
-                    <label class={choice}><input type="radio" name="system" value={s.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{s.id === 'other' ? 'ein anderes' : s.label}</span></label>
+                    <label class={choice}><input type="radio" name="system" value={s.id} checked={i === 0} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{s.id === 'other' ? 'ein anderes' : s.label}</span></label>
                   ))}
                 </div>
               </fieldset>
               <fieldset data-uz-step="2" tabindex="-1" class="focus:outline-none" hidden>
-                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie viele Produkte ziehen um?</legend>
+                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie viele Produkte?</legend>
                 <p data-uz-hint class="mt-3 rounded-2xl bg-[#edf3fc] px-4 py-3 text-[15px] leading-snug text-blue-dark" hidden></p>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {PRICES.products.map((p) => (
-                    <label class={choice}><input type="radio" name="products" value={p.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{p.label.replace(' Produkte', '')}</span><span class="text-[14px] text-mute">{priceText(p)}</span></label>
+                    <label class={choice}><input type="radio" name="products" value={p.id} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{p.label.replace(' Produkte', '')}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(p)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -198,7 +201,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Gibt es Varianten wie Größe oder Farbe?</legend>
                 <div class="mt-5 grid gap-2 sm:grid-cols-2">
                   {PRICES.variants.map((v, i) => (
-                    <label class={choice}><input type="radio" name="variants" value={v.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{v.id === 'no' ? 'Nein' : 'Ja'}</span><span class="text-[14px] text-mute">{priceText(v)}</span></label>
+                    <label class={choice}><input type="radio" name="variants" value={v.id} checked={i === 0} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{v.id === 'no' ? 'Nein' : 'Ja'}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(v)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -208,16 +211,16 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <p class="mt-2 text-[15px] text-mute">Je weitere Sprache +{formatEuro(PRICES.language.price)}.</p>
                 <div class="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-6">
                   {[1, 2, 3, 4, 5, 6].map((n) => (
-                    <label class={choice}><input type="radio" name="languages" value={n} checked={n === 1} class="size-5 accent-[#3072d8]" /><span>{n === 6 ? '6+' : n}</span></label>
+                    <label class={choice}><input type="radio" name="languages" value={n} checked={n === 1} class="size-5 shrink-0 accent-[#3072d8]" /><span>{n === 6 ? '6+' : n}</span></label>
                   ))}
                 </div>
               </fieldset>
               <fieldset data-uz-step="5" tabindex="-1" class="focus:outline-none" hidden>
-                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Was soll mit umziehen?</legend>
-                <p class="mt-2 text-[15px] text-mute">Mehrere Antworten möglich.</p>
+                <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Was kommt dazu?</legend>
+                <p class="mt-2 text-[15px] text-mute">Inklusive: {PRICES.content.find(c => c.fixed)?.label}.</p>
                 <div class="mt-5 grid gap-2">
-                  {PRICES.content.map((c) => (
-                    <label class={choice}><input type="checkbox" name="content" value={c.id} checked={!!c.fixed} disabled={!!c.fixed} class="size-5 accent-[#3072d8]" /><span class="flex-1">{c.label}</span><span class="text-[14px] text-mute">{priceText(c)}</span></label>
+                  {PRICES.content.filter(c => !c.fixed).map((c) => (
+                    <label class={choice}><input type="checkbox" name="content" value={c.id} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{c.label}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(c)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -225,7 +228,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Nutzen Sie eine Warenwirtschaft?</legend>
                 <div class="mt-5 grid gap-2">
                   {PRICES.erp.map((e, i) => (
-                    <label class={choice}><input type="radio" name="erp" value={e.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{e.id === 'none' ? 'Nein' : e.id === 'other' ? 'Ja, eine andere' : `Ja, ${e.label}`}</span><span class="text-[14px] text-mute">{priceText(e)}</span></label>
+                    <label class={choice}><input type="radio" name="erp" value={e.id} checked={i === 0} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{e.id === 'none' ? 'Nein' : e.id === 'other' ? 'Andere' : e.label}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(e)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -233,7 +236,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <legend class="font-head text-[22px] font-bold leading-snug md:text-[28px]">Wie soll der neue Shop aussehen?</legend>
                 <div class="mt-5 grid gap-2">
                   {PRICES.design.map((d, i) => (
-                    <label class={choice}><input type="radio" name="design" value={d.id} checked={i === 0} class="size-5 accent-[#3072d8]" /><span class="flex-1">{d.id === 'theme' ? 'Wie bisher, mit Ihren Farben und Schriften' : 'Neues Design'}</span><span class="text-[14px] text-mute">{priceText(d)}</span></label>
+                    <label class={choice}><input type="radio" name="design" value={d.id} checked={i === 0} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{d.id === 'theme' ? 'Bisherige Farben und Schriften' : 'Neues Design'}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(d)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -242,7 +245,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <p class="mt-2 text-[15px] text-mute">Optional</p>
                 <div class="mt-5 grid gap-2">
                   {PRICES.special.map((sp) => (
-                    <label class={choice}><input type="checkbox" name="special" value={sp.id} class="size-5 accent-[#3072d8]" /><span class="flex-1">{sp.label}</span><span class="text-[14px] text-mute">{priceText(sp)}</span></label>
+                    <label class={choice}><input type="checkbox" name="special" value={sp.id} class="size-5 shrink-0 accent-[#3072d8]" /><span class="flex-1">{sp.label}</span><span class="shrink-0 text-[14px] text-mute">{optionPrice(sp)}</span></label>
                   ))}
                 </div>
               </fieldset>
@@ -263,7 +266,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
                 <span data-uz-total class="font-head text-[26px] font-bold leading-none md:text-[32px]">–</span>
               </div>
               <p data-uz-total-note class="mt-2 text-[14px] leading-snug text-mute"></p>
-              <div class="on-blue mt-7 rounded-3xl bg-blue px-5 py-6 text-white md:px-7">
+              <div class="on-blue mt-7 rounded-3xl bg-blue max-sm:bg-blue-dark px-5 py-6 text-white md:px-7">
                 <p class="font-head text-[22px] font-bold">Preis sichern</p>
                 <p class="mt-1 text-[15px] leading-snug text-white/90">Ich prüfe Ihren Shop und sende Ihnen das Angebot per E-Mail.</p>
                 <form data-contact-form data-uz-lead action="/api/contact" method="post" class="mt-5 grid gap-4">
@@ -288,10 +291,6 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
               <button type="button" data-uz-edit class="mt-5 text-[16px] font-semibold text-blue-dark underline underline-offset-4">Antworten ändern</button>
             </div>
           </div>
-          <!-- Phones: the running total stays in view while answering (the receipt column is desktop only). -->
-          <div data-uz-barwrap class="on-blue sticky bottom-3 z-10 flex items-center justify-between gap-4 rounded-full bg-blue-dark px-6 py-3 text-white shadow-lg lg:hidden" aria-hidden="true">
-            <span class="text-[15px] text-white/80">Ihr Preis bisher</span><span data-uz-bar class="font-head text-[18px] font-bold">–</span>
-          </div>
         </div>
 
         <!-- Desktop: the receipt fills as the visitor answers; the same lines go into the message of "Preis sichern". -->
@@ -315,7 +314,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       </div>
     </section>
 
-    <section class={`${wrap} mt-24 grid items-center gap-8 md:mt-32 md:grid-cols-2`}>
+    <section class={`${wrap} mt-16 grid items-center gap-8 md:mt-32 md:grid-cols-2`}>
       <div>
         <p class="mb-4 font-semibold text-blue-dark">PED · pedchem.com</p>
         <h2 class={h2}>PageSpeed auf dem Handy</h2>
@@ -330,9 +329,9 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       <img src="/source/thumbs/pedchem-1000.webp" alt="Startseite von PED" loading="lazy" class="w-full rounded-[28px]" />
     </section>
 
-    <section class={`${wrap} mt-24 md:mt-32`}>
+    <section class={`${wrap} mt-16 md:mt-32`}>
       <div class="grid items-center gap-8 overflow-hidden rounded-[28px] bg-white md:grid-cols-[35%_1fr] md:gap-14">
-        <img src="/source/kiril/laptop-540.webp" alt="Kiril Karatitsyn" loading="lazy" class="h-full max-h-[440px] w-full object-cover object-top" />
+        <img src="/source/kiril/laptop-540.webp" alt="Kiril Karatitsyn" loading="lazy" class="h-full max-h-[440px] w-full object-cover object-top max-md:h-64" />
         <div class="px-6 pb-8 md:py-10 md:pl-0">
           <p class="mb-3 font-semibold text-blue-dark">Ihr Ansprechpartner</p>
           <h2 class={h2}>Kiril Karatitsyn</h2>
@@ -343,7 +342,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       </div>
     </section>
 
-    <section class={`${wrap} mt-24 md:mt-32`}>
+    <section class={`${wrap} mt-16 md:mt-32`}>
       <h2 class={h2}>In 30 Tagen zu Shopify</h2>
       <p class={prose}>Mit Warenwirtschaft kann der Umzug länger dauern.</p>
       <ol class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -359,7 +358,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
     </section>
 
     <!-- 5. In the price and not. -->
-    <section class={`${wrap} mt-24 md:mt-32`}>
+    <section class={`${wrap} mt-16 md:mt-32`}>
       <h2 class={h2}>Was ist dabei?</h2>
       <div class="mt-8 grid gap-5 md:grid-cols-2">
         <div class={card}>
@@ -381,18 +380,18 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       </div>
     </section>
 
-    <section id="preisliste" class={`${wrap} mt-24 scroll-mt-24 md:mt-32`}>
+    <section id="preisliste" class={`${wrap} mt-16 scroll-mt-24 md:mt-32`}>
       <h2 class={h2}>Preisliste</h2>
       <p class={prose}>{tax}</p>
       <div class="mt-8 grid items-start gap-5 lg:grid-cols-[1.3fr_1fr]">
         <table class="w-full overflow-hidden rounded-[28px] bg-white text-left text-[16px]">
           <caption class="sr-only">Preisliste Umzug zu Shopify</caption>
           <tbody>
-            <tr class="border-b border-line"><th scope="row" class="px-6 py-4 font-semibold">{PRICES.basis.label}, bis 500 Produkte</th><td class="px-3 py-4 text-right sm:whitespace-nowrap sm:px-6 font-semibold">{formatEuro(PRICES.basis.price)}</td></tr>
-            {PRICES.products.slice(1).map((p) => <tr class="border-b border-line"><th scope="row" class="px-6 py-4 font-normal">{p.label}</th><td class="px-3 py-4 text-right sm:whitespace-nowrap sm:px-6">{priceText(p)}</td></tr>)}
-            <tr class="border-b border-line"><th scope="row" class="px-6 py-4 font-normal">{PRICES.variants[1].label}</th><td class="px-3 py-4 text-right sm:whitespace-nowrap sm:px-6">{priceText(PRICES.variants[1])}</td></tr>
-            <tr class="border-b border-line"><th scope="row" class="px-6 py-4 font-normal">{PRICES.language.label}</th><td class="px-3 py-4 text-right sm:whitespace-nowrap sm:px-6">+{formatEuro(PRICES.language.price)}</td></tr>
-            {[...PRICES.content.filter((c) => !c.included), ...PRICES.erp.slice(1), PRICES.design[1], ...PRICES.special].map((item) => <tr class="border-b border-line last:border-0"><th scope="row" class="px-6 py-4 font-normal">{item.label}</th><td class="px-3 py-4 text-right sm:whitespace-nowrap sm:px-6">{priceText(item)}</td></tr>)}
+            <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-semibold sm:px-6">{PRICES.basis.label}, bis 500 Produkte</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6 font-semibold">{formatEuro(PRICES.basis.price)}</td></tr>
+            {PRICES.products.slice(1).map((p) => <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{p.label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">{optionPrice(p)}</td></tr>)}
+            <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{PRICES.variants[1].label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">{priceText(PRICES.variants[1])}</td></tr>
+            <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{PRICES.language.label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">+{formatEuro(PRICES.language.price)}</td></tr>
+            {[...PRICES.content.filter((c) => !c.included), ...PRICES.erp.slice(1), PRICES.design[1], ...PRICES.special].map((item) => <tr class="border-b border-line last:border-0"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{item.label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">{optionPrice(item)}</td></tr>)}
           </tbody>
         </table>
         <div class="grid gap-5">
@@ -416,12 +415,12 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
       </div>
     </section>
 
-    <section class={`${wrap} mt-24 md:mt-32`}>
+    <section class={`${wrap} mt-16 md:mt-32`}>
       <h2 class={h2}>Warum so günstig?</h2>
       <p class={prose}>Ich passe ein fertiges Shopify-Theme an Ihre Marke an. Das spart Entwicklungszeit. Sie zahlen nur für die Extras, die Sie brauchen.</p>
     </section>
 
-    <section class={`${wrap} mt-24 md:mt-32`}>
+    <section class={`${wrap} mt-16 md:mt-32`}>
       <h2 class={h2}>Was passiert mit alten Links?</h2>
       <p class={prose}>Ich leite jede alte Adresse per 301 auf die passende Shopify-Seite weiter.</p>
       <p data-uz-redirect-note class="[overflow-wrap:anywhere] mt-3 max-w-[640px] text-[16px] font-medium text-blue-dark" hidden></p>
@@ -441,12 +440,12 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
 
     <FAQ locale={locale} title="Häufige Fragen zum Umzug" questions={faq} />
 
-    <section class={`${wrap} mt-24 md:mt-32`}>
-      <div class="on-blue rounded-[28px] bg-blue px-6 py-10 text-white md:p-16">
+    <section class={`${wrap} mt-16 md:mt-32`}>
+      <div class="on-blue rounded-[28px] bg-blue max-sm:bg-blue-dark px-6 py-10 text-white md:p-16">
         <h2 class={h2}>Was kostet Ihr Umzug?</h2>
         <form data-uz-final class="mt-7 flex max-w-[680px] flex-col gap-3 sm:flex-row" novalidate>
           <input aria-label="Domain Ihres Shops" name="domain" inputmode="url" autocomplete="url" required placeholder="ihrshop.de" class="min-w-0 flex-1 rounded-full bg-white px-6 py-3 text-[17px] text-ink" />
-          <button class={`${pill} bg-ink text-white hover:bg-blue-dark`}>Festpreis berechnen →</button>
+          <button class={`${pill} bg-ink text-white hover:bg-blue-dark max-sm:bg-white max-sm:text-blue-dark`}>Festpreis berechnen →</button>
         </form>
         <p class="mt-6 max-w-[620px] text-lg">Acht kurze Fragen. Ihr Preis erscheint sofort, ohne Anmeldung.</p>
         <p class="mt-6">Noch Fragen? <a href={`tel:${PHONE.replace(/ /g, '')}`} class="whitespace-nowrap underline underline-offset-4">{PHONE}</a></p>
@@ -457,10 +456,13 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
 
 <style>
   @media (max-width: 639px) {
-    .redirects :global(tr) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .redirects :global(tr > :first-child) { grid-column: span 2; padding-bottom: 0; font-weight: 600; }
-    .redirects :global(tr > *) { padding-inline: 1rem; }
-    .redirects :global(tr > :last-child) { padding-left: 0; }
+    header:has(+ #rechner:not([hidden])) [data-uz-example] { display: none; }
+    .redirects thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+    .redirects :global(tbody tr) { display: grid; gap: 0.375rem; padding: 1rem; }
+    .redirects :global(td) { padding: 0; overflow-wrap: anywhere; word-break: normal; }
+    .redirects :global(td:first-child) { font-weight: 600; }
+    .redirects :global(td:last-child) { color: #213554; font-weight: 600; }
+    .redirects :global(td:last-child)::before { content: '→ '; }
   }
 </style>
 
