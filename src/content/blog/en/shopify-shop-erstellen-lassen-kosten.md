@@ -21,7 +21,7 @@ What it costs to have a Shopify store built depends on the scope. That is why qu
 - The price depends on **scope, theme, migration and special features**.
 - On top come **running costs**: plan, apps, domain, payment fees, upkeep.
 - Quotes are comparable only as a **fixed price after a written briefing**.
-- With me: **from €500** for a store on a ready-made theme, **from €1,500** with a custom design, **from €1,000** for a migration (all prices excl. VAT).
+- With me: **from €500** for a store on a ready-made theme, **from €1,500** with a custom design, **from €1,000** for a migration (final prices, no VAT under § 19 UStG, German small business rule).
 
 ## What the price is made of
 
@@ -73,7 +73,7 @@ The more the theme itself does, the fewer apps you need and the smaller the runn
 
 ## What it roughly costs with me
 
-Starting prices for typical cases, all prices excl. VAT:
+Starting prices for typical cases, final prices with no VAT (§ 19 UStG):
 
 - **A store on a ready-made theme:** from €500
 - **A store with a custom design:** from €1,500
@@ -110,7 +110,7 @@ Quotes are only comparable if they describe the same thing. Check:
 
 **Which costs come after launch?** The Shopify plan, paid apps, the domain, payment fees per order and, if needed, upkeep and further development.
 
-**What does a Shopify store cost with you?** From €500 for a store on a ready-made theme, from €1,500 with a custom design and from €1,000 for a migration from another system, each excl. VAT. You get the firm number for your store after the briefing.
+**What does a Shopify store cost with you?** From €500 for a store on a ready-made theme, from €1,500 with a custom design and from €1,000 for a migration from another system, final prices with no VAT under § 19 UStG. You get the firm number for your store after the briefing.
 
 **How do I get a quote for a Shopify store setup?** After a short intro call we put scope, pages and features in a written briefing. The fixed-price quote is based on that briefing.
 

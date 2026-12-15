@@ -3,7 +3,7 @@ order: 1
 kind: build
 title: "Have your Shopify store built"
 seoTitle: "Have Your Shopify Store Built by a Developer, at a Fixed Price"
-description: "Have your Shopify store built by a freelance developer in Germany: ready-made or custom theme. From €500 excl. VAT, fixed price after a briefing."
+description: "Have your Shopify store built by a freelance developer in Germany: ready-made or custom theme. From €500, fixed price with no VAT (§ 19 UStG) after a briefing."
 lead: "Want to have your Shopify store built? I build it from setup to launch, on an adapted ready-made theme or as a custom theme from your design. You talk to the person who writes the code, and you get a fixed price after the briefing."
 audience:
   - "Brands and sellers going online for the first time."
@@ -48,7 +48,7 @@ faq:
   - q: "Ready-made theme or custom theme?"
     a: "For most stores a theme from the Theme Store, adapted to the brand, is enough. A custom theme pays off when you have your own Figma design that no theme can reproduce cleanly, or need features no theme offers."
   - q: "What does it cost to have a Shopify store built?"
-    a: "Starting prices: from €500 for a store on a ready-made theme, from €1,500 with a custom design and from €1,000 for a migration from another system, each excl. VAT. After the briefing you get a written fixed-price quote, and what the price depends on is explained in the article on the cost of a Shopify store."
+    a: "Starting prices: from €500 for a store on a ready-made theme, from €1,500 with a custom design and from €1,000 for a migration from another system, final prices with no VAT under § 19 UStG. After the briefing you get a written fixed-price quote, and what the price depends on is explained in the article on the cost of a Shopify store."
   - q: "Do I own the store afterwards?"
     a: "Yes. The store sits on your own Shopify account, and I work through a staff account you can remove at any time."
   - q: "What do I need to bring to start?"

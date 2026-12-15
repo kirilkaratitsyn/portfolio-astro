@@ -3,7 +3,7 @@ order: 1
 kind: build
 title: "Shopify-Shop erstellen lassen"
 seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
-description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € zzgl. MwSt., Festpreis."
+description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
 lead: "Ihr Shopify-Shop vom Entwickler selbst, mit Festpreis nach dem Briefing. Sie zahlen pro Etappe, nach Ihrer Prüfung."
 points:
   - text: "Aufbau auf einem angepassten Theme oder als individuelles Theme nach Ihrem Design."
@@ -53,7 +53,7 @@ faq:
   - q: "Fertiges Theme oder individuelles Theme?"
     a: "Für die meisten Shops reicht ein Theme aus dem Theme Store, an die Marke angepasst. Ein individuelles Theme lohnt sich bei einem eigenen Figma-Design, das kein Theme sauber abbildet, oder bei Funktionen, die kein Theme mitbringt."
   - q: "Was kostet es, einen Shopify-Shop erstellen zu lassen?"
-    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.000 € für den Umzug von einem anderen System, jeweils zzgl. MwSt. Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.000 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
   - q: "Gehört der Shop danach mir?"
     a: "Ja. Der Shop liegt auf Ihrem eigenen Shopify-Konto, ich arbeite mit einem Mitarbeiterzugang, den Sie jederzeit entziehen können."
   - q: "Was muss ich für den Start mitbringen?"
