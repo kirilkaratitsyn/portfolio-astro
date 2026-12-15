@@ -48,7 +48,7 @@ faq:
   - q: "Ready-made theme or custom theme?"
     a: "For most stores a theme from the Theme Store, adapted to the brand, is enough. A custom theme pays off when you have your own Figma design that no theme can reproduce cleanly, or need features no theme offers."
   - q: "What does it cost to have a Shopify store built?"
-    a: "Starting prices: from €500 for a store on a ready-made theme, from €1,500 with a custom design and from €2,000 for a migration from another system, each excl. VAT. After the briefing you get a written fixed-price quote, and what the price depends on is explained in the article on the cost of a Shopify store."
+    a: "Starting prices: from €500 for a store on a ready-made theme, from €1,500 with a custom design and from €1,000 for a migration from another system, each excl. VAT. After the briefing you get a written fixed-price quote, and what the price depends on is explained in the article on the cost of a Shopify store."
   - q: "Do I own the store afterwards?"
     a: "Yes. The store sits on your own Shopify account, and I work through a staff account you can remove at any time."
   - q: "What do I need to bring to start?"
