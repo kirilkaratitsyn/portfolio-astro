@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-16
+updatedAt: 2026-12-15
 title: "Shopify mit Google Shopping verbinden: Merchant Center einrichten, ohne dass Produkte abgelehnt werden"
-seoTitle: "Shopify Google Shopping: Merchant Center verbinden"
+seoTitle: "Google Shopping mit Shopify: Merchant Center einrichten"
 date: 16. November 2026
 readingTime: 7 Min
-excerpt: "Shopify mit Google Shopping verbinden: Voraussetzungen, die App Google & YouTube, Produktdaten und GTIN, abgelehnte Produkte und kostenlose Einträge in Deutschland."
+excerpt: "Google Shopping mit Shopify: das Merchant Center über die App Google & YouTube in drei Schritten verbinden, Produktdaten und GTIN, abgelehnte Produkte, kostenlose Einträge."
 image: /og/projects/reserve-kava.jpg
 topic: build
 tags:
@@ -110,7 +111,7 @@ Es gibt zwei Wege in den Shopping-Bereich.
 
 ## Wie ich es handhabe
 
-Einen Google-Shopping-Fall mit dokumentierten Ergebnissen habe ich nicht in meinem Portfolio, und Anzeigenkampagnen betreue ich nicht. Mein Teil ist der Shop selbst: Richtlinien und Footer, Versandprofile, Produktdaten mit Barcodes und Metafeldern, Bilder, und die Theme-Stellen, an denen Preis, Versand und Grundpreis angezeigt werden. Im Admin arbeite ich über ein Collaborator-Konto mit begrenzten Rechten, das Google- und das Merchant-Center-Konto bleiben bei Ihnen.
+Einen Google-Shopping-Fall mit dokumentierten Ergebnissen habe ich nicht in meinem Portfolio, und Anzeigenkampagnen betreue ich nicht. Mein Teil ist der Shop selbst: Richtlinien und Footer, Versandprofile, Produktdaten mit Barcodes und Metafeldern, Bilder, und die Theme-Stellen, an denen Preis, Versand und Grundpreis angezeigt werden. Im Admin arbeite ich über ein Collaborator-Konto mit begrenzten Rechten, das Google- und das Merchant-Center-Konto bleiben bei Ihnen. Saubere Produktdaten sind auch ein Teil davon, einen [Shopify-Shop optimieren zu lassen](/de/blog/shopify-shop-optimieren-lassen).
 
 ## Häufige Fragen
 
@@ -119,6 +120,10 @@ Einen Google-Shopping-Fall mit dokumentierten Ergebnissen habe ich nicht in mein
 **Brauche ich ein eigenes Merchant-Center-Konto?** Die App kann eines für Sie anlegen. Ein bestehendes lässt sich verbinden, sein bisheriger Feed wird dann überschrieben.
 
 **Warum sind meine Produkte nicht sichtbar?** Häufig läuft die Prüfung noch (3 bis 5 Werktage) oder es fehlen Versandkosten, GTIN oder Marke. Den Grund zeigt das Merchant Center unter Needs attention.
+
+**Wie verbinde ich das Merchant Center mit Shopify?** Über die App Google & YouTube: im Admin unter Sales channels öffnen, das Google-Konto verbinden und ein Merchant-Center-Konto wählen oder neu anlegen. Ihr Google-Konto muss dort Admin sein, und ein Merchant-Center-Konto lässt sich nur mit einem Shopify-Shop verbinden.
+
+**Brauche ich für Google Shopping eine Agentur?** Für das Verbinden nicht, das schaffen Sie mit den drei Schritten oben. Hilfe lohnt sich, wenn Produkte abgelehnt werden oder Produktdaten, Versand und Theme in vielen Stellen angepasst werden müssen.
 
 **Müssen alle Produkte zu Google?** Nein. Sie steuern das pro Produkt über Sales channels, auch für mehrere Produkte auf einmal.
 

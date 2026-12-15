@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-23
+updatedAt: 2026-12-15
 title: "Shopify Produktbewertungen einrichten: Sterne im Shop, bei Google und rechtlich sauber"
-seoTitle: "Shopify Produktbewertungen einrichten"
+seoTitle: "Shopify Bewertungen: Produktbewertungen einrichten"
 date: 23. November 2026
 readingTime: 7 Min
-excerpt: "Produktbewertungen in Shopify: was die Shop-App zeigt, worauf Sie bei einer Bewertungs-App achten, warum Sterne im Theme fehlen, wann Google Sterne zeigt und was § 5b UWG verlangt."
+excerpt: "Shopify Bewertungen einrichten: was die Shop-App zeigt, worauf Sie bei einer Bewertungs-App achten, warum Sterne im Theme fehlen, wann Google Sterne zeigt und was § 5b UWG verlangt."
 image: /og/projects/minbie.jpg
 topic: build
 tags:
@@ -13,7 +14,7 @@ tags:
   - SEO
 ---
 
-Sterne unter dem Produkt und echte Stimmen von Käufern helfen Kunden bei der Entscheidung. In Shopify sind Bewertungen aber auf drei Ebenen verteilt: die Shop-App, eine Bewertungs-App im Onlineshop und das Theme, das die Sterne anzeigt. Dazu kommen Google und in Deutschland das Wettbewerbsrecht. Dieser Artikel ordnet das. Quellen sind die Shopify-Hilfe, die Shopify-Entwicklerdoku, die Google-Suchdoku und das UWG, Stand November 2026. Das ist keine Rechtsberatung.
+Sterne unter dem Produkt und echte Stimmen von Käufern helfen Kunden bei der Entscheidung. In Shopify sind Bewertungen aber auf drei Ebenen verteilt: die Shop-App, eine Bewertungs-App im Onlineshop und das Theme, das die Sterne anzeigt. Dazu kommen Google und in Deutschland das Wettbewerbsrecht. Kurz: Für Sterne im eigenen Onlineshop brauchen Sie eine Bewertungs-App, und Ihr Theme muss deren Daten anzeigen. Dieser Artikel ordnet das. Quellen sind die Shopify-Hilfe, die Shopify-Entwicklerdoku, die Google-Suchdoku und das UWG, Stand November 2026. Das ist keine Rechtsberatung.
 
 Vorab, damit Sie meine Sicht einordnen können: Ich veröffentliche selbst eine Bewertungs-App im Shopify App Store, [Reviews Core](https://apps.shopify.com/reviews-core). Ich bin bei diesem Thema also nicht neutral. Deshalb gibt es hier kein App-Ranking, sondern Kriterien, mit denen Sie jede App prüfen können.
 
@@ -78,13 +79,15 @@ In der Praxis heißt das: Ein kurzer, gut sichtbarer Hinweis beim Bewertungsbere
 
 ## Wie ich es handhabe
 
-Bei [Minbie](/de/projects/minbie), einer australischen Marke für Baby-Fütterprodukte, habe ich Okendo-Sternebewertungen auf Produktkarten und Produktseiten ins Blum-Theme gebracht. Die Sterne werden dort aus Okendos eigenen Metafeldern gelesen. Außerdem habe ich die Bewertungsanzahl auf der Startseite aktualisiert und ein Template für die Bewertungsseite angelegt. Das ist mein Teil bei diesem Thema: die Anzeige im Theme, mit dem Ziel, dass Sterne überall stimmen, wo Kunden sie erwarten, und die Seite dabei schnell bleibt. Zahlen zu mehr Umsatz durch Bewertungen habe ich aus diesem Projekt nicht. Im Admin arbeite ich über ein Collaborator-Konto mit begrenzten Rechten.
+Bei [Minbie](/de/projects/minbie), einer australischen Marke für Baby-Fütterprodukte, habe ich Okendo-Sternebewertungen auf Produktkarten und Produktseiten ins Blum-Theme gebracht. Die Sterne werden dort aus Okendos eigenen Metafeldern gelesen. Außerdem habe ich die Bewertungsanzahl auf der Startseite aktualisiert und ein Template für die Bewertungsseite angelegt. Das ist mein Teil bei diesem Thema: die Anzeige im Theme, mit dem Ziel, dass Sterne überall stimmen, wo Kunden sie erwarten, und die Seite dabei schnell bleibt. Zahlen zu mehr Umsatz durch Bewertungen habe ich aus diesem Projekt nicht. Bewertungen sind oft ein Punkt, wenn Sie einen [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen). Im Admin arbeite ich über ein Collaborator-Konto mit begrenzten Rechten.
 
 ## Häufige Fragen
 
 **Hat Shopify eine eigene Bewertungsfunktion für den Onlineshop?** Die Shopify-Hilfe beschreibt Bewertungen in der Shop-App. Für Sterne im eigenen Onlineshop nutzen die meisten Shops eine Bewertungs-App.
 
 **Erscheinen Bewertungen aus meiner App auch in der Shop-App?** Laut Hilfe automatisch, wenn Sie eine der Partner-Apps nutzen: Judge.me, Loox, Okendo, Stamped.io oder Yotpo.
+
+**Wie bekomme ich mehr Bewertungen in Shopify?** Mehr Stimmen als ein Formular, das niemand findet, bringt eine Anfrage per E-Mail nach der Zustellung, die die Bewertungs-App verschickt. Prüfen Sie Zeitpunkt, Sprache und Absender dieser E-Mail, und kennzeichnen Sie geprüfte Käufer.
 
 **Darf ich einen Rabatt für eine Bewertung geben?** Google verbietet nicht offengelegte Anreize. Wenn überhaupt, legen Sie den Anreiz offen und klären die rechtliche Seite mit Ihrem Anwalt.
 
