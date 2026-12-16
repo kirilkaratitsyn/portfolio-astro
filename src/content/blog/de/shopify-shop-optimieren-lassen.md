@@ -1,11 +1,11 @@
 ---
 publishedAt: 2026-10-22
-updatedAt: 2026-11-11
+updatedAt: 2026-12-16
 title: "Shopify-Shop optimieren lassen: Was dazugehört und woran Sie ein gutes Angebot erkennen"
-seoTitle: "Shopify-Shop optimieren lassen: Umfang und gutes Angebot"
+seoTitle: "Shopify-Shop optimieren lassen: Performance & Ablauf"
 date: 22. Oktober 2026
 readingTime: 6 Min
-excerpt: "Shopify-Shop optimieren lassen: was dazugehört, wie Sie Ausgangswerte und Ziel festhalten, sicher Zugang geben und das Ergebnis nachprüfen."
+excerpt: "Shopify-Shop optimieren lassen: Performance-Optimierung, Ladezeit und Aufräumen, mit Ausgangswerten, Festpreis und zwei Beispielen aus meinen Projekten."
 image: /og/projects/pedchem.jpg
 topic: speed
 tags:
@@ -14,7 +14,7 @@ tags:
   - Performance
 ---
 
-Wer seinen Shopify-Shop optimieren lassen will, meint meist: schneller, besser gefunden werden oder mehr verkaufen. „Optimieren“ ist aber ein Sammelbegriff. Ohne Ziel und Ausgangswerte kann niemand belegen, ob die Arbeit etwas gebracht hat.
+Wer seinen Shopify-Shop optimieren lassen will, meint meist: schneller, besser gefunden werden oder mehr verkaufen. Kurz gesagt: Eine gute Shop-Optimierung beginnt mit gemessenen Ausgangswerten, ändert gezielt Ladezeit, Fehler und Bedienbarkeit und misst danach unter gleichen Bedingungen nach. „Optimieren“ ist ein Sammelbegriff. Ohne Ziel und Ausgangswerte kann niemand belegen, ob die Arbeit etwas gebracht hat.
 
 ## Was „optimieren“ bedeuten kann
 
@@ -94,9 +94,17 @@ Lassen Sie nie direkt am Live-Theme arbeiten. Unter „Online Store“ (Onlinesh
 
 Google empfiehlt auf Search Central gute Core Web Vitals für den Erfolg in der Suche. Eine bestimmte Platzierung folgt daraus nicht.
 
-## Ein Beispiel: Pedchem
+## Zwei Beispiele aus meinen Projekten
 
-[Pedchem](/de/projects/pedchem), ein Shop für Schädlingsbekämpfung mit 323 Produkten, lief auf dem Flex-Theme. Ich habe den Shop auf dem Enterprise-Theme neu aufgebaut, ohne eine App hinzuzufügen, den Produktdaten in Metafeldern passende Typen gegeben, Fehler aus der Search Console behoben und Weiterleitungen aus ihren Daten eingerichtet. Der Mobile-PageSpeed der Startseite stieg live von 57 auf 82 (Median aus drei Messungen), und am Tag 28 sank der Feld-LCP von 3,0 auf 1,5 Sekunden. Die Geschwindigkeitsziele waren vorab vereinbart. Gebaut wurde auf einem Vorschau-Theme, während das alte Theme weiter verkaufte. Veröffentlicht wurde erst nach schriftlicher Freigabe.
+Was eine Performance-Optimierung in der Praxis findet, ist selten nur „zu große Bilder“. Oft sind es Skripte, die niemand mehr auf dem Schirm hat.
+
+### Lineargent: Google-Tag kam 15 Sekunden zu spät
+
+[Lineargent](/de/projects/lineargent), eine Silberschmuck-Marke aus Vic bei Barcelona, arbeitet auf einem angepassten Prestige-Theme. Google Ads hatte den Google-Tag auf 243 URLs als nicht korrekt platziert markiert. Die Ursache war der Geschwindigkeits-Optimierer des Themes: Er schob das Laden von GTM nach hinten, bis zum ersten Scrollen oder sechs Sekunden nach dem Laden. Nach dem Fix laden Cookiebot und der Google-Tag am Anfang des Heads. Im Live-Shop kam der GTM-Loader der Startseite danach bei 2,9 statt 15,4 Sekunden. Ein „Optimierer“ kann also selbst das Problem sein. Die Bewertung des Kunden auf Upwork: 5 von 5, „Kiril is a good professional, he works efficiently and solves the problems delivering accurate job on time and welldone.“
+
+### Pedchem: neues Theme, schnellere Seiten
+
+[Pedchem](/de/projects/pedchem), ein Shop für Schädlingsbekämpfung mit 323 Produkten, lief auf dem Flex-Theme. Ich habe den Shop auf dem Enterprise-Theme neu aufgebaut, ohne eine App hinzuzufügen, den Produktdaten in Metafeldern passende Typen gegeben, Fehler aus der Search Console behoben und Weiterleitungen aus ihren Daten eingerichtet. Dabei fand ich den Rest einer deinstallierten App, der eine zweite Kopie desselben GTM-Containers lud, und habe ihn blockiert. Der Mobile-PageSpeed der Startseite stieg live von 57 auf 82 (Median aus drei Messungen), und am Tag 28 sank der Feld-LCP von 3,0 auf 1,5 Sekunden. Google stuft seitdem 436 mobile Seiten als gut ein; vorher standen 460 auf „Verbesserung erforderlich“. Die Geschwindigkeitsziele waren vorab vereinbart. Gebaut wurde auf einem Vorschau-Theme, während das alte Theme weiter verkaufte. Veröffentlicht wurde erst nach schriftlicher Freigabe.
 
 ## Häufige Fragen
 
@@ -106,11 +114,19 @@ Google empfiehlt auf Search Central gute Core Web Vitals für den Erfolg in der 
 
 **Kann mir jemand garantieren, dass der Shop danach mehr verkauft?** Nein. Verbessern lassen sich Ladezeit, Fehler und Bedienbarkeit. Der Umsatz hängt auch von Angebot, Preisen und Werbung ab.
 
+**Was gehört zur Performance-Optimierung bei Shopify?** Messen, dann die größten Bremsen angehen: Apps und ihre Skripte, Tracking und Tag-Manager, Bilder, Schriften und Theme-Code. Danach dieselben Seiten mit demselben Werkzeug erneut messen. Die Schritte stehen oben unter „Vorher“ und „Nachher“.
+
+**Ich will vor allem bei Google besser gefunden werden. Ist das dieselbe Optimierung?** Teilweise. Ladezeit und Fehler in der Search Console gehören zu beidem. Für Titel, Inhalte, Struktur und Rankings gibt es einen eigenen Leitfaden: [Shopify SEO optimieren lassen](/de/blog/shopify-seo-optimieren-lassen).
+
+**Reicht es, eine App zu deinstallieren?** Nicht immer. Prüfen Sie danach, ob die App Code oder Skripte im Theme hinterlassen hat. Bei Pedchem lud ein solcher Rest noch eine zweite Kopie des Tag-Managers.
+
+**Arbeiten Sie auch für Shops in Österreich und der Schweiz?** Ja. Ich arbeite remote aus Bad Bentheim, per Video und schriftlich auf Deutsch.
+
 **Was kostet eine Optimierung?** Das hängt vom Umfang ab. Bei mir gibt es nach dem Briefing ein Angebot zum Festpreis, mit den vereinbarten Zielwerten.
 
 ## Soll ich mir Ihren Shop ansehen?
 
-Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich sage Ihnen, welcher der vier Bereiche bei Ihnen am meisten bringt, auch wenn Sie es danach selbst umsetzen. Oder Sie geben es ab: Ich [mache Ihren Shopify-Shop schneller](/de/services/shopify-speed), zum Festpreis nach dem Briefing.
+Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich sage Ihnen, welcher der vier Bereiche bei Ihnen am meisten bringt, auch wenn Sie es danach selbst umsetzen. Oder Sie geben es ab: Ich [mache Ihren Shopify-Shop schneller](/de/services/shopify-speed), zum Festpreis nach dem Briefing. Für laufende Optimierungen nach dem Start arbeite ich als [Shopify-Freelancer](/de/services/shopify-freelancer) direkt mit Ihnen, ohne Agentur dazwischen.
 
 **Weiterlesen:** [Shopify Hilfe: Wann das Help Center reicht](/de/blog/shopify-help) · [Shopify-Relaunch lassen](/de/blog/shopify-relaunch-theme-wechsel) · [Shopify SEO optimieren lassen](/de/blog/shopify-seo-optimieren-lassen) · [Shopify Beratung: wann sie sich lohnt](/de/blog/shopify-beratung)
 

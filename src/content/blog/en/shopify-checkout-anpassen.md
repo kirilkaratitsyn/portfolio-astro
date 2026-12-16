@@ -116,7 +116,7 @@ You change logo, colours and font yourself in the editor. Help is worthwhile whe
 - custom logic for discounts or shipping is needed
 - checkout, cart and offers should fit together, as with [free items in the cart](/blog/shopify-gratisartikel-warenkorb)
 
-More on this: [Customizing a Shopify theme](/blog/shopify-theme-customization) and [Shopify maintenance](/blog/shopify-wartung-betreuung).
+More on this: [Customizing a Shopify theme](/blog/shopify-theme-customization) and [Shopify maintenance](/blog/shopify-wartung-betreuung). If you want one person to plan and build the checkout change, I work as a [Shopify freelancer](/services/shopify-freelancer) directly with store owners.
 
 ## Frequently asked questions
 
