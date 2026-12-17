@@ -1,6 +1,6 @@
 ---
 publishedAt: 2026-11-15
-updatedAt: 2026-11-26
+updatedAt: 2026-12-17
 title: "Shopify mehrsprachig: Shop übersetzen, ohne dass eine halbfertige Sprache live geht"
 seoTitle: "Shopify mehrsprachig: Shop übersetzen mit Translate & Adapt"
 date: 15. November 2026
@@ -145,6 +145,8 @@ Ich bin Entwickler, kein Übersetzer. Die Texte liefern Sie, ein Übersetzungsb�
 **Reicht die automatische Übersetzung?** Als Grundlage oft ja, aber prüfen Sie sie vor der Veröffentlichung. Rechtstexte übersetzt Shopify nicht automatisch.
 
 **Schadet Mehrsprachigkeit dem Ranking?** Shopify setzt hreflang-Tags und Sitemap-Einträge automatisch. Ob eine Sprachversion rankt, hängt von ihren Inhalten ab. Versprechen kann das niemand.
+
+**Wie ändere ich die Sprache in Shopify?** Eine weitere Sprache fügen Sie unter Settings > Languages hinzu. Wollen Sie die Standardsprache wechseln, exportieren Sie vorher die Übersetzungen als CSV: Laut Hilfe werden die vorhandenen Übersetzungen der neuen Standardsprache dabei gelöscht.
 
 **Kann ich eine Sprache wieder entfernen?** Ja. Ziehen Sie sie zuerst zurück (Unpublish) und richten Sie Weiterleitungen ein. Löschen entfernt die Übersetzungen endgültig.
 

@@ -1,7 +1,8 @@
 ---
 publishedAt: 2026-10-22
-updatedAt: 2026-11-18
+updatedAt: 2026-12-17
 title: "Shopify-Theme anpassen lassen: Was ein Entwickler übernimmt und wie Sie den Auftrag sicher vergeben"
+seoTitle: "Shopify Theme anpassen lassen: Editor, Code oder Entwickler"
 date: 22. Oktober 2026
 readingTime: 5 Min
 excerpt: "Shopify-Theme anpassen lassen: was Sie im Editor selbst ändern, wann sich ein Entwickler lohnt und wie Sie Zugang geben und das Ergebnis prüfen."
@@ -91,7 +92,7 @@ Wird die Wunschliste lang, ist das alte Theme vielleicht nicht mehr die richtige
 
 ## Häufige Fragen
 
-**Freelancer oder Agentur für eine Theme-Anpassung?** Für einzelne Änderungen reicht oft eine Person, die Liquid schreibt. Fragen für jeden Anbieter: [Shopify-Freelancer oder Agentur](/de/blog/shopify-freelancer-oder-agentur). Ich bin selbst Freelancer.
+**Freelancer oder Agentur für eine Theme-Anpassung?** Für einzelne Änderungen reicht oft eine Person, die Liquid schreibt. Fragen für jeden Anbieter: [Shopify-Freelancer oder Agentur](/de/blog/shopify-freelancer-oder-agentur). Ich bin selbst [Shopify-Freelancer](/de/services/shopify-freelancer).
 
 **Kann ich mein Theme danach weiter selbst im Editor bearbeiten?** Ja, wenn die Anpassungen als Sections und Einstellungen gebaut sind. So baue ich sie.
 
@@ -100,6 +101,8 @@ Wird die Wunschliste lang, ist das alte Theme vielleicht nicht mehr die richtige
 **Kann ich den Code meines Shopify-Themes selbst bearbeiten?** Technisch ja, im Code-Editor des Themes. Arbeiten Sie dann immer in einer unveröffentlichten Kopie: Jeder Fehler im Live-Theme ist sofort für Kunden sichtbar.
 
 **Eigenes Theme entwickeln oder das bestehende anpassen?** Meist reicht Anpassen. Wird die Wunschliste lang, ist ein neueres Theme oft die bessere Grundlage, siehe [Shopify-Redesign](/de/services/shopify-redesign).
+
+**Was gehört zur Shopify-Theme-Entwicklung?** Sections, Blöcke und Einstellungen in Liquid, die Sie danach im Editor selbst pflegen. Gearbeitet wird in einer unveröffentlichten Kopie, live geht sie erst nach Ihrer Freigabe.
 
 **Was passiert bei einem Theme-Update?** Einstellungen und Inhalte bleiben, Code-Änderungen müssen neu eingebaut werden.
 

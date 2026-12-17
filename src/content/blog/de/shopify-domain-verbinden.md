@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-13
+updatedAt: 2026-12-17
 title: "Shopify Domain verbinden: eigene Adresse einrichten, ohne dass Mail oder Shop ausfallen"
-seoTitle: "Shopify Domain verbinden: Schritte, DNS und typische Fehler"
+seoTitle: "Shopify Domain verbinden oder kaufen: Schritte und DNS"
 date: 13. November 2026
 readingTime: 7 Min
-excerpt: "Shopify Domain verbinden: welcher Weg passt, welche DNS-Einträge Shopify braucht, was für .de-Domains und E-Mail gilt und woran es meist hängt."
+excerpt: "Shopify Domain verbinden oder bei Shopify kaufen: welcher Weg passt, die drei DNS-Einträge, was für .de-Domains und E-Mail gilt und woran es meist hängt."
 image: /og/projects/reserve-kava.jpg
 topic: build
 tags:
@@ -13,7 +14,7 @@ tags:
   - Einrichtung
 ---
 
-Ihr Shop läuft zunächst unter `ihr-shop.myshopify.com`. Eine eigene Shopify Domain verbinden Sie über drei DNS-Einträge bei Ihrem Domain-Anbieter, zum Beispiel `www.ihr-shop.de`. Eine falsche Zeile dort, und der Shop ist unter der Adresse nicht erreichbar. Quelle ist die Shopify-Hilfe, Stand November 2026.
+Ihr Shop läuft zunächst unter `ihr-shop.myshopify.com`. Eine eigene Shopify Domain verbinden Sie über drei DNS-Einträge bei Ihrem Domain-Anbieter, zum Beispiel `www.ihr-shop.de`. Haben Sie noch keine Domain, können Sie sie auch direkt im Shopify-Admin kaufen. Eine falsche Zeile dort, und der Shop ist unter der Adresse nicht erreichbar. Quelle ist die Shopify-Hilfe, Stand November 2026.
 
 ## Drei Wege zur eigenen Domain
 
@@ -129,6 +130,8 @@ Bei Aufbau oder Umzug klären wir im Briefing, wo die Domain liegt, welche Diens
 **Wie ändere ich die Domain meines Shopify-Shops?** Neue Domain verbinden oder kaufen, warten, bis sie im Admin als **Verbunden** gilt, und sie dann als primäre Domain festlegen. Weitere verbundene Domains leiten auf die primäre um.
 
 **Kann ich eine Domain direkt bei Shopify kaufen?** Ja, dann verwalten Sie alles im Shopify-Admin. Haben Sie schon eine Domain, ist Verbinden meist der bessere Start.
+
+**Welche DNS-Einträge braucht Shopify?** Drei: einen A-Eintrag für `@` auf `23.227.38.65`, einen AAAA-Eintrag für `@` und einen CNAME für `www` auf `shops.myshopify.com.`. Alte A- und AAAA-Einträge löschen Sie, es darf von jedem nur einen geben.
 
 **Muss ich die myshopify-Adresse ändern?** Nein. Sie können sie nur ein einziges Mal ändern, und sie leitet auf Ihre primäre Domain um.
 

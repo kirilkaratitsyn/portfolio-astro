@@ -1,5 +1,6 @@
 ---
 publishedAt: 2026-11-21
+updatedAt: 2026-12-17
 title: "Shopify Retouren einrichten: Rückgaberegeln, Rücksendungen und Erstattungen ohne Chaos"
 seoTitle: "Shopify Retouren einrichten: Regeln und Erstattung"
 date: 21. November 2026
@@ -100,6 +101,10 @@ Einen Retouren-Fall mit dokumentierten Zahlen habe ich nicht in meinem Portfolio
 **Wird die Wiedereinlagerungsgebühr automatisch abgezogen?** Nein. Shopify zeigt sie in der Retoure, abziehen müssen Sie sie bei der Erstattung selbst.
 
 **Kann ich statt Geld Guthaben geben?** Technisch ja, über Store credit. Ob das im Einzelfall erlaubt ist, hängt vom Grund der Rückgabe ab, beim gesetzlichen Widerruf in der Regel nicht.
+
+**Was gehört zum Retourenmanagement in Shopify?** Rückgaberegeln mit Frist, Rücksendeanfragen im Kundenkonto, Retouren im Admin mit Rückgabegrund, ein Label oder „No shipping required“, dann Erstattung, Guthaben oder Umtausch. Legen Sie jede Rückgabe als Retoure an, sonst fehlen die Gründe in den Berichten. Wenn Sie das nicht selbst einrichten wollen: [Shopify-Freelancer für Ihren Shop](/de/services/shopify-freelancer).
+
+**Kann ich Retourenetiketten für Deutschland direkt in Shopify erstellen?** Nein. Label in Shopify kaufen geht laut Hilfe nur, wenn Shop und Kunde in den USA oder in Kanada sind. Shops in Deutschland laden das Label vom Versanddienstleister oder aus einer App in der Retoure hoch.
 
 **Kommen Retouren ins Lager zurück?** Nur, wenn Sie beim Verarbeiten den Standort zum Wiedereinlagern wählen.
 

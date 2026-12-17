@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-10-22
+updatedAt: 2026-12-17
 title: "Shopify-Shop wird bei Google nicht gefunden: 7 Ursachen und was Sie prüfen können"
-seoTitle: "Shopify-Shop bei Google nicht gefunden: 7 Ursachen und Check"
+seoTitle: "Shopify-Shop wird bei Google nicht gefunden? 7 Ursachen"
 date: 22. Oktober 2026
 readingTime: 4 Min
-excerpt: "Ihr Shopify-Shop wird bei Google nicht gefunden? Sieben typische Ursachen und ein Zehn-Minuten-Check, den Sie ohne Entwickler machen können."
+excerpt: "Shopify-Shop wird bei Google nicht gefunden? Passwortschutz, Sitemap, Indexierung, Apps: sieben typische Ursachen und ein Zehn-Minuten-Check ohne Entwickler."
 image: /og/blog/de/shopify-shop-bei-google-nicht-gefunden.jpg
 topic: speed
 tags:
@@ -77,6 +78,8 @@ Google bewertet vor allem die Smartphone-Version. Ein sehr langsamer Shop wird s
 **Kann ich Google zum Aufnehmen zwingen?** Nein. Sie können in der Search Console die Indexierung anfordern. Ob und wann Google die Seite aufnimmt, entscheidet Google.
 
 **Brauche ich eine SEO-App?** Nicht unbedingt. Shopify bringt eine Sitemap, kanonische Adressen und bearbeitbare Titel und Beschreibungen mit. Eine App ersetzt keine eigenen Inhalte und kann den Shop langsamer machen.
+
+**Warum tauchen meine Shopify-Seiten nicht in Google auf, obwohl der Shop online ist?** Meist ist Google die Seite noch nicht bekannt, sie ist im Kanal „Onlineshop“ nicht veröffentlicht, oder Google hat sie gesehen und nicht aufgenommen. Welcher Fall vorliegt, zeigt die URL-Prüfung in der Search Console. Danach helfen die Ursachen 2 bis 5 oben weiter.
 
 **Können Sie mir eine Platzierung bei Google garantieren?** Nein, und Vorsicht bei jedem, der das tut. Ich prüfe die technischen Ursachen und sage Ihnen, was sich beheben lässt.
 

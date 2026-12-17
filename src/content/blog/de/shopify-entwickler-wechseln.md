@@ -1,11 +1,11 @@
 ---
 publishedAt: 2026-11-07
-updatedAt: 2026-11-11
+updatedAt: 2026-12-17
 title: "Shopify-Entwickler wechseln: So übernimmt ein neuer Entwickler Ihren Shop, ohne dass etwas verloren geht"
-seoTitle: "Shopify-Entwickler oder Agentur wechseln: Übergabe, Zugang"
+seoTitle: "Shopify-Agentur oder Entwickler wechseln: Übergabe, Zugang"
 date: 7. November 2026
 readingTime: 6 Min
-excerpt: "Shopify-Entwickler oder Agentur wechseln: was Sie vor der Übergabe sichern, wie der Entwickler-Zugang sicher läuft und wie Sie den alten Zugang beenden."
+excerpt: "Shopify-Agentur oder Entwickler wechseln: in fünf Schritten Bestand sichern, dem Neuen Zugang ohne Passwort geben und den alten Zugang sauber beenden."
 image: /og/projects/lineargent.jpg
 topic: support
 tags:
@@ -99,7 +99,7 @@ Der Kunde hat das Projekt auf Upwork mit 5,0 bewertet, die Zusammenarbeit läuft
 
 **Wie bekommt der neue Shopify-Entwickler Zugang?** Über eine Zugriffsanfrage aus seinem Partner-Konto, mit dem Anfragecode, den Sie ihm geben. Ihr Passwort braucht er nicht.
 
-**Wie finde ich einen neuen Shopify-Entwickler?** Über das Shopify Partner Directory, Empfehlungen oder Freelancer-Plattformen. Welche Fragen Sie jedem Anbieter stellen: [Shopify-Freelancer oder Agentur](/de/blog/shopify-freelancer-oder-agentur).
+**Wie finde ich einen neuen Shopify-Entwickler?** Über das Shopify Partner Directory, Empfehlungen oder Freelancer-Plattformen. Welche Fragen Sie jedem Anbieter stellen: [Shopify-Freelancer oder Agentur](/de/blog/shopify-freelancer-oder-agentur). Wie ich bestehende Shops übernehme, steht auf [Shopify-Freelancer](/de/services/shopify-freelancer).
 
 **Kann der neue Entwickler mit meinem Shop-Login arbeiten?** Technisch ja, empfohlen ist es nicht. Der Collaborator-Zugang ist begrenzt, nachvollziehbar und jederzeit entfernbar.
 

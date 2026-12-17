@@ -1,12 +1,12 @@
 ---
 publishedAt: 2026-10-15
 title: Von WooCommerce zu Shopify umziehen, ohne Rankings zu verlieren
-seoTitle: "Von WooCommerce zu Shopify wechseln: Umzug ohne Rankingverlust"
+seoTitle: "Von WooCommerce zu Shopify: Umzug ohne SEO-Verlust"
 date: 15. Oktober 2026
 readingTime: 4 Min
 excerpt: "WooCommerce zu Shopify migrieren: Daten, Redirect-Map, Theme und Launch-Checkliste aus einem echten Umzug, damit beim Wechsel zu Shopify die Rankings bleiben."
 image: /og/projects/jula-bloom.jpg
-updatedAt: 2026-11-01
+updatedAt: 2026-12-17
 topic: migration
 tags:
   - Shopify
@@ -72,7 +72,11 @@ In den ersten Wochen zeigt die Search Console Seiten, die Google nicht mehr find
 
 **Was zieht von WooCommerce zu Shopify um?** Produkte, Kunden, Bestellhistorie, Geschenkgutscheine, Blogartikel und Seiten. Kundenpasswörter nicht.
 
-**Kann ich WooCommerce zu Shopify migrieren lassen?** Ja. Ein Umzugsservice übernimmt Datenimport, Redirect-Map, Theme und Launch. Wie das bei mir läuft, steht auf [WooCommerce zu Shopify migrieren lassen](/de/services/woocommerce-to-shopify).
+**Gibt es einen Umzugsservice von WooCommerce zu Shopify?** Ja. Ein Umzugsservice übernimmt Datenimport, Redirect-Map, Theme und Launch. Wie das bei mir läuft, steht auf [WooCommerce zu Shopify migrieren lassen](/de/services/woocommerce-to-shopify).
+
+**Wie migriere ich von WooCommerce zu Shopify ohne SEO-Verluste?** Alle alten URLs sammeln, solange die alte Seite läuft, jeder eine neue Seite zuordnen, die Tabelle als Weiterleitungen in Shopify importieren und nach dem Go-live die 404-Meldungen in der Search Console nachtragen.
+
+**Was kostet ein Umzug von WooCommerce zu Shopify?** Das hängt von Datenmenge, Theme und Zahl der Weiterleitungen ab. Wovon der Preis abhängt, steht in [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten).
 
 **Wie lange dauert der Umzug?** Je nach Umfang 2 bis 4 Wochen.
 
