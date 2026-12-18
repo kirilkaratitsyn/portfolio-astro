@@ -1,6 +1,6 @@
 ---
 import { useTranslations, type Locale } from '../i18n';
-import { ADS_ID, CLARITY_ID } from '../lib/analytics';
+import { ADS_ID, CLARITY_ID, GA4_ID, GTM_ID } from '../lib/analytics';
 
 interface Props {
   locale: Locale;
@@ -14,7 +14,7 @@ const privacy = locale === 'de' ? '/de/datenschutz#6-cookies-und-analyse' : '/pr
 
 {
   CLARITY_ID && (
-    <div id="consent" role="region" aria-label={t.consent.label} data-clarity={CLARITY_ID} data-ads={ADS_ID} hidden>
+    <div id="consent" role="region" aria-label={t.consent.label} data-clarity={CLARITY_ID} data-ads={ADS_ID} data-ga={GA4_ID} data-gtm={GTM_ID} hidden>
       <p>{t.consent.text} <a href={privacy} class="consent-more">{t.consent.more}</a></p>
       <div class="consent-actions">
         <button type="button" data-consent="granted">{t.consent.accept}</button>
@@ -131,36 +131,59 @@ const privacy = locale === 'de' ? '/de/datenschutz#6-cookies-und-analyse' : '/pr
     document.head.appendChild(s);
   }
 
-  function loadAds(id: string) {
+  // Google Ads conversions, and with the newer opt-in also Google Analytics 4 and the Tag Manager container. One gtag.js
+  // and one dataLayer for all three. A visitor whose older "Accept" covered Ads only gets Ads only.
+  function loadGoogle(ads: string, ga: string, gtm: string, analytics: boolean) {
     const w = window as any;
-    if (location.hostname !== 'www.karatitsyn.com' || !id) return;
-    if (w.gtag) return;
+    if (location.hostname !== 'www.karatitsyn.com') return;
+    const withGa = analytics && Boolean(ga);
+    const withGtm = analytics && Boolean(gtm);
     w.dataLayer = w.dataLayer || [];
-    w.gtag = function () {
-      w.dataLayer.push(arguments);
-    };
-    // Conversion measurement only: no remarketing lists, no Google Analytics.
-    w.gtag('consent', 'default', {
-      ad_storage: 'granted',
-      ad_user_data: 'granted',
-      ad_personalization: 'denied',
-      analytics_storage: 'denied',
-    });
-    w.gtag('js', new Date());
-    w.gtag('config', id, { allow_enhanced_conversions: false });
-    const s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-    document.head.appendChild(s);
+    if (!w.gtag) {
+      if (!ads && !withGa && !withGtm) return;
+      w.gtag = function () {
+        w.dataLayer.push(arguments);
+      };
+      // No remarketing lists and no ad personalisation; analytics storage only with the newer opt-in.
+      w.gtag('consent', 'default', {
+        ad_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'denied',
+        analytics_storage: analytics ? 'granted' : 'denied',
+      });
+      w.gtag('js', new Date());
+      if (ads) w.gtag('config', ads, { allow_enhanced_conversions: false });
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + (ads || ga);
+      document.head.appendChild(s);
+    } else if (analytics) {
+      // Ads ran under an older opt-in; the visitor has just accepted analytics too.
+      w.gtag('consent', 'update', { analytics_storage: 'granted' });
+    }
+    if (withGa && !w.__gaOn) {
+      w.__gaOn = true;
+      w.gtag('config', ga, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    }
+    if (withGtm && !w.__gtmOn) {
+      w.__gtmOn = true;
+      w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm;
+      document.head.appendChild(s);
+    }
   }
 
   if (box) {
     const id = box.dataset.clarity!;
     const ads = box.dataset.ads || '';
+    const ga = box.dataset.ga || '';
+    const gtm = box.dataset.gtm || '';
     const choice = readConsent();
 
     if (allows('clarity', choice)) loadClarity(id);
-    if (allows('google', choice)) loadAds(ads);
+    if (allows('google', choice)) loadGoogle(ads, ga, gtm, allows('analytics', choice));
     if (choice !== CONSENT_ALL && choice !== 'denied') box.hidden = false;
 
     box.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach((button) => {
@@ -171,10 +194,10 @@ const privacy = locale === 'de' ? '/de/datenschutz#6-cookies-und-analyse' : '/pr
         box.hidden = true;
         if (granted) {
           loadClarity(id);
-          loadAds(ads);
+          loadGoogle(ads, ga, gtm, true);
         } else if (allows('clarity', before)) {
-          // Withdrawn after it was on: tell Clarity, delete the ad cookies (Google and OpenAI), then reload so the scripts are
-          // gone.
+          // Withdrawn after it was on: tell Clarity, delete the ad and analytics cookies (Google and OpenAI), then reload so
+          // the scripts are gone.
           try {
             (window as any).clarity?.('consent', false);
           } catch {
@@ -183,7 +206,7 @@ const privacy = locale === 'de' ? '/de/datenschutz#6-cookies-und-analyse' : '/pr
           document.cookie
             .split('; ')
             .map((pair) => pair.split('=')[0])
-            .filter((name) => name.startsWith('_gcl_') || ['__oppref', '__obref', '__oaiq_consent'].includes(name))
+            .filter((name) => name.startsWith('_gcl_') || name === '_ga' || name.startsWith('_ga_') || ['__oppref', '__obref', '__oaiq_consent'].includes(name))
             .forEach((name) => {
               for (const domain of ['', '; domain=.karatitsyn.com']) {
                 document.cookie = `${name}=; max-age=0; path=/${domain}`;

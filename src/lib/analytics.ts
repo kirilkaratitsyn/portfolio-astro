@@ -10,3 +10,10 @@ export const ADS_FORM_SENT = 'AW-18597779170/RLCLCN6LkMAdEOKtjqRF';
 // OpenAI (ChatGPT) ads conversion tracking: the Pixel ID from Ads Manager > Conversions > Data sources. Empty = off.
 // Unlike the two above, its script never runs in a page with a form: see lib/openai-ads.ts.
 export const OPENAI_PIXEL_ID = 'Hm1STepdCFDf7AJwRYxwoP';
+
+// Google Analytics 4 (property "karatitsyn.com", measurement ID G-...) and Google Tag Manager (container GTM-...).
+// Both load only after the opt-in, like the services above (components/Consent.astro). Empty = off.
+// GA4 runs through gtag.js from this code, not as a tag inside GTM: a second GA4 tag in the container would count every
+// visit twice. The container is for tags agreed with Kiril; whoever publishes it can run code on every page.
+export const GA4_ID = '';
+export const GTM_ID = '';
