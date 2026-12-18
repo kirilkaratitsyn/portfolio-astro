@@ -4,7 +4,7 @@ kind: build
 title: "Shopify-Shop erstellen lassen"
 seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
 description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
-lead: "Ihr Shopify-Shop vom Entwickler selbst, mit Festpreis nach dem Briefing. Sie zahlen pro Etappe, nach Ihrer Prüfung."
+lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design. Festpreis nach dem Briefing, Sie zahlen pro Etappe nach Ihrer Prüfung."
 points:
   - text: "Aufbau auf einem angepassten Theme oder als individuelles Theme nach Ihrem Design."
   - text: "Festpreis-Angebot nach dem Briefing, Zahlung Etappe für Etappe."

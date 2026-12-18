@@ -18,6 +18,8 @@ scope:
     text: "Apps und Berechtigungen prüfen, ungenutzte entfernen, Zugänge mit begrenzten Rechten statt Inhaber-Login."
   - title: "Neue Funktionen"
     text: "Kleine Erweiterungen in getrennten Schritten, einzeln im Live-Shop prüfbar."
+  - title: "Übernahme von Ihrer bisherigen Agentur"
+    text: "Ich prüfe Zugänge, Theme, Apps und externe Dienste, bevor Sie die bisherige Betreuung beenden. In einer Übergabeliste steht, wem welcher Zugang gehört und was geprüft ist."
   - title: "Such- und Merchandising-Tools"
     text: "Integrationen wie Searchspring samt Tracking betreuen und weiterentwickeln."
 steps:
@@ -52,6 +54,8 @@ faq:
     a: "Anpassungen aus dem Theme-Editor übernimmt Shopify laut Hilfe in die neue Version. Code-Änderungen können verloren gehen, deshalb ziehe ich sie in einer Kopie nach."
   - q: "Welchen Zugang brauchen Sie?"
     a: "Einen Mitarbeiter- oder Collaborator-Zugang mit begrenzten Rechten. Er endet mit der Zusammenarbeit."
+  - q: "Können Sie meinen Shop von der bisherigen Agentur übernehmen?"
+    a: "Ja. Zuerst holen wir die Zugänge auf Ihr Konto: Shopify, Domain, Apps, Analyse und Versand. Danach prüfe ich Theme und Apps in einer Kopie. Was Sie vor der Kündigung sichern sollten, steht im Artikel „Shopify-Agentur wechseln“."
   - q: "Was kostet die Betreuung?"
     a: "Das hängt vom Umfang ab. Nach dem Erstgespräch bekommen Sie ein schriftliches Angebot."
 ---

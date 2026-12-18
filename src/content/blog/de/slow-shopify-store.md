@@ -25,6 +25,14 @@ Ist Ihr Shopify-Shop langsam, vor allem auf dem Smartphone? Am Server liegt es f
 
 Notieren Sie die Werte. So sehen Sie später, ob eine Änderung etwas gebracht hat.
 
+## LCP, INP und CLS: welcher Wert worauf hinweist
+
+| Wert | Gut ist | Was ihn bei Shopify meist bremst | Was Sie prüfen |
+|---|---|---|---|
+| LCP (größtes Element sichtbar) | bis 2,5 s | großes Bild oder Slider oben auf der Seite | Größe und Format des ersten Bildes, Slider durch ein Bild ersetzen |
+| INP (Reaktion auf Tippen) | bis 200 ms | Skripte von Apps, Chat- und Pop-up-Widgets | Apps einzeln in einer Theme-Kopie abschalten und neu messen |
+| CLS (Springen der Seite) | bis 0,1 | Bilder ohne feste Größe, nachladende Banner und Bewertungssterne | welches Element springt, im Video der Seitenladung in PageSpeed Insights |
+
 ## Die 7 häufigsten Ursachen
 
 ### 1. Zu viele Apps
