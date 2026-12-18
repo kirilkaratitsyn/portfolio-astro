@@ -1,10 +1,10 @@
 ---
 publishedAt: 2026-11-13
 title: "Connecting a domain to Shopify: set up your own address without breaking email or the store"
-seoTitle: "Shopify DNS settings: connect your domain to Shopify step by step"
+seoTitle: "Shopify DNS records for connecting your domain"
 date: 13 November 2026
 readingTime: 8 min
-excerpt: "Connect a domain to Shopify: the DNS settings Shopify needs (A, AAAA and www CNAME records), what applies to .de domains and email, and the most common errors."
+excerpt: "Check the A, AAAA and www CNAME records, troubleshoot connection errors and see what to do about email when you connect a .de domain."
 image: /og/projects/reserve-kava.jpg
 topic: build
 tags:

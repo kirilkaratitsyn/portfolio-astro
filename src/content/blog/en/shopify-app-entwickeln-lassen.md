@@ -2,10 +2,10 @@
 publishedAt: 2026-11-08
 updatedAt: 2026-11-19
 title: "Having a Shopify App Built: When a Custom App Makes Sense and When a Ready-Made App Is Enough"
-seoTitle: "Shopify Custom App Development or a Ready-Made App? How to Decide"
+seoTitle: "Custom Shopify app development: scope and handover"
 date: November 8, 2026
 readingTime: 6 min
-excerpt: "Shopify custom app development or a ready-made app? Three routes to a missing feature, how a custom app project runs, access, upkeep and how to spot a good offer."
+excerpt: "Compare a custom build with an existing app. Check what the quote covers, which permissions are needed and who maintains the code."
 image: /og/projects/elanora-skin.jpg
 topic: build
 tags:

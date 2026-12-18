@@ -2,10 +2,10 @@
 publishedAt: 2026-10-23
 updatedAt: 2026-11-11
 title: "Customizing the Shopify checkout: what works without Plus, what apps do and where code is needed"
-seoTitle: "Shopify checkout customization: Plus vs. other plans, checkout.liquid"
+seoTitle: "Shopify Plus checkout customization vs standard plans"
 date: 23 October 2026
 readingTime: 8 min
-excerpt: "Shopify checkout customization: what every plan can change, what a Shopify Plus custom checkout adds, what apps do and what replaced checkout.liquid."
+excerpt: "Which checkout changes require Plus? Compare app options across plans and see what replaced checkout.liquid."
 image: /og/projects/elanora-skin.jpg
 topic: build
 tags:

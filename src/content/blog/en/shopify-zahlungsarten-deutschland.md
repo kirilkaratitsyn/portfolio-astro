@@ -1,10 +1,10 @@
 ---
 publishedAt: 2026-10-23
 title: "Shopify payment methods in Germany: Shopify Payments, PayPal, Klarna and what to settle first"
-seoTitle: "Shopify Payments in Germany: payment methods, Klarna, PayPal"
+seoTitle: "Shopify Payments in Germany: is PayPal included?"
 date: 23 October 2026
 readingTime: 6 min
-excerpt: "Shopify payment methods in Germany: what Shopify Payments includes, how PayPal, Klarna and bank transfer fit in, and what to settle before launch."
+excerpt: "Compare Klarna, PayPal and bank transfer. See which methods run through Shopify Payments and what to set up separately before launch."
 image: /og/projects/silk-tallow.jpg
 topic: build
 tags:

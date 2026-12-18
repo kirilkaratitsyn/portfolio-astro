@@ -3,7 +3,7 @@ order: 4
 kind: redesign
 title: "Shopify redesign and theme change"
 seoTitle: "Shopify Redesign: a New Theme While the Store Keeps Selling"
-description: "Shopify store redesign with a new theme and a clearer structure. Your Shopify website is rebuilt on a preview theme while the live store keeps selling."
+description: "Review the new layout on a separate theme while your store stays open. See what changes in the redesign and how the switch works."
 lead: "My Shopify redesigns start with the structure of the pages and sections. After your approval I build the new theme as a preview, and your live store keeps selling."
 audience:
   - "Stores on an old or overloaded theme."

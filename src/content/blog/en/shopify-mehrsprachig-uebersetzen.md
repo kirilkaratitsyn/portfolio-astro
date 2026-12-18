@@ -2,10 +2,10 @@
 publishedAt: 2026-11-15
 updatedAt: 2026-11-26
 title: "A multilingual Shopify store: translate it without a half-finished language going live"
-seoTitle: "Shopify multi-language store: translation with Translate & Adapt"
+seoTitle: "Shopify multi-language setup: what gets translated"
 date: 15 November 2026
 readingTime: 7 min
-excerpt: "Shopify multi-language setup: requirements, translation with Translate & Adapt, automatic translation, URLs and hreflang, and what cannot be translated."
+excerpt: "See what Translate & Adapt can translate automatically, what needs a manual check and how language URLs and hreflang work."
 image: /og/projects/bazar-bizar.jpg
 topic: build
 tags:

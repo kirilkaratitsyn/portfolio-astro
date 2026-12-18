@@ -2,10 +2,10 @@
 publishedAt: 2026-10-23
 updatedAt: 2026-11-26
 title: "Setting up taxes and VAT in Shopify: price display, EU rules, OSS and what to clarify first"
-seoTitle: "Shopify VAT and OSS: setting up taxes for EU sales"
+seoTitle: "Shopify VAT settings: EU sales, OSS and exemptions"
 date: 23 October 2026
 readingTime: 8 min
-excerpt: "Shopify VAT setup: prices with or without tax, tax service, EU sales with OSS, overrides, shipping tax, VAT numbers and invoices."
+excerpt: "Check how Shopify handles VAT IDs, tax-inclusive prices and product exemptions. See where OSS fits in your EU tax settings."
 image: /og/projects/lineargent.jpg
 topic: build
 tags:

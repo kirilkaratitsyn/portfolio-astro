@@ -2,10 +2,10 @@
 publishedAt: 2026-10-25
 updatedAt: 2026-11-20
 title: "Shopify Flow: automate store tasks without code"
-seoTitle: "Shopify Flow: workflow automation, templates and examples"
+seoTitle: "Shopify Flow: templates, examples and your first workflow"
 date: 25 October 2026
 readingTime: 8 min
-excerpt: "Shopify Flow is the free workflow automation app for Shopify: triggers, conditions, actions, templates, examples, your first workflow step by step, testing and errors."
+excerpt: "Start with a template or build a workflow from scratch. Learn how triggers and conditions work and where to look when an action fails."
 image: /og/projects/orska-rituals.jpg
 topic: support
 tags:

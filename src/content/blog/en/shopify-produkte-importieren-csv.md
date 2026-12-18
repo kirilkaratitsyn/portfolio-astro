@@ -1,9 +1,10 @@
 ---
 publishedAt: 2026-10-23
 title: "Importing products into Shopify with a CSV file: what to know first and where it goes wrong"
+seoTitle: "Shopify CSV format: avoid product import errors"
 date: 23 October 2026
 readingTime: 7 min
-excerpt: "Importing products into Shopify with a CSV file: how it works, what overwriting does, which errors are common and why you need a backup first."
+excerpt: "Check column headers and encoding before you import products. See when Shopify overwrites existing data and what to back up first."
 image: /og/projects/reserve-kava.jpg
 topic: migration
 tags:
