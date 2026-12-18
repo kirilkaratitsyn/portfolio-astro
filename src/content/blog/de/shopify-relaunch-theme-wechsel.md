@@ -76,6 +76,8 @@ Beim reinen Theme-Wechsel bleiben die Adressen von Produkten und Kollektionen gl
 
 Wie ich selbst an einem solchen Auftrag arbeite, vom Festpreis-Angebot bis zur Freigabe, steht auf der Seite [Shopify-Freelancer in Deutschland](/de/services/shopify-freelancer).
 
+Sind Sie noch unsicher, ob ein neues Theme überhaupt nötig ist, können Sie den [Theme-Wechsel vorab prüfen lassen](/de/services/shopify-beratung).
+
 Niemand kann seriös garantieren, dass ein neues Design mehr verkauft oder höher rankt. Zusagen lässt sich ein klarerer Aufbau, ein Shop, der am Handy wie am Desktop funktioniert, und ein Wechsel ohne Verkaufspause.
 
 ## Der Go-live: so gehen Sie vor

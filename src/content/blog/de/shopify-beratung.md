@@ -96,6 +96,8 @@ Notieren Sie vorab:
 
 Ich bin Shopify-Entwickler, kein Marketing-, Steuer- oder Rechtsberater. Am Anfang steht der [kostenlose Shop-Check](#contact): Ich schaue mir an, was von außen sichtbar ist, ohne Zugriff auf Ihr Konto, und schreibe Ihnen, was auffällt. Über „Termin vereinbaren“ buchen Sie ein kostenloses Erstgespräch, gern auf Deutsch. Passt die Arbeit zu mir, bekommen Sie nach dem Briefing ein Angebot zum Festpreis. Wie die Zusammenarbeit mit mir als Einzelperson aussieht, steht auf der Seite [Shopify-Freelancer](/de/services/shopify-freelancer).
 
+Was zur Beratung gehört und wo sie endet, sehen Sie hier: [Beratung für Ihren Shop anfragen](/de/services/shopify-beratung).
+
 ## Häufige Fragen
 
 **Was ist der Unterschied zwischen Shopify Beratung und Betreuung?** Eine Beratung klärt eine Frage oder Entscheidung. Bei der Betreuung haben Sie einen festen Ansprechpartner, der Ihren Shop kennt und laufend Änderungen umsetzt. Mehr in [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).

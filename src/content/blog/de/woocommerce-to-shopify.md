@@ -20,7 +20,7 @@ Kurz: Produkte und Kunden ziehen per CSV um, die Bestellhistorie per App oder AP
 
 ## Wann sich der Umzug lohnt und wann nicht
 
-Er lohnt sich, wenn Updates, Plugin-Konflikte und Hosting mehr Zeit kosten als Ihr Sortiment. Und wenn Sie Checkout, Zahlungen, Märkte und Sprachen eingebaut haben wollen. Weniger lohnt er sich, wenn Ihr Shop auf speziellen WordPress-Erweiterungen aufbaut, für die es in Shopify keinen Ersatz gibt. Klären Sie das vor dem Umzug, Plugin für Plugin.
+Er lohnt sich, wenn Updates, Plugin-Konflikte und Hosting mehr Zeit kosten als Ihr Sortiment. Und wenn Sie Checkout, Zahlungen, Märkte und Sprachen eingebaut haben wollen. Weniger lohnt er sich, wenn Ihr Shop auf speziellen WordPress-Erweiterungen aufbaut, für die es in Shopify keinen Ersatz gibt. Klären Sie das vor dem Umzug, Plugin für Plugin. Wenn Sie das nicht allein klären möchten: [Beratung vor dem Wechsel zu Shopify](/de/services/shopify-beratung).
 
 ## Was umzieht und in welcher Reihenfolge
 
