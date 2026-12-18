@@ -15,5 +15,5 @@ export const OPENAI_PIXEL_ID = 'Hm1STepdCFDf7AJwRYxwoP';
 // Both load only after the opt-in, like the services above (components/Consent.astro). Empty = off.
 // GA4 runs through gtag.js from this code, not as a tag inside GTM: a second GA4 tag in the container would count every
 // visit twice. The container is for tags agreed with Kiril; whoever publishes it can run code on every page.
-export const GA4_ID = '';
-export const GTM_ID = '';
+export const GA4_ID = 'G-YWYPM35140';
+export const GTM_ID = 'GTM-TMZX9QDV';
