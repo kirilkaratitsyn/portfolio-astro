@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-22
+updatedAt: 2026-12-18
 title: "Shopify abgebrochene Checkouts: Warenkorbabbrecher per E-Mail zurückholen"
-seoTitle: "Shopify abgebrochene Checkouts zurückholen"
+seoTitle: "Shopify abgebrochene Warenkörbe per E-Mail zurückholen"
 date: 22. November 2026
 readingTime: 6 Min
-excerpt: "Abgebrochene Checkouts in Shopify: wo Sie sie finden, wie die automatische Erinnerungs-E-Mail eingerichtet wird, Wartezeit, Rabattcode, Einwilligung in Deutschland und Auswertung."
+excerpt: "Abgebrochene Warenkörbe in Shopify zurückholen: wo Sie abgebrochene Checkouts finden, wie die automatische Erinnerungs-E-Mail eingerichtet wird, Wartezeit, Rabattcode, Einwilligung in Deutschland und Auswertung."
 image: /og/blog/de/shopify-abgebrochene-checkouts.jpg
 topic: build
 tags:
@@ -13,7 +14,7 @@ tags:
   - E-Mail-Marketing
 ---
 
-Ein Teil der Kunden gibt im Checkout seine E-Mail-Adresse ein und geht dann, ohne zu bestellen. Shopify speichert diese abgebrochenen Checkouts und kann automatisch eine Erinnerung schicken. In vielen Shops ist das nie bewusst eingerichtet worden: Die E-Mail läuft auf alten Einstellungen, auf Englisch, oder gar nicht. Dieser Artikel zeigt, was Shopify ohne App kann und worauf Shops in Deutschland achten sollten. Quelle ist die Shopify-Hilfe, Stand November 2026. Das ist keine Rechtsberatung.
+Abgebrochene Warenkörbe holen Sie in Shopify mit der automatischen Erinnerungs-E-Mail zurück, die an Kunden geht, die im Checkout ihre E-Mail eingegeben und nicht bestellt haben. Ein Teil der Kunden gibt im Checkout seine E-Mail-Adresse ein und geht dann, ohne zu bestellen. Shopify speichert diese abgebrochenen Checkouts und kann automatisch eine Erinnerung schicken. In vielen Shops ist das nie bewusst eingerichtet worden: Die E-Mail läuft auf alten Einstellungen, auf Englisch, oder gar nicht. Dieser Artikel zeigt, was Shopify ohne App kann und worauf Shops in Deutschland achten sollten. Quelle ist die Shopify-Hilfe, Stand November 2026. Das ist keine Rechtsberatung.
 
 ## Was als abgebrochener Checkout zählt
 
@@ -67,7 +68,7 @@ In **Orders > Abandoned checkouts** den Checkout öffnen und auf die E-Mail-Adre
 
 Unter **Apps > Messaging > Automations** zeigt Shopify für die neue Automatisierung Reichweite, Sitzungen, Bestellungen, Conversion Rate und Umsatz. Ein detaillierter Bericht öffnet sich über das Menü der Automatisierung mit **View report**. Als zurückgeholt zählt ein Checkout, sobald der Kunde bestellt, egal ob über den Link in der E-Mail oder von selbst.
 
-Viele abgebrochene Checkouts sind oft ein Hinweis auf ein Problem im Checkout selbst: unerwartete Versandkosten, fehlende Zahlungsart, Fehler bei der Adresse. Schauen Sie deshalb auch in die Timeline einzelner Fälle. Was sich am Checkout anpassen lässt, steht in [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen), welche Zahlungsarten in Deutschland erwartet werden, in [Shopify Zahlungsarten in Deutschland](/de/blog/shopify-zahlungsarten-deutschland).
+Viele abgebrochene Checkouts sind oft ein Hinweis auf ein Problem im Checkout selbst: unerwartete Versandkosten, fehlende Zahlungsart, Fehler bei der Adresse. Schauen Sie deshalb auch in die Timeline einzelner Fälle. Wenn Sie die Ursachen nicht selbst suchen wollen, beschreibe ich in [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen), was so eine Prüfung umfasst und woran Sie ein gutes Angebot erkennen. Was sich am Checkout anpassen lässt, steht in [Shopify Checkout anpassen](/de/blog/shopify-checkout-anpassen), welche Zahlungsarten in Deutschland erwartet werden, in [Shopify Zahlungsarten in Deutschland](/de/blog/shopify-zahlungsarten-deutschland).
 
 ## Checkliste
 
@@ -91,6 +92,8 @@ Einen Fall mit dokumentierten Zahlen zu zurückgeholten Checkouts habe ich nicht
 **Kann ich auch eine SMS schicken?** Die Shopify-Hilfe zur Checkout-Erinnerung beschreibt nur E-Mail. Für SMS braucht es in der Regel eine App, und auch dafür eine Einwilligung.
 
 **Wie lange bleiben abgebrochene Checkouts gespeichert?** Drei Monate, danach löscht Shopify sie automatisch.
+
+**Wie hole ich abgebrochene Warenkörbe in Shopify per E-Mail zurück?** Schalten Sie unter **Apps > Messaging > Automations** die Vorlage **Abandoned checkout** ein, passen Sie Betreff und Text auf Deutsch an und stellen Sie die Wartezeit über Shopify Flow ein. Die E-Mail geht standardmäßig nur an Abonnenten.
 
 **Gilt das auch für den Warenkorb, nicht nur den Checkout?** Shopify erfasst Kunden, die den Checkout begonnen und ihre E-Mail eingegeben haben. Wer nur etwas in den Warenkorb legt, ohne den Checkout zu starten, landet nicht in dieser Liste.
 

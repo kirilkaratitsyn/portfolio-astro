@@ -58,7 +58,7 @@ Notieren Sie fünf Angaben:
 
 Manche Shops brauchen nur gelegentlich einen Handgriff. Andere ändern ständig etwas: neue Aktionen, neue Märkte, neue Funktionen. Dann lohnt sich ein fester technischer Ansprechpartner, der den Shop kennt.
 
-Mehr dazu in [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung). Ein laufendes Beispiel aus meiner Arbeit ist [Elanora Skin](/de/projects/elanora-skin), seit Ende 2025.
+Mehr dazu in [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung). Geht es nicht um einen Fehler, sondern um eine Entscheidung (neues Theme, weiterer Markt, App oder eigene Lösung), ist das eher ein Fall für eine [Shopify Beratung](/de/blog/shopify-beratung). Für einzelne Aufgaben ohne festen Vertrag arbeite ich als [Shopify-Freelancer](/de/services/shopify-freelancer). Ein laufendes Beispiel aus meiner Arbeit ist [Elanora Skin](/de/projects/elanora-skin), seit Ende 2025.
 
 ## Häufige Fragen
 

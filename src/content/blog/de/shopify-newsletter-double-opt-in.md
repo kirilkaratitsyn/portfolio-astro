@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-27
+updatedAt: 2026-12-18
 title: "Shopify Newsletter einrichten: Anmeldung, Double-Opt-in und Shopify Messaging"
-seoTitle: "Shopify Newsletter einrichten: Double-Opt-in und DSGVO"
+seoTitle: "Shopify Newsletter-Anmeldung mit Double-Opt-in einrichten"
 date: 27. November 2026
 readingTime: 7 Min
-excerpt: "Newsletter in Shopify einrichten: wo sich Kunden anmelden, wie Sie Double-Opt-in für Deutschland aktivieren, was Shopify Messaging (früher Shopify Email) kann und was vor der ersten Kampagne stimmen muss."
+excerpt: "Newsletter-Anmeldung in Shopify einrichten: wo sich Kunden anmelden, wie Sie Double-Opt-in für Deutschland aktivieren, was Shopify Messaging (früher Shopify Email) kann und was vor der ersten Kampagne stimmen muss."
 image: /og/projects/jula-bloom.jpg
 topic: build
 tags:
@@ -88,11 +89,15 @@ Klaviyo, Mailchimp und andere Apps sind die Alternative, wenn Sie mehr Segmentie
 
 ## Wie ich es handhabe
 
-Bei [Jula Bloom](/de/projects/jula-bloom) habe ich vor dem Launch eine Klaviyo-Anmeldung im Footer und Pop-ups mit sinnvollen Verzögerungen eingebaut. Bei [Bazar Bizar](/de/projects/bazar-bizar) sitzt eine Mailchimp-Anmeldung im Footer und im Pop-up, beides ohne App. Mein Teil ist dabei das Theme: wo das Formular steht, wann das Pop-up kommt, dass der Bestätigungstext stimmt und die Seite schnell bleibt. Zahlen zum Listenwachstum habe ich aus diesen Projekten nicht. Kampagnen und Texte schreibt das Team des Shops.
+Bei [Jula Bloom](/de/projects/jula-bloom) habe ich vor dem Launch eine Klaviyo-Anmeldung im Footer und Pop-ups mit sinnvollen Verzögerungen eingebaut. Bei [Bazar Bizar](/de/projects/bazar-bizar) sitzt eine Mailchimp-Anmeldung im Footer und im Pop-up, beides ohne App. Mein Teil ist dabei das Theme, so wie in meiner Arbeit als [Shopify-Freelancer](/de/services/shopify-freelancer) insgesamt: wo das Formular steht, wann das Pop-up kommt, dass der Bestätigungstext stimmt und die Seite schnell bleibt. Zahlen zum Listenwachstum habe ich aus diesen Projekten nicht. Kampagnen und Texte schreibt das Team des Shops.
 
 ## Häufige Fragen
 
 **Ist Double-Opt-in in Deutschland Pflicht?** Die Shopify-Hilfe nennt Double-Opt-in in manchen Ländern gesetzlich vorgeschrieben und als Hilfe bei der DSGVO. In Deutschland ist es der übliche Weg, eine Einwilligung nachzuweisen. Die verbindliche Antwort für Ihren Shop gibt Ihr Anwalt.
+
+**Wie funktioniert Double-Opt-in beim Newsletter?** Nach der Anmeldung bekommt der Kunde eine Bestätigungs-E-Mail mit einem Link. Erst nach dem Klick gilt er als Abonnent. In Shopify schalten Sie das unter **Settings > Notifications > Customer notifications** im Bereich **Marketing double opt-in** ein.
+
+**Wie richte ich die Newsletter-Anmeldung in Shopify ein?** Newsletter-Formular im Theme (Section oder Block) oder mit Shopify Forms anlegen, die Checkbox unter **Settings > Checkout > Marketing opt-in** aktivieren und Double-Opt-in einschalten. Danach den Bestätigungstext im Theme auf „Postfach prüfen“ ändern.
 
 **Wo finde ich in Shopify meine Newsletter-Abonnenten?** Im Admin unter **Customers**, im Segment **Email subscribers**. Dort landen Anmeldungen aus Formular, Checkout und Kundenkonto.
 
