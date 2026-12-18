@@ -2,10 +2,10 @@
 publishedAt: 2026-11-21
 updatedAt: 2026-12-17
 title: "Shopify Retouren einrichten: Rückgaberegeln, Rücksendungen und Erstattungen ohne Chaos"
-seoTitle: "Shopify Retouren einrichten: Regeln und Erstattung"
+seoTitle: "Shopify-Retourenmanagement vom Antrag bis zur Erstattung"
 date: 21. November 2026
 readingTime: 7 Min
-excerpt: "Shopify Retouren einrichten: Rückgaberegeln mit 14-Tage-Frist, Rücksendeanfragen im Kundenkonto, Retourenlabel in Deutschland, Erstattung und Gutschrift, Umtausch."
+excerpt: "Reicht das Retourenmodul für Ihren Shop? Prüfen Sie, wie Kunden Rückgaben anmelden und was Sie für Retourenlabels in Deutschland brauchen."
 image: /og/projects/orska-rituals.jpg
 topic: build
 tags:

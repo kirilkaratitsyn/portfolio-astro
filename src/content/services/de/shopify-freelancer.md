@@ -1,8 +1,8 @@
 ---
 order: 5
 title: "Shopify-Freelancer in Deutschland"
-seoTitle: "Shopify Freelancer in Deutschland: Aufbau, Umzug, Betreuung"
-description: "Shopify-Freelancer für Shops in ganz Deutschland, remote per Videocall: Shop-Aufbau, Umzug von WooCommerce, schnellere Shops, laufende Betreuung. Direkter Kontakt zum Entwickler."
+seoTitle: "Shopify-Freelancer: Aufbau und Umzug Ihres Shops"
+description: "Möchten Sie einen Shop eröffnen oder von WooCommerce zu Shopify wechseln? Ich berate Sie per Video und betreue Ihren Shop auch nach dem Start."
 lead: "Shopify-Entwickler aus Bad Bentheim für Händler in Deutschland: Aufbau, Umzug, Betreuung. Sie sprechen direkt mit mir."
 points:
   - text: "Shop-Aufbau, Umzug von WooCommerce, schnellere Shops, laufende Betreuung."

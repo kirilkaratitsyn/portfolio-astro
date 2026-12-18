@@ -1,10 +1,10 @@
 ---
 publishedAt: 2026-10-15
 title: Von WooCommerce zu Shopify umziehen, ohne Rankings zu verlieren
-seoTitle: "Von WooCommerce zu Shopify: Umzug ohne SEO-Verlust"
+seoTitle: "WooCommerce-Umzugsservice für den Wechsel zu Shopify"
 date: 15. Oktober 2026
 readingTime: 4 Min
-excerpt: "WooCommerce zu Shopify migrieren: Daten, Redirect-Map, Theme und Launch-Checkliste aus einem echten Umzug, damit beim Wechsel zu Shopify die Rankings bleiben."
+excerpt: "Welche Daten ziehen mit um? Ein Projektbeispiel zeigt, wie Sie Weiterleitungen einrichten und den neuen Shop vor dem Start testen."
 image: /og/projects/jula-bloom.jpg
 updatedAt: 2026-12-17
 topic: migration

@@ -2,10 +2,10 @@
 publishedAt: 2026-11-12
 updatedAt: 2026-12-15
 title: "Shopify Beratung: Wann sie sich lohnt und wie Sie das Gespräch vorbereiten"
-seoTitle: "Shopify Beratung: Wann sich ein Shopify-Berater lohnt"
+seoTitle: "Shopify-Beratung: Wann lohnt sie sich?"
 date: 12. November 2026
 readingTime: 5 Min
-excerpt: "Shopify Beratung auf Deutsch: wann sich ein Shopify-Berater lohnt, welche Form passt, wie Sie das Gespräch vorbereiten und drei Beispiele aus echten Projekten."
+excerpt: "Vom Erstgespräch bis zur schriftlichen Empfehlung. Lesen Sie, welche Fragen Sie stellen sollten und wann ein Shop-Check genügt."
 image: /og/projects/lineargent.jpg
 topic: support
 tags:

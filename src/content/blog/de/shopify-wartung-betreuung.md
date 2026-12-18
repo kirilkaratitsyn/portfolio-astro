@@ -2,10 +2,10 @@
 publishedAt: 2026-10-23
 updatedAt: 2026-11-26
 title: "Shopify Wartung und Betreuung: Was die Plattform übernimmt und was in Ihrem Shop liegen bleibt"
-seoTitle: "Shopify Wartung und Support: Was bei Ihnen bleibt"
+seoTitle: "Shopify-Wartung und Support: Wer kümmert sich worum?"
 date: 23. Oktober 2026
 readingTime: 5 Min
-excerpt: "Shopify Wartung, Support und Betreuung: Was die Plattform übernimmt, was bei Ihnen bleibt und was Sie vor einem Betreuungsvertrag klären sollten."
+excerpt: "Klären Sie vor Vertragsabschluss, wer Themes aktualisiert, Apps prüft und bei Fehlern eingreift. Welche Aufgaben übernimmt Shopify selbst?"
 image: /og/projects/elanora-skin.jpg
 topic: support
 tags:

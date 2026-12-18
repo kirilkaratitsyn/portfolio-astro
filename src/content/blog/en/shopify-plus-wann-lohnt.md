@@ -14,7 +14,7 @@ tags:
   - Plan
 ---
 
-Shopify Plus is the Shopify plan for merchants selling in high volume, according to the Shopify Help Center. "You need Shopify Plus for that" is only sometimes true. Much of what used to be reserved for Plus is now part of the smaller plans. The basis here is the Shopify Help Center (as of November 2026), without prices: Shopify gives you those itself, and they change.
+Shopify Plus is the Shopify plan for merchants selling in high volume, according to the Shopify Help Center. "You need Shopify Plus for that" is only sometimes true. Much of what used to be reserved for Plus is now part of the smaller plans. The basis here is the Shopify Help Center (as of December 2026).
 
 ## In short
 
@@ -28,9 +28,19 @@ The Help Center describes Plus as the plan for merchants selling in high volume.
 
 If none of that applies, you very likely do not need Plus.
 
+## Shopify Plus pricing
+
+| Billing currency | 1-year term, per month | 3-year term, per month |
+|---|---|---|
+| USD | $2,500 | $2,300 |
+| EUR | €2,250 | €2,100 |
+| GBP | £1,950 | £1,800 |
+
+Source: [Shopify Help Center](https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan), checked on 18 December 2026. Shopify notes that complex, high-volume businesses may pay a variable platform fee based on revenue, different for B2B and D2C. Build work on the checkout or Functions comes on top. Check the current price with Shopify before you sign.
+
 ## Shopify Plus features compared with the smaller plans
 
-An overview of the Shopify Plus features from the Help Center, without prices. "Smaller plans" here means Basic, Grow and Advanced. The details follow in the sections below.
+An overview of the Shopify Plus features from the Help Center. "Smaller plans" here means Basic, Grow and Advanced. The details follow in the sections below.
 
 - **Checkout look** (logo, colours, font): smaller plans yes. Plus also allows styling through code with the Checkout Branding API.
 - **Apps in the checkout steps** Information, Shipping and Payment: Plus only.

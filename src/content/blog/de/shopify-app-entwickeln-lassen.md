@@ -2,10 +2,10 @@
 publishedAt: 2026-11-08
 updatedAt: 2026-11-26
 title: "Shopify-App entwickeln lassen: Wann eine Custom App sinnvoll ist und wann eine fertige App reicht"
-seoTitle: "Shopify App Entwicklung: Custom App oder fertige App?"
+seoTitle: "Shopify-App entwickeln lassen oder fertige App nutzen?"
 date: 8. November 2026
 readingTime: 6 Min
-excerpt: "Shopify App Entwicklung: App entwickeln lassen oder fertige App nutzen? Drei Wege zur fehlenden Funktion, Zugriff, Pflege und Merkmale eines guten Angebots."
+excerpt: "Klären Sie vorab, welche Zugriffsrechte die App braucht, wer den Quellcode erhält und ob die Wartung im Angebot enthalten ist."
 image: /og/projects/elanora-skin.jpg
 topic: build
 tags:

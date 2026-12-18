@@ -2,10 +2,10 @@
 publishedAt: 2026-11-07
 updatedAt: 2026-12-17
 title: "Shopify-Entwickler wechseln: So übernimmt ein neuer Entwickler Ihren Shop, ohne dass etwas verloren geht"
-seoTitle: "Shopify-Agentur oder Entwickler wechseln: Übergabe, Zugang"
+seoTitle: "Shopify-Agentur wechseln und Zugänge sichern"
 date: 7. November 2026
 readingTime: 6 Min
-excerpt: "Shopify-Agentur oder Entwickler wechseln: in fünf Schritten Bestand sichern, dem Neuen Zugang ohne Passwort geben und den alten Zugang sauber beenden."
+excerpt: "Was gehört zur Übergabe? Prüfen Sie vor dem Wechsel, wer Zugriff auf Ihren Shop hat und welche Daten Sie sichern sollten."
 image: /og/projects/lineargent.jpg
 topic: support
 tags:

@@ -2,10 +2,10 @@
 publishedAt: 2026-10-22
 updatedAt: 2026-12-16
 title: "Shopify-Shop optimieren lassen: Was dazugehört und woran Sie ein gutes Angebot erkennen"
-seoTitle: "Shopify-Shop optimieren lassen: Performance & Ablauf"
+seoTitle: "Shopify-Shop optimieren: Was wird gemessen?"
 date: 22. Oktober 2026
 readingTime: 6 Min
-excerpt: "Shopify-Shop optimieren lassen: Performance-Optimierung, Ladezeit und Aufräumen, mit Ausgangswerten, Festpreis und zwei Beispielen aus meinen Projekten."
+excerpt: "An zwei Beispielen sehen Sie, wie ich Ladezeiten vor und nach Änderungen vergleiche und welche Messwerte Sie vor dem Auftrag erfragen können."
 image: /og/projects/pedchem.jpg
 topic: speed
 tags:

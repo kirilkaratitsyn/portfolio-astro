@@ -2,10 +2,10 @@
 publishedAt: 2026-10-22
 updatedAt: 2026-12-09
 title: "Shopify-Shop erstellen lassen: Wovon die Kosten abhängen und wie Sie ein Festpreis-Angebot bekommen"
-seoTitle: "Shopify-Shop erstellen lassen: Kosten & Preis 2026"
+seoTitle: "Shopify-Shop erstellen lassen: Kosten im Überblick"
 date: 22. Oktober 2026
 readingTime: 5 Min
-excerpt: "Shopify-Shop erstellen lassen ab 500 €: wovon die Kosten abhängen, welche laufenden Kosten dazukommen und wie Sie ein Festpreis-Angebot bekommen."
+excerpt: "Was zahlen Sie einmalig, was jeden Monat? Erfahren Sie, welche Angaben für ein Festpreisangebot nötig sind und wie sich der Aufwand zusammensetzt."
 image: /og/projects/minbie.jpg
 topic: build
 tags:
