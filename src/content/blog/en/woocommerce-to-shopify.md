@@ -77,7 +77,7 @@ In the first weeks Search Console shows pages Google can no longer find ("Not fo
 
 ## Planning a move?
 
-You can [have your WooCommerce store migrated to Shopify](/services/woocommerce-to-shopify): with a redirect map and launch support, at a fixed price after the briefing. Send me your store's address for the [free store check](#contact) or book an intro call.
+You can [have your WooCommerce store migrated to Shopify](/services/woocommerce-to-shopify): with a redirect map and launch support, at a fixed price after the briefing. What that price depends on: [Having a Shopify store built: what the cost depends on](/blog/shopify-shop-erstellen-lassen-kosten). Send me your store's address for the [free store check](#contact) or book an intro call.
 
 Read next:
 

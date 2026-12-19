@@ -110,7 +110,7 @@ On Search Central, Google recommends good Core Web Vitals for success in Search.
 
 ## Want me to look at your store?
 
-Send me your store's address for the [free store check](#contact). I tell you which of the four areas will bring the most in your case, even if you implement it yourself afterwards. Or hand it over: I [make your Shopify store faster](/services/shopify-speed), at a fixed price after the briefing.
+Send me your store's address for the [free store check](#contact). I tell you which of the four areas will bring the most in your case, even if you implement it yourself afterwards. Or hand it over: I [make your Shopify store faster](/services/shopify-speed), at a fixed price after the briefing. For work beyond speed, from theme changes to ongoing support: [Shopify freelancer in Germany](/services/shopify-freelancer).
 
 **Further reading:** [Shopify help: when the Help Center is enough](/blog/shopify-help) · [Hiring someone for a Shopify relaunch](/blog/shopify-relaunch-theme-wechsel) · [Hiring someone for Shopify SEO](/blog/shopify-seo-optimieren-lassen)
 

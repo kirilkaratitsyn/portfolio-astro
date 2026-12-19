@@ -1,10 +1,10 @@
 ---
 publishedAt: 2026-10-22
 title: "Shopify Markets: selling to several countries without running several stores"
-seoTitle: "Shopify Markets: sell internationally in multiple countries"
+seoTitle: "What is Shopify Markets? Sell to multiple countries"
 date: October 22, 2026
 readingTime: 7 min
-excerpt: "Is Shopify international? Yes: with Shopify Markets one store sells to multiple countries, each with its own currency, language and domain. What to settle first."
+excerpt: "Shopify Markets lets one store sell internationally: each country gets its own currency, language and domain, without a second store. What to settle first."
 image: /og/projects/elanora-skin.jpg
 topic: build
 tags:

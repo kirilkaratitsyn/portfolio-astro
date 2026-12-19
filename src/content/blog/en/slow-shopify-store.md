@@ -2,10 +2,10 @@
 publishedAt: 2026-10-22
 updatedAt: 2026-11-26
 title: "Slow Shopify store? 7 causes and what you can check yourself"
-seoTitle: "Why is my Shopify store slow? 7 causes you can check"
+seoTitle: "Why is my Shopify store so slow? 7 causes to check"
 date: 22 October 2026
 readingTime: 4 min
-excerpt: "Why is my Shopify store so slow? How to measure it yourself in ten minutes and which causes you can fix without a developer. With a real example."
+excerpt: "Shopify store slow? It is almost never the server, but apps, images and scripts in the theme. Measure it in ten minutes and see which causes you can fix yourself."
 image: /og/projects/pedchem.jpg
 topic: speed
 tags:

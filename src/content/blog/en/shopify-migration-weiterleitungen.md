@@ -106,7 +106,7 @@ Nobody can say beforehand or guarantee how much comes back.
 
 ## Move planned or already done?
 
-Send me your store's address for the [free store check](#contact). I only check publicly visible data, such as how old addresses respond and which pages are missing from the Google index. If you come from WooCommerce, I take on the [move to Shopify](/services/woocommerce-to-shopify) with a redirect map and launch support at a fixed price after the briefing. For other systems we clarify in the intro call what is feasible. Reasons for a switch: [WooCommerce Security and Plugin Updates: Maintain or Switch?](/blog/woocommerce-sicherheit-plugin-updates).
+Send me your store's address for the [free store check](#contact). I only check publicly visible data, such as how old addresses respond and which pages are missing from the Google index. If you come from WooCommerce, I take on the [move to Shopify](/services/woocommerce-to-shopify) with a redirect map and launch support at a fixed price after the briefing. For other systems we clarify in the intro call what is feasible. Builds, moves and ongoing support from one developer: [Shopify freelancer in Germany](/services/shopify-freelancer). Reasons for a switch: [WooCommerce Security and Plugin Updates: Maintain or Switch?](/blog/woocommerce-sicherheit-plugin-updates).
 
 **Further reading:** [Connecting a domain to Shopify](/blog/shopify-domain-verbinden)
 

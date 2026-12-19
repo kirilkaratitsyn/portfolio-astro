@@ -85,7 +85,7 @@ Ask a freelancer or an agency alike:
 5. **How is it billed?** A fixed price after a briefing, a block of hours or hourly, and what applies if more effort is needed?
 6. **Who owns what at the end?** Code, documentation and access should be with you when the agreement ends.
 
-Individual or team: [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur).
+Individual or team: [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur). If you prefer one direct contact for builds, fixes and support: [Shopify freelancer in Germany](/services/shopify-freelancer).
 
 ## Frequently asked questions
 

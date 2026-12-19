@@ -143,6 +143,7 @@ Further reading:
 
 - [WooCommerce to Shopify](/services/woocommerce-to-shopify): redirect map and launch support at a fixed price after the briefing
 - [WooCommerce to Shopify without losing rankings](/blog/woocommerce-to-shopify)
+- [Having a Shopify store built: what the cost depends on](/blog/shopify-shop-erstellen-lassen-kosten)
 - [From Shopware or Magento to Shopify](/blog/shopware-magento-zu-shopify)
 
 *[Kiril Karatitsyn](/about), Shopify developer in Germany*

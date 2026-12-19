@@ -122,7 +122,7 @@ The Magento guide advises lowering the DNS TTL 24 to 48 hours before the switch,
 
 Send me your store's address for the [free store check](#contact). I only work with publicly visible data, without access to your account. What is feasible for Shopware and Magento, we clarify in the intro call.
 
-For moves to Shopify there is the page [WooCommerce to Shopify](/services/woocommerce-to-shopify) with a redirect map and launch support at a fixed price after the briefing. My approach is shown in [Moving from WooCommerce to Shopify](/blog/woocommerce-to-shopify). Coming from Wix: [Moving from Wix to Shopify](/blog/wix-zu-shopify-umzug).
+For moves to Shopify there is the page [WooCommerce to Shopify](/services/woocommerce-to-shopify) with a redirect map and launch support at a fixed price after the briefing. My approach is shown in [Moving from WooCommerce to Shopify](/blog/woocommerce-to-shopify). Coming from Wix: [Moving from Wix to Shopify](/blog/wix-zu-shopify-umzug). What the price of a move or rebuild depends on: [Having a Shopify store built: what the cost depends on](/blog/shopify-shop-erstellen-lassen-kosten).
 
 **Further reading:** [WooCommerce security and plugin updates](/blog/woocommerce-sicherheit-plugin-updates) · [Shopify metafields and metaobjects](/blog/shopify-metafelder-metaobjects)
 
