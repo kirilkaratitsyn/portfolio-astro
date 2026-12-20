@@ -125,7 +125,7 @@ Einen einfachen Code oder automatischen Rabatt legen Sie selbst im Admin an. Hil
 - Codes, die mit bestimmter Meldung abgelehnt werden sollen (die Hilfe verweist auf eine Discount Function)
 - ein Shop, der zuerst von `checkout.liquid` wegmuss
 
-Wie Anpassungen wartbar bleiben, steht in [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Danach gehört die Einrichtung zur laufenden Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Wie Anpassungen wartbar bleiben, steht in [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Danach gehört die Einrichtung zur laufenden Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung). Sind Rabatte Teil einer größeren Überarbeitung, lesen Sie [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen).
 
 ## Häufige Fragen
 

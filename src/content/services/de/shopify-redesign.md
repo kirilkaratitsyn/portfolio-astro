@@ -33,6 +33,7 @@ articleSlug: shopify-theme-customization
 alsoArticles:
   - shopify-shop-optimieren-lassen
   - shopify-relaunch-theme-wechsel
+  - shopify-shop-erstellen-lassen-kosten
 caseSlug: peter-bijoux
 alsoCases:
   - lumppings
@@ -50,4 +51,6 @@ faq:
     a: "Ja. Ein Theme ändert nur die Darstellung, die Daten bleiben in Shopify."
   - q: "Was passiert mit meinen Google-Rankings?"
     a: "Die Adressen von Produkten und Kollektionen bleiben gleich. Für geänderte oder entfernte Seiten lege ich Weiterleitungen an, bei Pedchem auf Basis der Search Console."
+  - q: "Was kostet ein Shopify-Redesign?"
+    a: "Das hängt vom Umfang ab: Zahl der Seitentypen, Umbau oder Theme-Wechsel, Inhalte und Apps. Nach dem Briefing bekommen Sie ein Angebot zum Festpreis."
 ---

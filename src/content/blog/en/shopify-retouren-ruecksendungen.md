@@ -87,7 +87,7 @@ You create an **exchange** in the admin, inside the return: in the **Exchange it
 
 ## How I handle it
 
-I do not have a returns case with documented figures in my portfolio. My part is the setup in the store: return rules and policies, new customer accounts, German texts for the return emails, final sale collections and, where needed, choosing and connecting a returns app. I do not write legal texts; those come from your provider or lawyer. In the admin I work through a collaborator account with limited permissions.
+I do not have a returns case with documented figures in my portfolio. My part is the setup in the store: return rules and policies, new customer accounts, German texts for the return emails, final sale collections and, where needed, choosing and connecting a returns app. I do not write legal texts; those come from your provider or lawyer. In the admin I work through a collaborator account with limited permissions. If you want this set up for you, see how I work as a [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 

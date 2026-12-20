@@ -115,7 +115,7 @@ Logo, Farben und Schrift ändern Sie selbst im Editor. Hilfe lohnt sich, wenn:
 - eigene Logik für Rabatte oder Versand nötig ist
 - Kasse, Warenkorb und Angebote zusammenpassen sollen, wie bei [Gratisartikeln im Warenkorb](/de/blog/shopify-gratisartikel-warenkorb)
 
-Mehr dazu: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Mehr dazu: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) und [Shopify Wartung](/de/blog/shopify-wartung-betreuung). Solche Checkout-Aufgaben übernehme ich als [Shopify-Freelancer](/de/services/shopify-freelancer), mit Ihnen direkt im Kontakt.
 
 ## Häufige Fragen
 

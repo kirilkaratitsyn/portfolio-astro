@@ -118,7 +118,7 @@ Mehrere Länder allein sind kein Grund für mehrere Shops. Sprachen, Währungen 
 1. **Welche Funktion genau fehlt?** Schreiben Sie sie in einem Satz auf. „Mehr Möglichkeiten“ ist kein Grund.
 2. **Gibt es dafür eine öffentliche App oder eine Lösung im Theme?** Oft ja.
 3. **Wie oft brauchen Sie die Funktion?** Eine Aktion im Jahr rechtfertigt selten einen Tarifwechsel.
-4. **Was kostet der Umbau zusätzlich zum Tarif?** Plus schaltet Möglichkeiten frei, baut sie aber nicht. Die Arbeit an Checkout oder Functions kommt dazu.
+4. **Was kostet der Umbau zusätzlich zum Tarif?** Plus schaltet Möglichkeiten frei, baut sie aber nicht. Die Arbeit an Checkout oder Functions kommt dazu. Wovon solche Kosten abhängen, steht in [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten).
 5. **Wie sind Laufzeit und Bedingungen?** Das klären Sie mit Shopify direkt. Die Hilfe verweist für den Wechsel an das Shopify-Plus-Team.
 6. **Was passiert, wenn Sie später zurückwollen?** Was nur mit Plus läuft, müsste dann ersetzt werden.
 

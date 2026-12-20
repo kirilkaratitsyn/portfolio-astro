@@ -109,7 +109,7 @@ Ein festes Set oder ein Multipack legen Sie selbst in der App an. Hilfe lohnt si
 - der Checkout vorher von `checkout.liquid` umgestellt werden muss,
 - Bundle-Logik und Rabatte zusammenpassen sollen.
 
-Wie Anpassungen wartbar bleiben, steht in [Shopify Theme anpassen](/de/blog/shopify-theme-customization). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Wie Anpassungen wartbar bleiben, steht in [Shopify Theme anpassen](/de/blog/shopify-theme-customization). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung). Wenn Sie das Bundle-Setup abgeben möchten: Ich arbeite als [Shopify-Freelancer](/de/services/shopify-freelancer) direkt mit Shop-Betreibern.
 
 ## Häufige Fragen
 
