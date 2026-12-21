@@ -97,6 +97,6 @@ Bleibt der Shop danach langsam, steckt die Ursache meist im Code: App-Reste im T
 
 Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich sage Ihnen, was am meisten bringt, auch wenn Sie es selbst umsetzen. Oder ich [mache Ihren Shopify-Shop schneller](/de/services/shopify-speed), zum Festpreis nach dem Briefing.
 
-**Weiterlesen:** [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) · [Shopify Metafelder und Metaobjekte](/de/blog/shopify-metafelder-metaobjects) · [Shopify Cookie-Banner und Datenschutzerklärung](/de/blog/shopify-cookie-banner-datenschutz)
+**Weiterlesen:** [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization) · [Shopify Metafelder und Metaobjekte](/de/blog/shopify-metafelder-metaobjects) · [Shopify Cookie-Banner und Datenschutzerklärung](/de/blog/shopify-cookie-banner-datenschutz) · [Besucher, aber kaum Verkäufe](/de/blog/shopify-besucher-kaum-verkaeufe)
 
 *[Kiril Karatitsyn](/de/about), Shopify-Entwickler in Deutschland*
