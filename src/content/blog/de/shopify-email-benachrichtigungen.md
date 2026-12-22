@@ -138,7 +138,7 @@ Passende Themen: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customiz
 
 **Was passiert nach einem Theme-Wechsel mit den Mails?** Das hängt davon ab, was Sie an den Vorlagen geändert haben, siehe Abschnitt zur Sprache.
 
-**Was kostet die Einrichtung?** Das hängt vom Umfang ab. Beträge nenne ich hier nicht.
+**Was kostet die Einrichtung?** Das hängt vom Umfang ab. Beträge nenne ich hier nicht. Welche Punkte einen Auftrag größer oder kleiner machen, steht in [Shopify-Shop erstellen lassen: Wovon die Kosten abhängen](/de/blog/shopify-shop-erstellen-lassen-kosten).
 
 ## Wie steht es um Ihren Shop?
 

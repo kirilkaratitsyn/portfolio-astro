@@ -129,7 +129,7 @@ You can set up collections and standard filters yourself. Help is worth it when:
 - metafields for filters first have to be set up and filled in,
 - a large catalogue needs a new structure.
 
-That's often part of a [Shopify redesign](/services/shopify-redesign). Related: [Shopify theme customization](/blog/shopify-theme-customization).
+That's often part of a [Shopify redesign](/services/shopify-redesign). Related: [Shopify theme customization](/blog/shopify-theme-customization). If collections are only one of several weak spots, start with [hiring someone to optimize your Shopify store](/blog/shopify-shop-optimieren-lassen).
 
 ## Frequently asked questions
 

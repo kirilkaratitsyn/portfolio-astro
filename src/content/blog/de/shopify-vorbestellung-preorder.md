@@ -101,7 +101,7 @@ Die Pre-Order-App installieren und konfigurieren können Sie selbst. Hilfe lohnt
 - Produktseite, Kaufoptionen und Hinweise zur Lieferzeit sollen zusammenspielen (siehe [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization)).
 - Zahlungsarten und Märkte müssen neu geplant werden (siehe [Shopify Markets](/de/blog/shopify-markets-mehrere-laender)).
 
-Danach gehört die Einrichtung zur laufenden Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Danach gehört die Einrichtung zur laufenden Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung). Hakt es auf der Produktseite nicht nur bei Vorbestellungen, lesen Sie in [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen), was zu einer Optimierung gehört.
 
 ## Häufige Fragen
 

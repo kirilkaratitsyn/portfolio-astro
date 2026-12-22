@@ -142,7 +142,7 @@ Related: [Customizing a Shopify theme](/blog/shopify-theme-customization) and [C
 
 **Can I hide sold-out products?** Yes, through collection conditions, apps or [Shopify workflow automation with Flow](/blog/shopify-flow-automatisierung). Tracking has to be on.
 
-**What does the setup cost?** That depends on the scope. I do not name amounts here.
+**What does the setup cost?** That depends on the scope. I do not name amounts here. What makes a Shopify project larger or smaller is in [what it costs to have a Shopify store built](/blog/shopify-shop-erstellen-lassen-kosten).
 
 ## What about your store?
 

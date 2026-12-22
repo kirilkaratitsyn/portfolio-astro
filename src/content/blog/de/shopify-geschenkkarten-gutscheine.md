@@ -132,7 +132,7 @@ Ein Geschenkkarten-Produkt legen Sie selbst an. Hilfe lohnt sich in diesen Fäll
 - Karten müssen in **mehreren Märkten und Währungen** laufen.
 - Die Einlösung soll unter Bedingungen eingeschränkt werden.
 
-Für das automatische Ausstellen nach einer Bestellung empfiehlt die Hilfe [Shopify Flow](/de/blog/shopify-flow-automatisierung). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
+Für das automatische Ausstellen nach einer Bestellung empfiehlt die Hilfe [Shopify Flow](/de/blog/shopify-flow-automatisierung). Danach gehört das Setup in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung). Für einzelne Änderungen am Theme oder an den Vorlagen können Sie mich als [Shopify-Freelancer](/de/services/shopify-freelancer) beauftragen.
 
 ## Häufige Fragen
 

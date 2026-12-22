@@ -104,7 +104,7 @@ Verwandt: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization),
 
 **Kann ich eine versendete Bestellung stornieren?** Nein, aber Sie können voll oder teilweise erstatten.
 
-**Was kostet die Einrichtung?** Das hängt vom Umfang ab. Beträge nenne ich hier nicht.
+**Was kostet die Einrichtung?** Das hängt vom Umfang ab. Beträge nenne ich hier nicht. Was den Aufwand bei Shopify-Projekten bestimmt, lesen Sie in [Shopify-Shop erstellen lassen: Wovon die Kosten abhängen](/de/blog/shopify-shop-erstellen-lassen-kosten).
 
 ## Wie steht es um Ihren Shop?
 

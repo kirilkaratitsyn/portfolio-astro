@@ -126,7 +126,7 @@ Die Texte schreibt kein Entwickler, das ist Sache von Anwalt oder Rechtstexte-An
 - Theme-eigene Links auf Versand- oder Rückgabetexte sollen geändert werden.
 - Die Texte ziehen bei einer Migration aus einem anderen System mit.
 
-Dazu kommt laufende Pflege: Texte veralten, sobald sich Versand, Märkte oder Rückgaberegeln ändern. Mehr in [Shopify Wartung: Was die Plattform übernimmt](/de/blog/shopify-wartung-betreuung).
+Dazu kommt laufende Pflege: Texte veralten, sobald sich Versand, Märkte oder Rückgaberegeln ändern. Mehr in [Shopify Wartung: Was die Plattform übernimmt](/de/blog/shopify-wartung-betreuung). Entsteht der Shop gerade erst, planen Sie Footer, Menüs und Sprachversionen der Texte gleich mit ein, siehe [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
 
 ## Häufige Fragen
 

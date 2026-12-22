@@ -114,7 +114,7 @@ You set up the basics yourself. Help is worthwhile in these cases:
 - variants taken over from another system,
 - apps and theme have to work together.
 
-Related: [Customizing a Shopify theme](/blog/shopify-theme-customization) and [Managing inventory in Shopify](/blog/shopify-lagerbestand-verwalten). For ongoing upkeep: [Shopify maintenance](/blog/shopify-wartung-betreuung).
+Related: [Customizing a Shopify theme](/blog/shopify-theme-customization) and [Managing inventory in Shopify](/blog/shopify-lagerbestand-verwalten). For ongoing upkeep: [Shopify maintenance](/blog/shopify-wartung-betreuung). For a single change to the theme you can hire me as a [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 

@@ -1,10 +1,10 @@
 ---
 publishedAt: 2026-11-27
 title: "Setting up a Shopify newsletter: sign-ups, double opt-in and Shopify Messaging"
-seoTitle: "Shopify newsletter setup: sign-up forms and double opt-in"
+seoTitle: "Shopify double opt-in and newsletter signup form: setup"
 date: 27 November 2026
 readingTime: 7 min
-excerpt: "How to set up a newsletter in Shopify: where customers sign up, how to turn on double opt-in for Germany and the EU, what Shopify Messaging (formerly Shopify Email) does and what to check before your first campaign."
+excerpt: "Add a newsletter signup form to your Shopify store and turn on double opt-in: where the settings are, what the checkout checkbox does and why confirmation emails go missing."
 image: /og/projects/jula-bloom.jpg
 topic: build
 tags:
@@ -102,7 +102,7 @@ For [Jula Bloom](/projects/jula-bloom) I added a Klaviyo signup in the footer an
 
 ## A newsletter signup that fits your store
 
-Send me your store's address for the [free shop check](#contact): I look at where customers can sign up, whether the checkbox and confirmation are right and whether the pop-up slows the page. Setup and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung).
+Send me your store's address for the [free shop check](#contact): I look at where customers can sign up, whether the checkbox and confirmation are right and whether the pop-up slows the page. Setup and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung). If you only need the form or the pop-up changed once, you can hire me as a [Shopify freelancer](/services/shopify-freelancer).
 
 **Read next:** [Shopify abandoned checkouts](/blog/shopify-abgebrochene-checkouts) · [Shopify email notifications](/blog/shopify-email-benachrichtigungen) · [Shopify cookie banner and privacy](/blog/shopify-cookie-banner-datenschutz) · [Shopify Analytics and reports](/blog/shopify-analytics-berichte)
 
