@@ -4,7 +4,7 @@ title: "Shopify cookie banner and privacy policy: what the settings do and what 
 seoTitle: "Shopify cookie banner: consent settings and privacy policy"
 date: 23 October 2026
 readingTime: 8 min
-excerpt: "Shopify cookie banner and privacy policy: where to set them, what the automated settings cover and when you need a third-party banner."
+excerpt: "Shopify cookie banner and cookie consent: where to turn it on under Customer privacy, what the automated settings cover and when you need a third-party banner."
 image: /og/projects/marinepatches.jpg
 topic: build
 tags:
@@ -16,7 +16,7 @@ tags:
 
 Shopify ships its own settings for the cookie banner and the privacy policy, and on new stores they are already switched on. What stays open is what these settings cover and what you have to check yourself once apps, pixels or tracking tools are involved.
 
-Short answer: the cookie banner sits under Settings > Customer privacy. With active markets in the EEA or the United Kingdom, Shopify configures it automatically, but it only governs Shopify's own tools.
+Short answer: the Shopify cookie banner and the cookie consent settings sit under Settings > Customer privacy. With active markets in the EEA or the United Kingdom, Shopify configures it automatically, but it only governs Shopify's own tools.
 
 ## A note on scope
 
@@ -109,13 +109,15 @@ Any merchant can handle the admin settings alone. Help is worthwhile in these ca
 - Consent Mode has to run through your own Tag Manager.
 - You want to know which scripts still load before consent.
 
-Every additional app and every script in the page source also costs load time, more in [Hiring Someone to Optimize Your Shopify Store](/blog/shopify-shop-optimieren-lassen).
+Every additional app and every script in the page source also costs load time, more in [Hiring Someone to Optimize Your Shopify Store](/blog/shopify-shop-optimieren-lassen). For a single job, such as connecting a third-party banner, you can hire me as a [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 
 **How do I turn on the cookie banner in Shopify?** Under Settings > Customer privacy. Publish the privacy policy first: per the help, the banner can only be switched on after that. Regions, texts, colors and position can be adjusted, with a preview.
 
 **Do I need a cookie banner?** According to the Shopify help, the banner is meant for regions that require consent before data is collected: the EEA countries and the United Kingdom. In the United States it is off by default, the help says. Whether your store needs one is a legal question.
+
+**Do I need an app for cookie consent in Shopify?** Not for Shopify's own tools: the built-in banner governs those. A consent app comes into play when other pixels or apps set cookies. According to the help, the regions in the app and in the admin then have to match.
 
 **Is Shopify's banner enough?** According to the help, only for Shopify's own tools. Additional pixels or apps that set cookies themselves may need a second tool or custom logic.
 

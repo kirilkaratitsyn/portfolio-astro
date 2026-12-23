@@ -43,6 +43,7 @@ caseText:
 articleSlug: shopify-freelancer-oder-agentur
 alsoArticles:
   - shopify-relaunch-theme-wechsel
+  - shopify-shop-erstellen-lassen-kosten
 faq:
   - q: "Sind Sie eine Agentur in Osnabrück?"
     a: "Nein. Ich arbeite allein von Bad Bentheim aus: Wer das Erstgespräch führt, baut auch den Shop. Ein Treffen in Osnabrück ist nach Absprache möglich."

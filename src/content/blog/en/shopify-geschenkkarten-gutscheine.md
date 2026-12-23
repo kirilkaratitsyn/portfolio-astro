@@ -146,7 +146,7 @@ For issuing cards automatically after an order the help recommends [Shopify work
 
 **Can a gift card pay for a subscription?** The first payment yes, recurring payments no.
 
-**What does the setup cost?** That depends on the scope. I do not name amounts here.
+**What does the setup cost?** That depends on the scope. I do not name amounts here. If the gift cards are part of a new store, [what the cost of a Shopify store depends on](/blog/shopify-shop-erstellen-lassen-kosten) lists the points that count.
 
 ## What about your store?
 

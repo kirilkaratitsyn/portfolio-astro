@@ -42,6 +42,7 @@ caseText:
 articleSlug: slow-shopify-store
 alsoArticles:
   - shopify-wartung-betreuung
+  - shopify-shop-optimieren-lassen
 faq:
   - q: "Sind Sie in Rheine ansässig?"
     a: "Nein, ich arbeite in Bad Bentheim. Die Zusammenarbeit läuft per Videocall und E-Mail, ein Treffen in Rheine ist nach Absprache möglich."

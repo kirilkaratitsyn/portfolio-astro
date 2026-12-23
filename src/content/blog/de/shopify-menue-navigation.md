@@ -94,7 +94,7 @@ Wie viele Einträge sinnvoll sind, hängt vom Sortiment ab. Die Hilfe gibt als B
 
 ## Wie ich es handhabe
 
-Der [kostenlose Shop-Check](#contact) läuft nur über öffentlich sichtbare Daten. Menüs sehe ich dabei so, wie Besucher sie sehen: Header und Footer am Desktop und am Handy, Dropdowns, Links, die ins Leere führen. Das Menü im Admin sehe ich dabei nicht. Wenn ein Menü Umbau am Theme braucht, etwa eine zusätzliche Menüleiste oder ein Dropdown, das mobil nicht funktioniert, ist das ein Fall für die [Shopify Theme-Anpassung und das Redesign](/de/services/shopify-redesign).
+Der [kostenlose Shop-Check](#contact) läuft nur über öffentlich sichtbare Daten. Menüs sehe ich dabei so, wie Besucher sie sehen: Header und Footer am Desktop und am Handy, Dropdowns, Links, die ins Leere führen. Das Menü im Admin sehe ich dabei nicht. Wenn ein Menü Umbau am Theme braucht, etwa eine zusätzliche Menüleiste oder ein Dropdown, das mobil nicht funktioniert, ist das ein Fall für die [Shopify Theme-Anpassung und das Redesign](/de/services/shopify-redesign). Geht es nur um eine einzelne Korrektur am Menü, können Sie mich als [Shopify-Freelancer](/de/services/shopify-freelancer) beauftragen.
 
 ## Häufige Fragen
 

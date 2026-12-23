@@ -44,6 +44,7 @@ caseText:
 articleSlug: shopify-b2b-wholesale
 alsoArticles:
   - shopify-markets-mehrere-laender
+  - shopify-shop-erstellen-lassen-kosten
 faq:
   - q: "Sitzen Sie in Gronau?"
     a: "Nein, in Bad Bentheim. Die Arbeit läuft per Videocall und E-Mail, ein Treffen in Gronau ist nach Absprache möglich."

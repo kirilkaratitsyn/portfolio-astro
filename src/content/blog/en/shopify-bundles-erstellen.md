@@ -109,7 +109,7 @@ A fixed set or a multipack you create yourself in the app. Help is worthwhile wh
 - the checkout first has to be moved off `checkout.liquid`,
 - bundle logic and discounts should fit together.
 
-How customisations stay maintainable is in [Customizing a Shopify theme](/blog/shopify-theme-customization). After that the setup belongs in the ongoing upkeep, see [Shopify maintenance](/blog/shopify-wartung-betreuung).
+How customisations stay maintainable is in [Customizing a Shopify theme](/blog/shopify-theme-customization). After that the setup belongs in the ongoing upkeep, see [Shopify maintenance](/blog/shopify-wartung-betreuung). If the product page has more weak spots than the bundle, read what belongs to [optimizing a Shopify store](/blog/shopify-shop-optimieren-lassen).
 
 ## Frequently asked questions
 

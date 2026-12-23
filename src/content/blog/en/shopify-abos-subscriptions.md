@@ -145,7 +145,7 @@ After that the setup belongs in the ongoing upkeep, see [Shopify maintenance](/b
 
 **Can I remove the subscription notice in the checkout?** No, not on any plan. Individual parts can be edited, some only with Shopify Plus.
 
-**What does the setup cost?** That depends on the scope. I do not name amounts here.
+**What does the setup cost?** That depends on the scope. I do not name amounts here. Which points make a project bigger or smaller is covered in [the cost of having a Shopify store built](/blog/shopify-shop-erstellen-lassen-kosten).
 
 ## What about your store?
 

@@ -124,7 +124,7 @@ You set logo, color and sender yourself. Help is worthwhile when:
 - custom templates need updating after a change to exchanges or returns,
 - a webhook should hand orders to accounting or the warehouse.
 
-Related topics: [Customizing a Shopify theme](/blog/shopify-theme-customization), [Customizing the Shopify checkout](/blog/shopify-checkout-anpassen) and, for ongoing upkeep, [Shopify maintenance](/blog/shopify-wartung-betreuung).
+Related topics: [Customizing a Shopify theme](/blog/shopify-theme-customization), [Customizing the Shopify checkout](/blog/shopify-checkout-anpassen) and, for ongoing upkeep, [Shopify maintenance](/blog/shopify-wartung-betreuung). If only one template needs rebuilding, you can hire me for that as a [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 

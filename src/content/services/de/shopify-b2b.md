@@ -43,7 +43,10 @@ faq:
     a: "Ja, mit Shopify Functions auf dem Server. Ein im Theme verstecktes Feld reicht nicht."
   - q: "Muss ich Händlerkonten von Hand anlegen?"
     a: "Nicht unbedingt. Bei Orska Rituals entsteht das Firmenkonto automatisch, sobald ein Profi freigegeben ist."
+  - q: "Was kostet es, Shopify B2B einrichten zu lassen?"
+    a: "Das hängt vom Umfang ab: Preisregeln, Quick Order, Mindestmengen, Freigabe der Händlerkonten. Nach dem Briefing bekommen Sie ein Angebot zum Festpreis."
 articleSlug: shopify-b2b-wholesale
 alsoArticles:
   - shopify-plus-wann-lohnt
+  - shopify-shop-erstellen-lassen-kosten
 ---
