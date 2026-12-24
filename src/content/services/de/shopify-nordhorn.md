@@ -45,6 +45,7 @@ articleSlug: shopify-shop-erstellen-lassen-kosten
 alsoArticles:
   - shopify-markets-mehrere-laender
   - woocommerce-to-shopify
+  - shopify-shop-optimieren-lassen
 faq:
   - q: "Sitzen Sie in Nordhorn?"
     a: "Nein, ich arbeite von Bad Bentheim aus. Bei der Funduino GmbH arbeite ich in Nordhorn; ein Treffen dort ist nach Absprache möglich."

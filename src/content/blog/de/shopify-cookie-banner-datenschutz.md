@@ -106,7 +106,7 @@ Die Einstellungen im Admin schafft jeder Händler allein. Hilfe lohnt sich in di
 - Der Consent Mode muss über einen eigenen Tag Manager laufen.
 - Sie wollen wissen, welche Skripte vor der Einwilligung noch laden.
 
-Jede zusätzliche App und jedes Skript im Quelltext kostet außerdem Ladezeit, mehr dazu in [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen).
+Jede zusätzliche App und jedes Skript im Quelltext kostet außerdem Ladezeit, mehr dazu in [Shopify-Shop optimieren lassen](/de/blog/shopify-shop-optimieren-lassen). Für eine einzelne Aufgabe, etwa das Einbinden eines Drittanbieter-Banners, können Sie mich als [Shopify-Freelancer](/de/services/shopify-freelancer) beauftragen.
 
 ## Häufige Fragen
 

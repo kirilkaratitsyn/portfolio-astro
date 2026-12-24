@@ -42,6 +42,7 @@ caseText:
 articleSlug: shopify-shop-erstellen-lassen-kosten
 alsoArticles:
   - shopify-freelancer-oder-agentur
+  - shopify-shop-optimieren-lassen
 faq:
   - q: "Haben Sie ein Büro in Lingen?"
     a: "Nein, ich arbeite von Bad Bentheim aus, per Videocall und E-Mail. Ein Treffen in Lingen ist nach Absprache möglich."

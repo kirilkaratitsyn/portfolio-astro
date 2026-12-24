@@ -45,6 +45,7 @@ articleSlug: shopify-wartung-betreuung
 alsoArticles:
   - shopify-shop-erstellen-lassen-kosten
   - woocommerce-to-shopify
+  - shopify-shop-optimieren-lassen
 faq:
   - q: "Kommen Sie zu uns ins Emsland?"
     a: "Ich arbeite von Bad Bentheim aus, die Projekte laufen remote per Videocall und E-Mail. Ein Termin im südlichen Emsland ist nach Absprache möglich."

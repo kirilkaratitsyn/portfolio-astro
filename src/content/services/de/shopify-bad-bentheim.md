@@ -42,6 +42,8 @@ caseText:
   - "Zuerst ein Blueprint jeder Seite, dann neue Startseite, Kollektions- und Produktseiten, alle für das Smartphone abgestimmt."
   - "Vom Kunden mit 5,0 auf Upwork bewertet."
 articleSlug: shopify-shop-erstellen-lassen-kosten
+alsoArticles:
+  - shopify-shop-optimieren-lassen
 faq:
   - q: "Sitzen Sie in Bad Bentheim?"
     a: "Ja, ich arbeite von Bad Bentheim aus, auf Deutsch oder Englisch, meist remote per Videocall und E-Mail. Ein Treffen in Bad Bentheim ist nach Absprache möglich."
