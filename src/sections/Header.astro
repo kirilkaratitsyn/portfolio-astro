@@ -4,9 +4,11 @@ import CalButton from '../components/CalButton.astro';
 import Icon from '../components/Icon.astro';
 import MegaMenu from '../components/MegaMenu.astro';
 import SearchDialog from '../components/SearchDialog.astro';
+import WhatsAppIcon from '../components/WhatsAppIcon.astro';
 import markDisc from '../assets/brand/mark-disc.png';
 import { SWITCHER_LOCALES, localizePath, useTranslations, type Locale } from '../i18n';
 import { getPosts, getWorks } from '../lib/content';
+import { WHATSAPP_URL } from '../lib/person';
 import { getServiceRows } from '../lib/services';
 
 interface Props {
@@ -86,6 +88,10 @@ const pill = 'rounded-full bg-white/95';
     <MegaMenu locale={locale} />
 
     <div class="pointer-events-auto flex items-center gap-1.5 md:gap-2">
+      <!-- Phones and small tablets have no room for it here: on phones it sits by the sticky button (sections/Contact.astro) and in the menu. -->
+      <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label={t.header.whatsapp} title={t.header.whatsapp} class={`hidden size-12 shrink-0 items-center justify-center text-ink hover:text-blue-deep lg:inline-flex ${pill}`}>
+        <WhatsAppIcon size={20} />
+      </a>
       <CalButton class="whitespace-nowrap rounded-full bg-blue-deep px-3.5 py-3 text-sm font-medium text-white md:inline-flex md:h-12 md:items-center md:gap-1.5 md:px-[22px] md:py-0 md:text-[15px]">
         {t.header.bookCall}<span class="hidden md:inline" aria-hidden="true"> ↗</span>
       </CalButton>
@@ -146,6 +152,9 @@ const pill = 'rounded-full bg-white/95';
   <CalButton class="menu-item mt-10 inline-flex rounded-full bg-blue-deep px-7 py-4 text-lg font-semibold text-white" style={`--i:${links.length + 2}`}>
     {t.header.bookCall}
   </CalButton>
+  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" class="menu-item mt-4 flex w-fit items-center gap-2.5 py-2 text-lg font-medium" style={`--i:${links.length + 3}`}>
+    <WhatsAppIcon size={22} />{t.header.whatsapp}
+  </a>
 </div>
 
 <script>

@@ -1,5 +1,5 @@
 // The contact forms (sections/Contact.astro, pages/de/website-fuer-autohaendler.astro): every form[data-contact-form].
-import { track } from '../lib/track';
+import { leadEvent, track } from '../lib/track';
 import { source } from '../lib/source';
 
 // Sends the form without leaving the page, and says how it went. The page and the utm_* of its address go along,
@@ -114,6 +114,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
       form.reset();
       say('[data-form-sent]');
       track('form_sent');
+      leadEvent('form');
     } catch {
       say('[data-form-failed]');
     } finally {

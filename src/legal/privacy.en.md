@@ -17,6 +17,8 @@ If you email me, I process what you send (name, email address, message) to answe
 
 **Call back.** If you tick the box asking me to call you, the website also sends your phone number. I use it only to call you back about this enquiry. The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time, for example by email to kiril@karatitsyn.com; after that I will not call you. Without the tick, no phone number reaches me.
 
+**WhatsApp.** The WhatsApp button is a plain link; a connection to WhatsApp (WhatsApp Ireland Limited, Merrion Road, Dublin 4, Ireland) is made only when you click it. If you write to me there, I process your phone number, your profile name and the message to answer your enquiry. The legal basis is Art. 6(1)(b) GDPR, otherwise Art. 6(1)(f) GDPR (my interest in answering enquiries). WhatsApp processes data under its own responsibility, including in the USA. Details: https://www.whatsapp.com/legal/privacy-policy-eea. If you do not want this, please email me instead.
+
 ## 4. Booking a call via Cal.com
 
 You can book an introductory call through Cal.com (Cal.com, Inc., USA). The website loads the Cal.com booking window only when you click a booking button; at that point your IP address and device information are sent to Cal.com. When you book, Cal.com processes what you enter (name, email address, notes, chosen time). The website also passes the campaign tags (utm parameters), the website that linked here and the first page visited to the booking window, so I can see how a booking came about.
@@ -73,4 +75,4 @@ You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (A
 
 You may also lodge a complaint with a data protection supervisory authority, for example the one responsible for me: Die Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover, Germany, https://www.lfd.niedersachsen.de
 
-Last updated: 18 December 2026
+Last updated: 24 December 2026

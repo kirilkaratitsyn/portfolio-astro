@@ -26,6 +26,8 @@ export const PERSON = {
 // directories and the footer must say the same. No rating: Upwork reviews may not be marked up as the site's own.
 export const BUSINESS_ID = `${SITE_URL}#business`;
 export const PHONE = '+49 175 8772778';
+/** WhatsApp chat on the same number; a plain link, nothing loads from WhatsApp until it is clicked. */
+export const WHATSAPP_URL = `https://wa.me/${PHONE.replace(/\D/g, '')}`;
 export const EMAIL = 'kiril@karatitsyn.com';
 export const BUSINESS = {
   '@type': 'ProfessionalService',

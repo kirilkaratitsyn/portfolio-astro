@@ -14,7 +14,7 @@ import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
 const TO = process.env.CONTACT_TO || 'kiril@karatitsyn.com';
 const FROM = process.env.CONTACT_FROM || 'karatitsyn.com <website@updates.karatitsyn.com>';
-const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, source: 60, callback: 5, phone: 40, page: 300, utm: 300, ref: 200, land: 300, lang: 5 };
+const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, source: 60, callback: 5, phone: 40, page: 300, utm: 600, ref: 200, land: 300, lang: 5 };
 
 /** What a visitor sees when the form was sent without scripts (a plain HTML post). */
 const PAGES = {

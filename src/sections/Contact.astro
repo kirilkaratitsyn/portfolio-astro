@@ -3,7 +3,9 @@ import { Image } from 'astro:assets';
 import markDisc from '../assets/brand/mark-disc.png';
 import CalButton from '../components/CalButton.astro';
 import Pebble from '../components/Pebble.astro';
+import WhatsAppIcon from '../components/WhatsAppIcon.astro';
 import { useTranslations, type Locale } from '../i18n';
+import { WHATSAPP_URL } from '../lib/person';
 
 interface Props {
   locale: Locale;
@@ -93,7 +95,10 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
 </section>
 
 <!-- Phones: the store check stays one tap away while reading, until the form itself is on screen. -->
-<a href="#shop-check" data-sticky-check class="sticky-check fixed inset-x-4 bottom-4 z-50 flex justify-center rounded-full bg-blue-dark px-6 py-[15px] text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(14,16,24,0.25)] md:hidden" aria-hidden="true" tabindex="-1">{t.contact.shopCheck.cta}</a>
+<div data-sticky-check class="sticky-check fixed inset-x-4 bottom-4 z-50 flex gap-2 md:hidden" inert>
+  <a href="#shop-check" class="flex min-w-0 flex-1 items-center justify-center rounded-full bg-blue-dark px-4 py-[15px] text-center text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(14,16,24,0.25)]">{t.contact.shopCheck.cta}</a>
+  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label={t.header.whatsapp} class="flex size-[54px] shrink-0 items-center justify-center rounded-full bg-white text-ink shadow-[0_10px_30px_rgba(14,16,24,0.25)]"><WhatsAppIcon size={24} /></a>
+</div>
 
 <style>
   details[open] summary span { transform: rotate(45deg); }
@@ -125,8 +130,7 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
       const menuOpen = document.querySelector('[data-menu]')?.classList.contains('is-open');
       const on = window.scrollY > 500 && !reached && !menuOpen && !(consent && !consent.hidden);
       sticky.classList.toggle('is-on', on);
-      sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
-      sticky.tabIndex = on ? 0 : -1;
+      sticky.toggleAttribute('inert', !on);
     };
     addEventListener('scroll', update, { passive: true });
     document.addEventListener('click', () => setTimeout(update, 50));

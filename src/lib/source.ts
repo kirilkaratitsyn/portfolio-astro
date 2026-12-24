@@ -1,5 +1,5 @@
 // Where a visitor came from, so a form message or a booking shows its channel. Read from the address of the page the
-// visit started on (utm_source, utm_medium, utm_campaign) and from the site that linked to it. Nothing is kept on the
+// visit started on (utm_source, medium, campaign, content, term) and from the site that linked to it. Nothing is kept on the
 // device without consent: only after "Accept" in the cookie notice is the first page's source remembered for the rest of
 // the visit (session storage, entry `first-touch`, gone when the tab closes); without it, only the current page counts.
 // No identifiers, no form input: just the campaign tags, the referring site and the first path. See the privacy policy.
@@ -10,7 +10,7 @@ import { allows } from './consent';
 export type Source = { utm: string; ref: string; land: string; oppref?: string };
 
 const KEY = 'first-touch';
-const UTM = ['utm_source', 'utm_medium', 'utm_campaign'];
+const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
 // Any "Accept" counts: remembering the source was part of the question from the start.
 const consented = () => allows('clarity');

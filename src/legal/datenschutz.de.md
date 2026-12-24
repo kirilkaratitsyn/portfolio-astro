@@ -17,6 +17,8 @@ Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben (Name, E-Mail-Ad
 
 **Rückruf.** Wenn Sie im Formular ankreuzen, dass ich Sie anrufen soll, schickt die Website auch Ihre Telefonnummer mit. Ich nutze sie nur, um Sie zu dieser Anfrage zurückzurufen. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit widerrufen, etwa per E-Mail an kiril@karatitsyn.com; danach rufe ich Sie nicht mehr an. Ohne das Häkchen erreicht mich keine Telefonnummer.
 
+**WhatsApp.** Der WhatsApp-Button ist ein einfacher Link; erst wenn Sie ihn anklicken, wird eine Verbindung zu WhatsApp (WhatsApp Ireland Limited, Merrion Road, Dublin 4, Irland) aufgebaut. Schreiben Sie mir dort, verarbeite ich Ihre Telefonnummer, Ihren Profilnamen und den Inhalt der Nachricht, um Ihre Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, sonst Art. 6 Abs. 1 lit. f DSGVO (mein Interesse, Anfragen zu beantworten). WhatsApp verarbeitet dabei Daten in eigener Verantwortung, auch in den USA. Details: https://www.whatsapp.com/legal/privacy-policy-eea. Wenn Sie das nicht möchten, schreiben Sie mir bitte per E-Mail.
+
 ## 4. Terminbuchung über Cal.com
 
 Für ein Erstgespräch können Sie über Cal.com einen Termin buchen (Cal.com, Inc., USA). Erst wenn Sie auf einen Buchungsbutton klicken, lädt die Website das Buchungsfenster von Cal.com; dabei werden Ihre IP-Adresse und Geräteinformationen an Cal.com übertragen. Bei der Buchung verarbeitet Cal.com die Angaben, die Sie eintragen (Name, E-Mail-Adresse, Notizen, gewählter Termin). Mit dem Buchungsfenster übergibt die Website außerdem die Kampagnen-Angaben (utm-Parameter), die Website, die auf diese Website verlinkt hat, und die erste aufgerufene Seite, damit ich sehe, über welchen Weg eine Buchung kam.
@@ -73,4 +75,4 @@ Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Lösch
 
 Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der für mich zuständigen: Die Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover, https://www.lfd.niedersachsen.de
 
-Stand: 18.12.2026
+Stand: 24.12.2026

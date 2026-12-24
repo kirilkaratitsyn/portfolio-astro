@@ -93,6 +93,14 @@ const { locale, path } = seo;
             hideEventTypeDetails: true,
             layout: 'month_view',
           });
+          // A confirmed booking, once per popup booking: older and newer Cal.com versions name the event differently.
+          let last = 0;
+          const booked = () => {
+            if (Date.now() - last < 10000) return;
+            last = Date.now();
+            d.dispatchEvent(new CustomEvent('cal-booked'));
+          };
+          for (const action of ['bookingSuccessfulV2', 'bookingSuccessful']) C.Cal.ns[NS]('on', { action, callback: booked });
         }
         const button = (e) => e.target instanceof Element && e.target.closest('[data-cal-link]');
         d.addEventListener('click', (e) => {
