@@ -17,6 +17,8 @@ If you email me, I process what you send (name, email address, message) to answe
 
 **Call back.** If you tick the box asking me to call you, the website also sends your phone number. I use it only to call you back about this enquiry. The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time, for example by email to kiril@karatitsyn.com; after that I will not call you. Without the tick, no phone number reaches me.
 
+**Evaluating enquiries.** For each form enquiry I store in a Google Sheet (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) the date, the kind of enquiry, the page, the campaign tags (utm parameters), a random number and my note on whether the enquiry fits. Name, email address, phone number, store address and message are not in it. The agency that runs my Google ads can see it too. This shows me which ads bring fitting enquiries; the legal basis is Art. 6(1)(f) GDPR (my interest in effective advertising), and you can object at any time.
+
 **WhatsApp.** The WhatsApp button is a plain link; a connection to WhatsApp (WhatsApp Ireland Limited, Merrion Road, Dublin 4, Ireland) is made only when you click it. If you write to me there, I process your phone number, your profile name and the message to answer your enquiry. The legal basis is Art. 6(1)(b) GDPR, otherwise Art. 6(1)(f) GDPR (my interest in answering enquiries). WhatsApp processes data under its own responsibility, including in the USA. Details: https://www.whatsapp.com/legal/privacy-policy-eea. If you do not want this, please email me instead.
 
 ## 4. Booking a call via Cal.com

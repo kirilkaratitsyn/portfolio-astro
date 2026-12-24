@@ -10,7 +10,7 @@
 // that carries one, so people without JavaScript still get through with one more click, while bots that post straight
 // to this address never do. A token used within seconds, the hidden field, links in the name, XRumer markup, throwaway
 // mail domains and keyboard-mash messages get the usual "thank you" with nothing sent (logged with a reason only).
-import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
+import { createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 
 const TO = process.env.CONTACT_TO || 'kiril@karatitsyn.com';
 const FROM = process.env.CONTACT_FROM || 'karatitsyn.com <website@updates.karatitsyn.com>';
@@ -145,6 +145,22 @@ function drop(request, reason, lang) {
   return answer(request, 200, true, lang);
 }
 
+/** One row per enquiry for the ad agency (Google Sheet, docs/leads-sheet.md): when, which form, which page, which campaign.
+    Never the name, email, phone, shop or message; the number in the email lets Kiril find the enquiry behind a row.
+    LEADS_SHEET_URL empty = off. The visitor's answer does not wait for it, and a failure is only logged. */
+function logLead(id, kind, field) {
+  const url = process.env.LEADS_SHEET_URL;
+  if (!url) return;
+  const utm = new URLSearchParams(field.utm);
+  const row = { id, kind, page: field.page };
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) row[key] = utm.get(key) || '';
+  fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(row), signal: AbortSignal.timeout(15000) })
+    .then(async (response) => {
+      if (!response.ok || (await response.text()).trim() !== 'ok') console.error('contact: leads sheet answered', response.status);
+    })
+    .catch((error) => console.error('contact: leads sheet unreachable', error.name));
+}
+
 export default {
   async fetch(request) {
     // The form's script asks for a token when the visitor starts filling it in.
@@ -199,6 +215,7 @@ export default {
     const source = new URLSearchParams(field.utm).get('utm_source') || refHost;
     const kind = check ? 'Shop-Check' : umzug ? 'Umzug' : 'Anfrage';
     const subject = `${kind}: ${field.shop || field.name || field.email}${source ? ` (via ${source})` : ''}`;
+    const id = randomBytes(3).toString('hex').toUpperCase();
     const text = [
       check ? 'Kostenloser Shop-Check' : umzug ? (field.message.startsWith('Festpreis-Rechner') ? 'Umzug zu Shopify: Preis gesichert' : 'Umzug zu Shopify: Anfrage ohne Rechner') : 'Projektanfrage',
       '',
@@ -211,6 +228,7 @@ export default {
       field.message || '–',
       '',
       `Seite: ${field.page || '–'} (${lang})`,
+      process.env.LEADS_SHEET_URL ? `Nr. in der Tabelle: ${id}` : '',
       field.utm ? `UTM: ${field.utm}` : '',
       field.ref ? `Referrer: ${field.ref}` : '',
       field.land && field.land !== field.page ? `Einstieg: ${field.land}` : '',
@@ -228,6 +246,7 @@ export default {
         console.error('contact: Resend answered', response.status, await response.text());
         return answer(request, 502, false, lang, field.page);
       }
+      logLead(id, kind, field);
       if (ip) sends.set(ip, [...(sends.get(ip) || []), Date.now()]);
     } catch (error) {
       console.error('contact: Resend unreachable', error);
