@@ -110,7 +110,7 @@ There are two ways into the Shopping area.
 
 ## How I handle it
 
-I do not have a Google Shopping case with documented results in my portfolio, and I do not manage ad campaigns. My part is the store itself: policies and footer, shipping profiles, product data with barcodes and metafields, images, and the theme spots where price, shipping and unit price are shown. In the admin I work through a collaborator account with limited permissions; the Google and Merchant Center accounts stay with you.
+I do not have a Google Shopping case with documented results in my portfolio, and I do not manage ad campaigns. My part is the store itself: policies and footer, shipping profiles, product data with barcodes and metafields, images, and the theme spots where price, shipping and unit price are shown. In the admin I work through a collaborator account with limited permissions; the Google and Merchant Center accounts stay with you. What to check in the store before you pay for more traffic is in [getting your Shopify store optimised](/blog/shopify-shop-optimieren-lassen).
 
 ## Frequently asked questions
 

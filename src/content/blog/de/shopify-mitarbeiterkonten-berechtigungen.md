@@ -73,7 +73,7 @@ Freelancer und Agenturen, die als Shopify-Partner arbeiten, bekommen Zugang übe
 - Collaborators brauchen eine sichere Anmeldung, haben keinen Zugriff auf Shopify POS, können nicht Inhaber werden und im einzelnen Shop nicht die Rolle **Administrator** bekommen.
 - Loggt sich ein Collaborator 90 Tage nicht ein, läuft der Zugang automatisch ab. Sie können ihn über **Actions > Reactivate user** wieder freigeben.
 
-Rechnen Sie nicht mit einer Anfrage, oder kennen Sie den Absender nicht, nehmen Sie sie laut Hilfe nicht an. Fragt ein Partner nach Rechten, die Ihnen zu weit gehen, fragen Sie nach dem Grund. Wie Sie einen Auftrag an einen Entwickler insgesamt sicher vergeben, steht in [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization).
+Rechnen Sie nicht mit einer Anfrage, oder kennen Sie den Absender nicht, nehmen Sie sie laut Hilfe nicht an. Fragt ein Partner nach Rechten, die Ihnen zu weit gehen, fragen Sie nach dem Grund. Wie Sie einen Auftrag an einen Entwickler insgesamt sicher vergeben, steht in [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Wie die Zusammenarbeit mit mir abläuft, lesen Sie unter [Shopify Freelancer](/de/services/shopify-freelancer).
 
 ## Wenn jemand das Team verlässt
 

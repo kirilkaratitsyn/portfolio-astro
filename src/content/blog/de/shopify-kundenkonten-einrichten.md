@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-11-28
+updatedAt: 2026-12-25
 title: "Shopify Kundenkonten einrichten: Anmeldung ohne Passwort, Einstellungen und Umstieg von Legacy-Konten"
-seoTitle: "Shopify Kundenkonten einrichten: Login, Einstellungen, Upgrade"
+seoTitle: "Shopify Kundenkonto anlegen und Kunden-Login einrichten"
 date: 28. November 2026
 readingTime: 7 Min
-excerpt: "Shopify Kundenkonten einrichten: wie die Anmeldung ohne Passwort funktioniert, welche Einstellungen unter Customer accounts liegen, was Kunden im Konto selbst erledigen und wie der Umstieg von den alten Legacy-Konten abläuft."
+excerpt: "Shopify Kundenkonten für Ihren Shop einrichten: Login-Link einschalten, Anmeldung per Code statt Passwort, eigene Subdomain und Umstieg von Legacy-Konten. Mit Checkliste für Händler."
 image: /og/projects/petaljet.jpg
 topic: build
 tags:
@@ -14,7 +15,7 @@ tags:
   - Checkout
 ---
 
-Kundenkonten richten Sie in Shopify unter **Settings > Customer accounts** ein: Dort schalten Sie den Login-Link im Shop ein und legen fest, was Kunden im Konto selbst erledigen können. In der aktuellen Version melden sich Kunden ohne Passwort an, mit einem sechsstelligen Code per E-Mail. Die alten Konten mit E-Mail und Passwort heißen jetzt **Legacy customer accounts** und sind laut Shopify-Hilfe abgekündigt. Dieser Artikel zeigt, wo die Einstellungen liegen und wie der Umstieg abläuft. Quelle ist die Shopify-Hilfe, Stand November 2026. Menüs heißen dort englisch, ich nenne sie so. Das ist keine Rechtsberatung.
+Kundenkonten richten Sie in Shopify unter **Settings > Customer accounts** ein: Dort schalten Sie den Login-Link im Shop ein und legen fest, was Kunden im Konto selbst erledigen können. In der aktuellen Version melden sich Kunden ohne Passwort an, mit einem sechsstelligen Code per E-Mail; das Konto entsteht dabei automatisch, Sie müssen es nicht von Hand anlegen. Die alten Konten mit E-Mail und Passwort heißen jetzt **Legacy customer accounts** und sind laut Shopify-Hilfe abgekündigt. Dieser Artikel zeigt, wo die Einstellungen liegen und wie der Umstieg abläuft. Quelle ist die Shopify-Hilfe, Stand November 2026. Menüs heißen dort englisch, ich nenne sie so. Das ist keine Rechtsberatung.
 
 ## Zwei Versionen: neue Kundenkonten und Legacy
 
@@ -121,11 +122,15 @@ Was Sie vor dem Umstieg wissen sollten:
 
 ## Wie ich es handhabe
 
-Einen dokumentierten Umstieg von Legacy-Konten habe ich nicht in meinem Portfolio. Was ich aus Projekten zeigen kann, ist die Arbeit rund um das Konto im Theme: Bei [Petaljet](/de/projects/petaljet), einem Blumen-Großhändler, sehen Preise nur Käufer mit Konto. Bei einem Umstieg ist mein Teil die Sichtung: welche Anpassungen in den alten Templates stecken, was davon eine App ersetzt und was eine eigene Lösung braucht.
+Einen dokumentierten Umstieg von Legacy-Konten habe ich nicht in meinem Portfolio. Was ich aus Projekten zeigen kann, ist die Arbeit rund um das Konto im Theme: Bei [Petaljet](/de/projects/petaljet), einem Blumen-Großhändler, sehen Preise nur Käufer mit Konto. Bei einem Umstieg ist mein Teil die Sichtung: welche Anpassungen in den alten Templates stecken, was davon eine App ersetzt und was eine eigene Lösung braucht. Suchen Sie dafür jemanden, der das Theme prüft und umbaut, finden Sie Ablauf und Leistungen unter [Shopify Freelancer](/de/services/shopify-freelancer).
 
 ## Häufige Fragen
 
 **Wo richte ich in Shopify Kundenkonten ein?** Im Admin unter **Settings > Customer accounts**. Dort schalten Sie **Show sign-in links** ein. Design und Apps stellen Sie im Checkout and accounts editor unter **Settings > Checkout** ein.
+
+**Wo melde ich mich als Händler bei Shopify an?** Nicht über das Kundenkonto, sondern auf der Login-Seite von Shopify: [shopify.com/login](https://www.shopify.com/login). Das Kundenkonto in diesem Artikel ist der Login für Käufer in Ihrem Shop. Zugänge für Ihr Team legen Sie getrennt davon an, siehe [Shopify Mitarbeiterkonten](/de/blog/shopify-mitarbeiterkonten-berechtigungen).
+
+**Wie lege ich ein Kundenkonto in Shopify an?** Von Hand müssen Sie es nicht anlegen. Meldet sich jemand mit einer neuen E-Mail-Adresse an, erstellt Shopify das Kundenprofil automatisch. Wer schon bestellt hat, hat laut Hilfe bereits ein Konto.
 
 **Brauchen Kunden bei Shopify ein Passwort?** In den neuen Kundenkonten nicht. Kunden geben ihre E-Mail-Adresse ein und bekommen einen einmaligen sechsstelligen Code. Nur die alten Legacy-Konten arbeiten mit Passwort.
 

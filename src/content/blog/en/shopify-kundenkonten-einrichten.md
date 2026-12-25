@@ -121,7 +121,7 @@ What to know before you upgrade:
 
 ## How I handle it
 
-I do not have a documented legacy upgrade in my portfolio. What I can show from projects is theme work around the account: at [Petaljet](/projects/petaljet), a flower wholesaler, only buyers with an account see prices. In an upgrade my part is the review: which customisations sit in the old templates, which of them an app replaces and which need a custom solution.
+I do not have a documented legacy upgrade in my portfolio. What I can show from projects is theme work around the account: at [Petaljet](/projects/petaljet), a flower wholesaler, only buyers with an account see prices. In an upgrade my part is the review: which customisations sit in the old templates, which of them an app replaces and which need a custom solution. How such a job runs is described under [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 

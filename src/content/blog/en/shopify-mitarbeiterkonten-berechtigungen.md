@@ -73,7 +73,7 @@ Freelancers and agencies working as Shopify Partners get access through a **coll
 - Collaborators need a secure sign-in, have no access to Shopify POS, can't become the owner and, in a single store, can't get the **Administrator** role.
 - If a collaborator doesn't log in for 90 days, their access expires automatically. You can restore it with **Actions > Reactivate user**.
 
-If you don't expect a request or don't recognise the sender, the Help Center says not to accept it. If a partner asks for permissions that feel too broad, ask why they need them. How to hand a job to a developer safely overall is covered in [Shopify theme customisation](/blog/shopify-theme-customization).
+If you don't expect a request or don't recognise the sender, the Help Center says not to accept it. If a partner asks for permissions that feel too broad, ask why they need them. How to hand a job to a developer safely overall is covered in [Shopify theme customisation](/blog/shopify-theme-customization). How working with me runs is described under [Shopify freelancer](/services/shopify-freelancer).
 
 ## When someone leaves the team
 
