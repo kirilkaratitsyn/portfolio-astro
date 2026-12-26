@@ -1,6 +1,6 @@
 ---
 publishedAt: 2026-10-23
-updatedAt: 2026-12-05
+updatedAt: 2026-12-26
 title: "Shopify Zahlungsarten in Deutschland: Shopify Payments, PayPal, Klarna und was vorher zu klären ist"
 date: 23. Oktober 2026
 readingTime: 6 Min
@@ -111,6 +111,8 @@ Zum Aktivieren der Zahlungsarten brauchen Sie in der Regel keinen. Hilfe lohnt s
 - Ein bestehender Shop soll den Zahlungsanbieter wechseln, etwa beim Umzug von einem anderen System (siehe [WooCommerce zu Shopify](/de/blog/woocommerce-to-shopify)).
 - Mehrere Märkte und Währungen kommen zusammen.
 
+Solche Aufgaben übernehme ich als [Shopify-Freelancer](/de/services/shopify-freelancer).
+
 Wer dabei zuständig ist, erklärt [Shopify Hilfe: Wann das Help Center reicht](/de/blog/shopify-help).
 
 ## Häufige Fragen
@@ -120,6 +122,12 @@ Wer dabei zuständig ist, erklärt [Shopify Hilfe: Wann das Help Center reicht](
 **Kann ich PayPal und Shopify Payments gleichzeitig anbieten?** Ja. Ist Shopify Payments Ihr Hauptanbieter, sind PayPal-Transaktionen laut Hilfe von den Transaktionsgebühren für Drittanbieter ausgenommen.
 
 **Gibt es Kauf auf Rechnung?** Klarna nennt laut Hilfe Rechnung als eine Option. Ob sie angezeigt wird, hängt von Land, Kundenstandort und Währung ab.
+
+**Was ist Shopify Payments?** Die Zahlungsabwicklung von Shopify selbst. Zahlungen und Bestellungen verwalten Sie laut Hilfe direkt im Shopify-Admin, ein eigenes Konto bei einem externen Zahlungsanbieter ist dafür nicht nötig.
+
+**Kann ich in Shopify Lastschrift anbieten?** SEPA-Lastschrift als eigene Zahlungsart steht nicht in der Liste, die Shopify für Shopify Payments in Deutschland nennt (geprüft am 26.12.2026). Die Hilfeseite zu Klarna erwähnt Lastschrift: Kunden können dort Raten per Lastschrift oder Kreditkarte zahlen.
+
+**Kann ich Ratenzahlung anbieten?** Ja, über Klarna, sofern Klarna die Option dem Kunden anzeigt. Laut Hilfe gibt es drei zinsfreie Raten und eine Finanzierung mit festen Monatsraten. Welche Option ein Kunde sieht, wird automatisch bestimmt, etwa nach Standort Ihres Shops und Bestellhistorie des Kunden. Klarna erscheint nur, wenn der Kunde an der Kasse seine E-Mail-Adresse angibt, nicht nur die Telefonnummer.
 
 **Was kosten die Zahlungsarten?** Das hängt vom Tarif und vom Anbieter ab.
 

@@ -81,7 +81,7 @@ The result is a short document you understand. The offer is based on it.
 - **A fixed price or clearly bounded milestones after the briefing.** Someone who names a sum without looking at the store does not know it.
 - **Clarity after the handover:** who takes care of updates and small fixes? See [Shopify maintenance and support](/blog/shopify-wartung-betreuung).
 
-Whether a freelancer or an agency fits better is covered in [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur). I am a freelancer myself, so read the comparison with that in mind.
+Whether a freelancer or an agency fits better is covered in [Shopify freelancer or agency](/blog/shopify-freelancer-oder-agentur). I am a freelancer myself, so read the comparison with that in mind; what I take on is listed under [Shopify freelancer](/services/shopify-freelancer).
 
 ## An example from practice: Lineargent
 
