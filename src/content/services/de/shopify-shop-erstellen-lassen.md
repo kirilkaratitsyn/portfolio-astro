@@ -53,7 +53,7 @@ faq:
   - q: "Fertiges Theme oder individuelles Theme?"
     a: "Für die meisten Shops reicht ein Theme aus dem Theme Store, an die Marke angepasst. Ein individuelles Theme lohnt sich bei einem eigenen Figma-Design, das kein Theme sauber abbildet, oder bei Funktionen, die kein Theme mitbringt."
   - q: "Was kostet es, einen Shopify-Shop erstellen zu lassen?"
-    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.000 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.400 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
   - q: "Gehört der Shop danach mir?"
     a: "Ja. Der Shop liegt auf Ihrem eigenen Shopify-Konto, ich arbeite mit einem Mitarbeiterzugang, den Sie jederzeit entziehen können."
   - q: "Was muss ich für den Start mitbringen?"

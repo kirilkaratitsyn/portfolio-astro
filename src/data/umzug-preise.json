@@ -1,10 +1,10 @@
 {
-  "status": "Von Kiril bestätigt am 14.12.2026 (da kviz). Keine USt., § 19 UStG.",
+  "status": "Von Kiril bestätigt am 26.12.2026 (1.400 € bis 100, 1.900 € für 101–500 Produkte). Keine USt., § 19 UStG.",
   "basis": {
-    "price": 1000,
+    "price": 1400,
     "label": "Basis: Umzug zu Shopify",
     "includes": [
-      "bis 500 Produkte mit Bildern",
+      "bis 100 Produkte mit Bildern",
       "Kategorien, Kundenkonten und Bestellungen",
       "Ihr Look in einem Shopify-Theme: Ihre Farben und Schriften, eine Korrekturrunde",
       "301-Weiterleitung für jede alte Adresse",
@@ -36,21 +36,27 @@
   ],
   "products": [
     {
+      "id": "100",
+      "max": 100,
+      "price": 0,
+      "label": "bis 100 Produkte"
+    },
+    {
       "id": "500",
       "max": 500,
-      "price": 0,
-      "label": "bis 500 Produkte"
+      "price": 500,
+      "label": "101–500 Produkte"
     },
     {
       "id": "2000",
       "max": 2000,
-      "price": 200,
+      "price": 700,
       "label": "501–2.000 Produkte"
     },
     {
       "id": "5000",
       "max": 5000,
-      "price": 500,
+      "price": 1000,
       "label": "2.001–5.000 Produkte"
     },
     {

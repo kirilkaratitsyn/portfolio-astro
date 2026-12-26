@@ -1,7 +1,7 @@
 // The fixed price of a move to Shopify (/de/shopify-umzug): one calculation for the quiz in the browser
 // (scripts/umzug.ts) and for the open price list and the worked examples on the page.
 //
-// Numbers in data/umzug-preise.json: Kiril's yes on 14.12.2026. Change
+// Numbers in data/umzug-preise.json: Kiril's yes on 26.12.2026. Change
 // prices there, not here. An item with `price` adds to the total; an `individual` one (over 5,000 products, another
 // ERP, configurator or subscriptions) turns the result into "Preis nach kurzem Check": no total on screen, the lead
 // is still collected.

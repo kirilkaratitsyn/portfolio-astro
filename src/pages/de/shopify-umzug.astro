@@ -73,7 +73,7 @@ const structuredData = {
       serviceType: 'E-commerce platform migration',
       areaServed: { '@type': 'Country', name: 'Deutschland' },
       provider: BUSINESS,
-      offers: { '@type': 'Offer', price: PRICES.basis.price, priceCurrency: 'EUR', description: 'Basispreis bis 500 Produkte, keine Umsatzsteuer nach § 19 UStG' },
+      offers: { '@type': 'Offer', price: PRICES.basis.price, priceCurrency: 'EUR', description: 'Basispreis bis 100 Produkte, keine Umsatzsteuer nach § 19 UStG' },
     },
     {
       '@type': 'FAQPage',
@@ -387,7 +387,7 @@ const choice = 'flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl 
         <table class="w-full overflow-hidden rounded-[28px] bg-white text-left text-[16px]">
           <caption class="sr-only">Preisliste Umzug zu Shopify</caption>
           <tbody>
-            <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-semibold sm:px-6">{PRICES.basis.label}, bis 500 Produkte</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6 font-semibold">{formatEuro(PRICES.basis.price)}</td></tr>
+            <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-semibold sm:px-6">{PRICES.basis.label}, bis 100 Produkte</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6 font-semibold">{formatEuro(PRICES.basis.price)}</td></tr>
             {PRICES.products.slice(1).map((p) => <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{p.label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">{optionPrice(p)}</td></tr>)}
             <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{PRICES.variants[1].label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">{priceText(PRICES.variants[1])}</td></tr>
             <tr class="border-b border-line"><th scope="row" class="py-4 pl-4 font-normal sm:px-6">{PRICES.language.label}</th><td class="whitespace-nowrap px-4 py-4 text-right sm:px-6">+{formatEuro(PRICES.language.price)}</td></tr>
