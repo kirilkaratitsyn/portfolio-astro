@@ -126,6 +126,8 @@ A developer does not write the texts. That is for a lawyer or a provider of lega
 - A theme's own links to shipping or return texts should be changed.
 - The texts are carried over in a migration from another system.
 
+If the store itself is still to be built, plan menus, footer and policy pages from the start: [having a Shopify store built](/services/shopify-shop-erstellen-lassen).
+
 Ongoing upkeep belongs here too: texts go stale as soon as shipping, markets or return rules change. More in [Shopify maintenance: what the platform handles](/blog/shopify-wartung-betreuung).
 
 ## Frequently asked questions

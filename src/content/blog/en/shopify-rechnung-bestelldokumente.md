@@ -1,10 +1,11 @@
 ---
 publishedAt: 2026-10-23
-updatedAt: 2026-12-06
+updatedAt: 2026-12-27
 title: "Creating invoices in Shopify: templates, printing and sending to customers"
+seoTitle: "Shopify invoices: create, print and save as PDF"
 date: 23 October 2026
 readingTime: 6 min
-excerpt: "Creating invoices in Shopify: set up a template in the admin, print or save as PDF, send to customers. What is automatic and what to ask your tax adviser."
+excerpt: "Shopify invoices without an app: set up a template in the admin, print it or save it as a PDF. What Shopify invoicing does automatically and what it does not."
 image: /og/projects/orska-rituals.jpg
 topic: build
 tags:
@@ -14,7 +15,7 @@ tags:
   - Orders
 ---
 
-You create an invoice in Shopify directly in the admin, without an app: you set up an invoice template under **Settings** > **Shipping and delivery**, then print the invoice from the order or save it as a PDF. The Shopify Help Center does not describe sending that invoice to the customer automatically.
+You create Shopify invoices directly in the admin, without an app: you set up an invoice template under **Settings** > **Shipping and delivery**, then print each invoice from its order or save it as a PDF. The Shopify Help Center does not describe sending that invoice to the customer automatically.
 
 ## A note on scope
 
@@ -108,6 +109,8 @@ For the first printout and small text changes you do not need one. Help is worth
 - a layout for multi-page invoices,
 - moving templates from an Order Printer app into the admin.
 
+If you want one person to take this on, that is part of my work as a [Shopify freelancer](/services/shopify-freelancer).
+
 How customisations stay maintainable is in [Customizing a Shopify theme](/blog/shopify-theme-customization). Templates then belong in the ongoing upkeep, see [Shopify maintenance](/blog/shopify-wartung-betreuung).
 
 ## Frequently asked questions
@@ -117,6 +120,8 @@ How customisations stay maintainable is in [Customizing a Shopify theme](/blog/s
 **Does Shopify create invoices automatically?** The help describes printing invoices from your orders, one at a time or for several orders together. It does not describe automatic creation after every order on these pages.
 
 **Can Shopify send an invoice to the customer automatically?** The help pages on printing say nothing about it. The order confirmation is sent automatically. **Send invoice** on draft orders sends a link to pay.
+
+**How do I get an invoice from Shopify for my own plan and fees?** That is your Shopify bill, not a customer invoice. According to the help you find it under **Settings** > **Billing**, section **Past bills**: click a bill to see the details and export it. Shopify also emails each bill to the store owner.
 
 **Do I need an app to create invoices?** Not according to the help: templates and printing are part of the admin. The Order Printer apps can no longer be newly installed.
 

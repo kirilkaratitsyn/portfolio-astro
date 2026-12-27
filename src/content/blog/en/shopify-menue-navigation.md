@@ -79,7 +79,7 @@ How many items make sense depends on the range. The Help Center's example is tha
 - Create the collections first, then the menu. The menu reflects the collections, not the other way round.
 - The main menu is not an archive. Rarely used pages belong in the footer.
 - After every rebuild, check the menu on a phone. That's where it's decided whether a drop-down is usable.
-- The menu also helps search engines find your important pages. Whether your store is found there is covered in [Shopify store not found on Google](/blog/shopify-shop-bei-google-nicht-gefunden).
+- The menu also helps search engines find your important pages. Whether your store is found there is covered in [Shopify store not found on Google](/blog/shopify-shop-bei-google-nicht-gefunden). If more than the menu needs work, read [what store optimization covers](/blog/shopify-shop-optimieren-lassen) first.
 
 ## Checklist
 

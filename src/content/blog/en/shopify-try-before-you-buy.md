@@ -90,6 +90,8 @@ You set up the purchase option yourself with an app. Help is worthwhile here:
 - Orders are reconciled with your warehouse or accounting.
 - Several purchase options run side by side.
 
+For tasks like these you can work directly with me as a [Shopify freelancer](/services/shopify-freelancer).
+
 Related: [Customizing a Shopify theme](/blog/shopify-theme-customization), [Customizing Shopify email notifications](/blog/shopify-email-benachrichtigungen) and [Shopify maintenance](/blog/shopify-wartung-betreuung).
 
 ## Frequently asked questions

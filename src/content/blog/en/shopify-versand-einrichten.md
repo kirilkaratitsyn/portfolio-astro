@@ -68,7 +68,7 @@ Check this on your phone too. Next come [Shopify payment methods in Germany](/bl
 
 For zones and rates you usually do not need one. Help is worthwhile with many profiles, with delivery-time and shipping-method logic the default settings cannot express, or when moving from another system ([WooCommerce to Shopify](/blog/woocommerce-to-shopify)).
 
-Who handles what is explained in [Shopify help](/blog/shopify-help). The shipping policy text is generated from the same settings, see [Shopify store policies](/blog/shopify-rechtstexte-richtlinien).
+Who handles what is explained in [Shopify help](/blog/shopify-help). For single tasks like these you can also hire a [Shopify freelancer](/services/shopify-freelancer). The shipping policy text is generated from the same settings, see [Shopify store policies](/blog/shopify-rechtstexte-richtlinien).
 
 ## Frequently asked questions
 

@@ -88,6 +88,8 @@ For a few fields with dynamic sources you do not need one. Help is worthwhile wh
 - many products come from an old system,
 - metaobjects should become pages of their own.
 
+This is work a [Shopify freelancer](/services/shopify-freelancer) can take on as a separate task.
+
 More on this: [Customizing a Shopify theme](/blog/shopify-theme-customization), product data in wholesale under [Shopify B2B](/blog/shopify-b2b-wholesale), ongoing upkeep under [Shopify maintenance](/blog/shopify-wartung-betreuung).
 
 ## Frequently asked questions

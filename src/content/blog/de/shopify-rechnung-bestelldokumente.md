@@ -109,6 +109,8 @@ Für den ersten Ausdruck und kleine Textänderungen brauchen Sie keinen. Hilfe l
 - Layout für mehrseitige Rechnungen,
 - Umzug der Vorlagen aus einer Order-Printer-App in den Admin.
 
+Solche Vorlagen können Sie auch einzeln vergeben, zum Beispiel an mich als [Shopify-Freelancer](/de/services/shopify-freelancer).
+
 Wie Anpassungen wartbar bleiben, steht in [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Vorlagen gehören danach in die laufende Pflege, siehe [Shopify Wartung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
