@@ -49,4 +49,5 @@ articleSlug: woocommerce-to-shopify
 alsoArticles:
   - shopify-migration-weiterleitungen
   - shopify-shop-erstellen-lassen-kosten
+  - shopify-shop-briefing
 ---

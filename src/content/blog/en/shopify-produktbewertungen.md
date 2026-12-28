@@ -92,7 +92,7 @@ For [Minbie](/projects/minbie), an Australian baby feeding brand, I brought Oken
 
 ## Stars missing on your product cards?
 
-Send me your store's address for the [free shop check](#contact): I look at where stars are missing, whether the markup is right and how much load time the app costs. Setup and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung).
+Send me your store's address for the [free shop check](#contact): I look at where stars are missing, whether the markup is right and how much load time the app costs. If reviews are only one of several weak spots, start with [having your Shopify store optimized](/blog/shopify-shop-optimieren-lassen). Setup and ongoing care fit [Shopify support and maintenance](/services/shopify-betreuung).
 
 **Read next:** [Shopify metafields and metaobjects](/blog/shopify-metafelder-metaobjects) · [Hiring someone for Shopify SEO](/blog/shopify-seo-optimieren-lassen) · [Connecting Shopify to Google Shopping](/blog/shopify-google-shopping-merchant-center)
 

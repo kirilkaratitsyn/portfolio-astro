@@ -117,7 +117,7 @@ After that the setup belongs in the ongoing upkeep, see [Shopify maintenance](/b
 
 ## What about your store?
 
-Send me your store's address for the [free store check](#contact). I tell you what stands out from the outside, without access to your account. More under [Services](/services).
+Send me your store's address for the [free store check](#contact). I tell you what stands out from the outside, without access to your account. If you are planning a new store with pre-orders, see [Have your Shopify store built](/services/shopify-shop-erstellen-lassen). More under [Services](/services).
 
 **Further reading:** [Setting up Shopify subscriptions](/blog/shopify-abos-subscriptions) · [Creating Shopify bundles](/blog/shopify-bundles-erstellen) · [Shopify payment methods in Germany](/blog/shopify-zahlungsarten-deutschland) · [Customizing Shopify email notifications](/blog/shopify-email-benachrichtigungen) · [Managing inventory in Shopify](/blog/shopify-lagerbestand-verwalten) · [Shopify try before you buy](/blog/shopify-try-before-you-buy)
 

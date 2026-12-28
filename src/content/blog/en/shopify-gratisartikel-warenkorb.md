@@ -109,7 +109,7 @@ For a gift the customer adds themselves you do not need one. Custom logic only p
 
 ## What about your store?
 
-Send me your store's address for the [free store check](#contact). I only work with publicly visible data, without access to your account. More under [Services](/services) and [Store rebuild and redesign](/services/shopify-redesign).
+Send me your store's address for the [free store check](#contact). I only work with publicly visible data, without access to your account. If the gift needs its own code, that is work for a [Shopify freelancer](/services/shopify-freelancer). More under [Services](/services) and [Store rebuild and redesign](/services/shopify-redesign).
 
 **Further reading:** [Customizing the Shopify checkout](/blog/shopify-checkout-anpassen) · [Creating Shopify bundles](/blog/shopify-bundles-erstellen) · [Setting up Shopify subscriptions](/blog/shopify-abos-subscriptions) · [Discount code or automatic discount in Shopify](/blog/shopify-rabattcodes-automatische-rabatte) · [Having a Shopify app built](/blog/shopify-app-entwickeln-lassen)
 

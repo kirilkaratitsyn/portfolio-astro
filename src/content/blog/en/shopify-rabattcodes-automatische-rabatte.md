@@ -141,7 +141,7 @@ How customisations stay maintainable is in [Customizing a Shopify theme](/blog/s
 
 ## What about your store?
 
-Send me your store's address for the [free store check](#contact). I only check what is publicly visible, such as load time, apps in the source code and page structure, and tell you what stands out. Other work I do for stores is under [Services](/services).
+Send me your store's address for the [free store check](#contact). I only check what is publicly visible, such as load time, apps in the source code and page structure, and tell you what stands out. How a project runs is on the [Shopify freelancer](/services/shopify-freelancer) page, other work under [Services](/services).
 
 **Further reading:** [Free items in the Shopify cart](/blog/shopify-gratisartikel-warenkorb) · [Customizing the Shopify checkout](/blog/shopify-checkout-anpassen) · [Setting up Shopify subscriptions](/blog/shopify-abos-subscriptions) · [Setting up Shopify gift cards](/blog/shopify-geschenkkarten-gutscheine) · [Shopify abandoned checkout recovery](/blog/shopify-abgebrochene-checkouts) · [Shopify Plus plan: features and when it is worth it](/blog/shopify-plus-wann-lohnt)
 

@@ -30,7 +30,7 @@ Rund 30 Minuten: Was verkaufen Sie, was gibt es schon, was soll der Shop können
 
 ### 2. Briefing und Festpreis
 
-Seiten, Funktionen, Theme, Produkte und Märkte werden schriftlich festgehalten. Auf dieser Basis kommt das Festpreis-Angebot mit Zeitplan. Ein genaues Briefing spart später die meiste Zeit, weil Nachträge während des Aufbaus den Plan verschieben. Wie sich der Preis zusammensetzt, steht in [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten).
+Seiten, Funktionen, Theme, Produkte und Märkte werden schriftlich festgehalten. Auf dieser Basis kommt das Festpreis-Angebot mit Zeitplan. Ein genaues Briefing spart später die meiste Zeit, weil Nachträge während des Aufbaus den Plan verschieben. Eine Vorlage mit acht Punkten finden Sie in [Shopify-Shop Briefing](/de/blog/shopify-shop-briefing). Wie sich der Preis zusammensetzt, steht in [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten).
 
 ### 3. Zugang zum Shop
 
