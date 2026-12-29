@@ -1,5 +1,6 @@
 ---
 publishedAt: 2026-10-23
+updatedAt: 2026-12-29
 title: "Shopify Steuern und MwSt. einrichten: Preisanzeige, EU-Regeln, OSS und was Sie vorher klären sollten"
 date: 23. Oktober 2026
 readingTime: 8 Min
@@ -21,7 +22,7 @@ Alles hier stammt aus dem Shopify Help Center, Stand Oktober 2026. Menüs und Sc
 
 ## Wer für die Steuer verantwortlich ist
 
-Laut Hilfe sind Sie das. Shopify rechnet die Steuer aus und zieht sie im Checkout ein. Abgeführt und gemeldet wird sie nur mit Shopify Tax und automatischer Abgabe, und das gilt nicht überall. Standardsätze im Admin bestätigen Sie selbst.
+Laut Hilfe sind Sie das. Shopify rechnet die Steuer aus und zieht sie im Checkout ein. Für die EU gilt laut Hilfe: Shopify meldet die Steuer nicht und führt sie nicht ab, das machen Sie oder Ihre Steuerberatung. Die automatische Meldung („automated filing“) beschreibt die Hilfe nur für die Sales Tax in den USA. Standardsätze im Admin bestätigen Sie selbst.
 
 Die Reihenfolge laut Hilfe: klären, wo Sie Steuer erheben müssen, sich dort registrieren, die Erhebung unter **Settings > Taxes and duties** einrichten, Meldungen im vorgegebenen Rhythmus abgeben.
 
@@ -133,9 +134,13 @@ Bei einem neuen Shop gehören Steuern zusammen mit Zahlungsarten, Versandzonen u
 
 **Zeigt Shopify Preise standardmäßig mit MwSt.?** Nein, die Steuer kommt im Checkout dazu. Steuerinklusive Preise ändern nur die Anzeige.
 
-**Führt Shopify die MwSt. ans Finanzamt ab?** Laut Hilfe nur mit Shopify Tax und automatischer Abgabe, und nicht überall.
+**Führt Shopify die MwSt. ans Finanzamt ab?** Nein, in der EU laut Hilfe nicht. Shopify berechnet und erhebt die Steuer, Meldung und Zahlung bleiben bei Ihnen.
 
-**Brauche ich OSS?** Das entscheidet Ihre Steuerberatung. Die Hilfe nennt 10.000 € als Grenze.
+**Brauche ich OSS?** Das entscheidet Ihre Steuerberatung. Die Hilfe nennt 10.000 € als Grenze, gerechnet auf den Umsatz in alle anderen EU-Länder zusammen.
+
+**Wo stelle ich OSS in Shopify ein?** Unter Settings > Taxes and duties > Regional settings > European Union. Dort wählen Sie bei „Collect VAT cross-border“ die Registrierung über den One-Stop Shop, das Land der Registrierung und Ihre USt-IdNr. Voraussetzung ist Shopify Tax oder Basic Tax. Für OSS registrieren Sie sich vorher selbst bei der Steuerbehörde Ihres Landes.
+
+**Meldet Shopify meine OSS-Umsätze?** Nein. Shopify berechnet bei OSS den Satz des Kundenlandes, die OSS-Meldung und die Zahlung übernehmen Sie oder Ihre Steuerberatung.
 
 **Kann ich einzelne Produkte befreien?** Ja, am Produkt oder über eine manuelle Kollektion mit Ausnahme.
 

@@ -1,9 +1,11 @@
 ---
 publishedAt: 2026-10-22
+updatedAt: 2026-12-29
 title: "Von Shopware oder Magento zu Shopify: Was Sie vor dem Umzug klären sollten"
+seoTitle: "Magento oder Shopware zu Shopify: Umzug planen"
 date: 22. Oktober 2026
 readingTime: 7 Min
-excerpt: "Von Shopware oder Magento zu Shopify: welche Daten mitkommen, was neu entsteht und in welcher Reihenfolge der Umzug am wenigsten riskant ist."
+excerpt: "Magento-Umzug oder Wechsel von Shopware zu Shopify: welche Daten mitkommen, was neu entsteht und in welcher Reihenfolge Sie Ihre Google-Platzierungen schützen."
 image: /og/projects/jula-bloom.jpg
 topic: migration
 tags:
@@ -13,7 +15,7 @@ tags:
   - Migration
 ---
 
-Ein Shop in Shopware oder Magento lässt sich nicht als Ganzes nach Shopify verschieben. Übernommen werden Daten, vor allem Produkte, Kunden und Bestellungen. Design, Erweiterungen und besondere Funktionen entstehen in Shopify neu.
+Ein Umzug von Magento oder Shopware zu Shopify ist ein Neuaufbau mit Datenübernahme: Als Ganzes lässt sich der Shop nicht verschieben. Übernommen werden Daten, vor allem Produkte, Kunden und Bestellungen. Design, Erweiterungen und besondere Funktionen entstehen in Shopify neu.
 
 Ein Shopware- oder Magento-Shop gehört nicht zu meinen veröffentlichten Projekten. Mein dokumentierter Plattformwechsel ist [Jula Bloom](/de/projects/jula-bloom), von WooCommerce zu Shopify. Die Aussagen unten stützen sich auf die Hilfe- und Dokumentationsseiten der Anbieter, Stand Oktober 2026. Prüfen Sie die Details in Ihrem System, denn Versionen unterscheiden sich.
 
@@ -108,6 +110,8 @@ Der Magento-Leitfaden rät, die TTL des DNS-Eintrags 24 bis 48 Stunden vor dem U
 
 ## Häufige Fragen
 
+**Wie läuft ein Umzug von Magento zu Shopify ab?** In sechs Schritten: Adressen, Attribute und Erweiterungen erfassen, Daten exportieren, Kunden und Bestellungen übernehmen, Seiten neu anlegen, Weiterleitungen einrichten, testen und umschalten. Die Magento-Attribute ordnen Sie vor dem Export den Shopify-Metafeldern zu.
+
 **Kann ich meinen Shopware- oder Magento-Shop automatisch umziehen?** Nein, nicht als Ganzes. Daten lassen sich übernehmen, Design und Erweiterungen entstehen in Shopify neu.
 
 **Kommen die Passwörter meiner Kunden mit?** Bei Magento laut Shopify-Leitfaden nicht in nutzbarer Form. Planen Sie bei beiden Systemen eine Aktivierung oder ein Zurücksetzen nach dem Start ein.
@@ -124,7 +128,7 @@ Der Magento-Leitfaden rät, die TTL des DNS-Eintrags 24 bis 48 Stunden vor dem U
 
 Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich arbeite nur mit öffentlich sichtbaren Daten, ohne Zugang zu Ihrem Konto. Was bei Shopware und Magento machbar ist, klären wir im Erstgespräch.
 
-Für Umzüge zu Shopify gibt es die Seite [WooCommerce zu Shopify](/de/services/woocommerce-to-shopify) mit Weiterleitungsplan und Launch-Begleitung zum Festpreis nach dem Briefing. Mein Vorgehen zeigt [Von WooCommerce zu Shopify umziehen](/de/blog/woocommerce-to-shopify). Von Wix kommend: [Von Wix zu Shopify wechseln](/de/blog/wix-zu-shopify-umzug).
+Was ein Umzug umfasst, steht auf der Seite [Umzug zu Shopify](/de/shopify-umzug), dort lässt sich auch der Festpreis berechnen. Für WooCommerce gibt es die Seite [WooCommerce zu Shopify](/de/services/woocommerce-to-shopify) mit Weiterleitungsplan und Launch-Begleitung zum Festpreis nach dem Briefing. Mein Vorgehen zeigt [Von WooCommerce zu Shopify umziehen](/de/blog/woocommerce-to-shopify). Von Wix kommend: [Von Wix zu Shopify wechseln](/de/blog/wix-zu-shopify-umzug).
 
 **Weiterlesen:** [WooCommerce Sicherheit und Plugin-Updates](/de/blog/woocommerce-sicherheit-plugin-updates) · [Shopify Metafelder und Metaobjekte](/de/blog/shopify-metafelder-metaobjects)
 

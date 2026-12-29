@@ -1,5 +1,6 @@
 ---
 publishedAt: 2026-10-22
+updatedAt: 2026-12-29
 title: "Von Wix zu Shopify wechseln: Ablauf, Stolperstellen und was nicht mitkommt"
 date: 22. Oktober 2026
 readingTime: 7 Min
@@ -126,6 +127,8 @@ Nach dem Start:
 Taucht der Shop nicht auf, hilft [Shopify-Shop wird bei Google nicht gefunden: 7 Ursachen](/de/blog/shopify-shop-bei-google-nicht-gefunden).
 
 ## Häufige Fragen
+
+**Wie kann ich zu Shopify wechseln?** Der Ablauf ist bei jedem System ähnlich: Bestand und alte Adressen erfassen, Produkte und Kunden exportieren, den Shop in Shopify aufbauen, Weiterleitungen anlegen, testen und zuletzt die Domain umstellen. Was sich exportieren lässt, unterscheidet sich je nach altem System. Was im Umzug enthalten ist, steht auf der Seite [Umzug zu Shopify](/de/shopify-umzug), dort lässt sich auch der Festpreis berechnen.
 
 **Kann ich meinen ganzen Wix-Shop automatisch umziehen?** Nein. Produkte und Kunden kommen per CSV mit, Bestellungen nur über Apps, Bewertungen gar nicht. Design und Funktionen entstehen neu.
 

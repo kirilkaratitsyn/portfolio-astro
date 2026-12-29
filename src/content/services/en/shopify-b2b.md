@@ -47,7 +47,10 @@ faq:
     a: "Sets up trade prices and product visibility for approved buyers, Quick Order, minimum orders and purchase limits with Shopify Functions, automatic trade accounts after approval, and product data in metafields."
   - q: "How does a Shopify B2B project run?"
     a: "A 30-minute intro call about your trade buyers, prices and rules, then a fixed-price quote. The work happens on a preview theme where the trade and retail views are checked separately, and it goes live only after your approval."
+  - q: "Can you build a B2B portal on Shopify?"
+    a: "Yes, inside your existing store. Approved trade buyers log in and see their own prices, products and Quick Order. At Orska Rituals, professionals also get a members-only Pro Vault, and their company accounts are created automatically after approval."
 articleSlug: shopify-b2b-wholesale
 alsoArticles:
+  - shopify-shop-erstellen-lassen-kosten
   - shopify-plus-wann-lohnt
 ---

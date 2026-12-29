@@ -1,9 +1,11 @@
 ---
 publishedAt: 2026-10-23
+updatedAt: 2026-12-29
 title: "Shopify Versand einrichten: Versandzonen, Versandraten und Fehler, die Kunden an der Kasse stoppen"
+seoTitle: "Shopify Versand einrichten: Zonen, Raten, Kosten"
 date: 23. Oktober 2026
 readingTime: 4 Min
-excerpt: "Shopify Versand einrichten: wie Versandzonen, Versandraten und Versandprofile zusammenspielen und welche Lücken an der Kasse einen Versandfehler auslösen."
+excerpt: "Shopify Versand einrichten in fünf Schritten: Zone anlegen, Rate wählen, Versandkosten festlegen, testen. Und warum Kunden an der Kasse keine Versandart sehen."
 image: /og/projects/silk-tallow.jpg
 topic: build
 tags:
@@ -13,7 +15,7 @@ tags:
   - Versandprofile
 ---
 
-„Warum sieht mein Kunde an der Kasse keine Versandart?“ Die Ursache liegt fast immer in den Versandeinstellungen, nicht im Theme. Wenn Sie den Shopify Versand einrichten, greifen vier Teile ineinander: Zonen, Raten, Profile und Märkte.
+„Warum sieht mein Kunde an der Kasse keine Versandart?“ Die Ursache liegt fast immer in den Versandeinstellungen, nicht im Theme. Wenn Sie den Shopify Versand einrichten, greifen vier Teile ineinander: Zonen, Raten, Profile und Märkte. Kurz gesagt: Sie legen unter „Einstellungen > Versand und Lieferung“ fest, in welche Länder Sie liefern (Zone) und was der Versand dort kostet (Rate).
 
 ## Vorab eine Einordnung
 
@@ -71,6 +73,10 @@ Für Zonen und Raten brauchen Sie in der Regel keinen. Hilfe lohnt sich bei viel
 Wer wofür zuständig ist, erklärt [Shopify Hilfe](/de/blog/shopify-help). Der Text der Versandrichtlinie entsteht aus denselben Einstellungen, siehe [Shopify Rechtstexte und Richtlinien](/de/blog/shopify-rechtstexte-richtlinien).
 
 ## Häufige Fragen
+
+**Wie richte ich Versandoptionen in Shopify ein?** In fünf Schritten: 1. Einstellungen > Versand und Lieferung öffnen und das Versandprofil wählen. 2. Eine Zone mit den Lieferländern anlegen. 3. In der Zone eine Versandoption hinzufügen und den Ratentyp wählen. 4. Den Preis eintragen und speichern. 5. Eine Testbestellung mit einer Adresse aus jeder Zone anlegen. Shops, die Shopify schon auf Versandoptionen je Markt umgestellt hat, verwalten sie stattdessen unter Märkte.
+
+**Sind in einem neuen Shopify-Shop schon Versandraten angelegt?** Ja, laut Shopify-Hilfe legt Shopify beim Einrichten automatisch Standardraten an, abhängig vom Standort des Shops, häufig auch eine kostenlose. Prüfen Sie diese Raten, bevor Sie den Shop öffnen, sonst liefern Sie womöglich ungewollt kostenlos.
 
 **Kann ich kostenlosen Versand ab einem Bestellwert anbieten?** Ja, laut Shopify-Hilfe bei jedem Ratentyp. Für ein Geschenk ab Bestellwert lesen Sie [Gratisartikel ab Bestellwert in Shopify](/de/blog/shopify-gratisartikel-warenkorb).
 
