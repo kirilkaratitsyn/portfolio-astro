@@ -3,7 +3,7 @@ order: 92
 title: "Shopify-Entwickler für Lingen"
 seoTitle: "Shopify-Entwickler Lingen: Onlineshop erstellen lassen"
 description: "Shopify-Entwickler für Lingen (Ems): neuer Onlineshop, individuelles Theme, Umzug zu Shopify. Eine Person statt Agentur, Festpreis nach Briefing."
-lead: "Ich baue Onlineshops auf Shopify für Händler und Marken in Lingen, vom ersten Entwurf bis zum Go-live, als eine Person statt einer Agentur. Bisher: 35+ ausgelieferte Stores, 50+ Jobs und 601 Arbeitsstunden auf Upwork, Top Rated mit 100 % Job Success."
+lead: "Ich baue Onlineshops auf Shopify für Händler und Marken in Lingen, vom ersten Entwurf bis zum Go-live, als eine Person statt einer Agentur. Bisher: 50+ Projekte und 601 Arbeitsstunden auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Lingen (Ems)"
   nearby:

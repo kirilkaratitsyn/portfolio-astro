@@ -3,7 +3,7 @@ order: 91
 title: "Shopify-Entwickler für Nordhorn"
 seoTitle: "Shopify-Entwickler Nordhorn: Onlineshop erstellen lassen"
 description: "Shopify-Entwickler für Nordhorn: Onlineshop erstellen lassen, Umzug von WooCommerce, Verkauf in die Niederlande. Festpreis nach Briefing."
-lead: "Für Händler und Marken aus Nordhorn baue ich Onlineshops auf Shopify, ziehe bestehende Shops um und richte den Verkauf in die Niederlande ein. Ich habe 35+ Stores ausgeliefert, bin Top Rated auf Upwork und arbeite bei der Funduino GmbH in Nordhorn."
+lead: "Für Händler und Marken aus Nordhorn baue ich Onlineshops auf Shopify, ziehe bestehende Shops um und richte den Verkauf in die Niederlande ein. Ich habe 50+ Projekte auf Upwork umgesetzt, bin dort Top Rated und arbeite bei der Funduino GmbH in Nordhorn."
 area:
   place: "Nordhorn"
   nearby:

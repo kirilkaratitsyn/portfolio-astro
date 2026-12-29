@@ -3,7 +3,7 @@ order: 103
 title: "Webdesign für Rheine"
 seoTitle: "Webdesign Rheine: Website erstellen lassen"
 description: "Webdesign Rheine: neue Website erstellen lassen oder die alte erneuern, für Betriebe aus dem Kreis Steinfurt. Ein Ansprechpartner, Festpreis nach Briefing."
-lead: "Für Betriebe aus Rheine und dem Kreis Steinfurt baue ich neue Websites und erneuere ältere, die auf dem Smartphone nicht mehr gut funktionieren. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
+lead: "Für Betriebe aus Rheine und dem Kreis Steinfurt baue ich neue Websites und erneuere ältere, die auf dem Smartphone nicht mehr gut funktionieren. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Rheine"
   nearby:
@@ -22,7 +22,7 @@ scope:
   - title: "Smartphone zuerst"
     text: "Jede Seite wird zuerst für das Smartphone gebaut, dann für größere Bildschirme."
   - title: "Umzug zum Onlineshop"
-    text: "Produkte, Kunden und Inhalte ziehen von WooCommerce oder einem Baukasten zu Shopify um; bisher sind es 35+ ausgelieferte Stores."
+    text: "Produkte, Kunden und Inhalte ziehen von WooCommerce oder einem Baukasten zu Shopify um."
   - title: "Ladezeit"
     text: "Schlanker Code ohne unnötige Skripte; bei Pedchem stieg der Mobile-PageSpeed mit einem neuen Theme ohne neue Apps von 57 auf 82."
   - title: "Betreuung nach dem Start"

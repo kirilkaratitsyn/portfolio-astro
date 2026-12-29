@@ -418,12 +418,12 @@
   "stats": {
     "items": [
       {
-        "value": "35+",
-        "label": "Stores shipped"
+        "value": "50+",
+        "label": "Projects on Upwork"
       },
       {
-        "value": "50+",
-        "label": "Jobs on Upwork"
+        "value": "26",
+        "label": "Reviews on Upwork"
       },
       {
         "value": "601",
@@ -1040,7 +1040,7 @@
     "cards": {
       "languagesTitle": "Three languages",
       "languagesText": "I work in English, German and Ukrainian.",
-      "storesText": "For these brands, among others:",
+      "storesText": "Brands I have worked for:",
       "coffeeTitle": "E-commerce Coffee Meetings",
       "coffeeText": "I host small meetups for people who sell online.",
       "startWhen": "October 2022",

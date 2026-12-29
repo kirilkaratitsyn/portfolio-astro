@@ -3,7 +3,7 @@ order: 106
 title: "Webdesign für das Emsland"
 seoTitle: "Webdesign Emsland: Website erstellen lassen"
 description: "Webdesign und Webentwicklung im Emsland: Homepage, Website oder Onlineshop erstellen lassen, von Lingen bis Papenburg. Ein Ansprechpartner, Festpreis."
-lead: "Das Emsland ist groß, von Lingen bis Papenburg. Ich baue Websites und Onlineshops für Betriebe aus dem ganzen Landkreis, die Zusammenarbeit läuft per Videocall und E-Mail. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
+lead: "Das Emsland ist groß, von Lingen bis Papenburg. Ich baue Websites und Onlineshops für Betriebe aus dem ganzen Landkreis, die Zusammenarbeit läuft per Videocall und E-Mail. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Emsland"
   nearby:

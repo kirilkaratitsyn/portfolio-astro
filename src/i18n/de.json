@@ -418,12 +418,12 @@
   "stats": {
     "items": [
       {
-        "value": "35+",
-        "label": "Ausgelieferte Stores"
+        "value": "50+",
+        "label": "Projekte auf Upwork"
       },
       {
-        "value": "50+",
-        "label": "Jobs auf Upwork"
+        "value": "26",
+        "label": "Bewertungen auf Upwork"
       },
       {
         "value": "601",
@@ -1040,7 +1040,7 @@
     "cards": {
       "languagesTitle": "Drei Sprachen",
       "languagesText": "Ich arbeite auf Deutsch, Englisch und Ukrainisch.",
-      "storesText": "Unter anderem für diese Marken:",
+      "storesText": "Marken, für die ich gearbeitet habe:",
       "coffeeTitle": "E-Commerce Coffee Meetings",
       "coffeeText": "Ich veranstalte kleine Treffen für Leute, die online verkaufen.",
       "startWhen": "Oktober 2022",

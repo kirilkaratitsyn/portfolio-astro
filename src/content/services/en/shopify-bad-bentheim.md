@@ -3,7 +3,7 @@ order: 90
 title: "Shopify developer in Bad Bentheim"
 seoTitle: "Shopify developer Bad Bentheim, Germany: stores, themes, migration"
 description: "Shopify developer in Bad Bentheim, Germany: new stores, WooCommerce migration, redesign, faster stores, ongoing support. Fixed price after the briefing."
-lead: "I am a Shopify developer in Bad Bentheim and I build, rework and look after stores for merchants in the region and all over Germany. So far: 35+ stores delivered, 50+ jobs on Upwork, Top Rated with a 100% Job Success Score."
+lead: "I am a Shopify developer in Bad Bentheim and I build, rework and look after stores for merchants in the region and all over Germany. So far: 50+ projects on Upwork, Top Rated with a 100% Job Success Score."
 area:
   place: "Bad Bentheim"
   nearby:
@@ -46,7 +46,7 @@ faq:
   - q: "Are you based in Bad Bentheim?"
     a: "Yes, I work from Bad Bentheim, in German or English, mostly remote by video call and email. Meeting in Bad Bentheim is possible by arrangement."
   - q: "What experience do you have?"
-    a: "35+ stores delivered, 601 hours worked and 26 reviews on Upwork. From 2024 to 2025 I worked as a Shopify developer on client projects in two remote teams."
+    a: "50+ projects, 601 hours worked and 26 reviews on Upwork. From 2024 to 2025 I worked as a Shopify developer on client projects in two remote teams."
   - q: "What does working together cost?"
     a: "That depends on the scope. After the briefing you get a written fixed-price quote."
   - q: "Does my store keep running while you work on it?"

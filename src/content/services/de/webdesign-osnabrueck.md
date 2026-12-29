@@ -3,7 +3,7 @@ order: 105
 title: "Webdesign für Osnabrück"
 seoTitle: "Webdesign Osnabrück: Website erstellen lassen, ohne Agentur"
 description: "Webdesign Osnabrück: Website oder Onlineshop erstellen lassen bei einem Freelancer statt einer Agentur. Ein Ansprechpartner, Festpreis nach Briefing."
-lead: "In Osnabrück gibt es viele Agenturen. Ich bin die Alternative für Betriebe, die eine Person wollen, die Website oder Shop vom Erstgespräch bis zum Go-live selbst baut. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
+lead: "In Osnabrück gibt es viele Agenturen. Ich bin die Alternative für Betriebe, die eine Person wollen, die Website oder Shop vom Erstgespräch bis zum Go-live selbst baut. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Osnabrück"
   nearby:
@@ -22,7 +22,7 @@ scope:
   - title: "Umsetzung nach Figma"
     text: "Ich setze Figma-Dateien und HTML-Prototypen um, zum Beispiel den Store von Orska Rituals nach einem HTML-Prototyp."
   - title: "Onlineshop"
-    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify; bisher sind es 35+ ausgelieferte Stores."
+    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify."
   - title: "Festpreis statt Stunden"
     text: "Umfang, Zeitplan und Festpreis stehen vor dem Start schriftlich fest."
   - title: "Betreuung nach dem Start"

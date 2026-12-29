@@ -3,7 +3,7 @@ order: 107
 title: "Webdesign in Bad Bentheim"
 seoTitle: "Webdesign Bad Bentheim: Website erstellen lassen"
 description: "Webdesign Bad Bentheim: Website erstellen lassen beim Webdesigner vor Ort. Firmenwebsite, Seiten für Gastgeber oder Onlineshop, Festpreis nach Briefing."
-lead: "Ich arbeite selbst in Bad Bentheim und baue Websites und Onlineshops für Betriebe aus der Stadt und der Grafschaft: Gastgeber, Handwerk, Praxen und Läden. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
+lead: "Ich arbeite selbst in Bad Bentheim und baue Websites und Onlineshops für Betriebe aus der Stadt und der Grafschaft: Gastgeber, Handwerk, Praxen und Läden. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Bad Bentheim"
   nearby:
@@ -24,7 +24,7 @@ scope:
   - title: "Deutsch und Niederländisch"
     text: "Bad Bentheim liegt direkt an der Grenze; eine niederländische Sprachversion ist möglich, die Übersetzung liefern Sie oder ein Übersetzer."
   - title: "Onlineshop"
-    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify; bisher sind es 35+ ausgelieferte Stores."
+    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify."
   - title: "Treffen vor Ort"
     text: "Ich sitze in Bad Bentheim; Erstgespräch und Abnahme können wir nach Absprache auch persönlich machen."
 steps:

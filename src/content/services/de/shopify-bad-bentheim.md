@@ -3,7 +3,7 @@ order: 90
 title: "Shopify-Entwickler in Bad Bentheim"
 seoTitle: "Shopify-Entwickler Bad Bentheim: Shops, Themes, Umzug"
 description: "Shopify-Entwickler in Bad Bentheim: neuer Shop, Umzug von WooCommerce, Redesign, schnellere Shops, laufende Betreuung. Festpreis nach Briefing."
-lead: "Ich bin Shopify-Entwickler in Bad Bentheim und baue, überarbeite und betreue Shops für Händler aus der Region und aus ganz Deutschland. Bisher: 35+ ausgelieferte Stores, 50+ Jobs auf Upwork, Top Rated mit 100 % Job Success."
+lead: "Ich bin Shopify-Entwickler in Bad Bentheim und baue, überarbeite und betreue Shops für Händler aus der Region und aus ganz Deutschland. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Bad Bentheim"
   nearby:
@@ -48,7 +48,7 @@ faq:
   - q: "Sitzen Sie in Bad Bentheim?"
     a: "Ja, ich arbeite von Bad Bentheim aus, auf Deutsch oder Englisch, meist remote per Videocall und E-Mail. Ein Treffen in Bad Bentheim ist nach Absprache möglich."
   - q: "Welche Erfahrung haben Sie?"
-    a: "35+ ausgelieferte Stores, 601 Arbeitsstunden und 26 Bewertungen auf Upwork. 2024 bis 2025 habe ich als Shopify-Entwickler in zwei Remote-Teams an Kundenprojekten gearbeitet."
+    a: "50+ Projekte, 601 Arbeitsstunden und 26 Bewertungen auf Upwork. 2024 bis 2025 habe ich als Shopify-Entwickler in zwei Remote-Teams an Kundenprojekten gearbeitet."
   - q: "Was kostet die Zusammenarbeit?"
     a: "Das hängt vom Umfang ab. Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis."
   - q: "Läuft mein Shop weiter, während Sie daran arbeiten?"

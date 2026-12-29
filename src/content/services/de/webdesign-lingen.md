@@ -3,7 +3,7 @@ order: 102
 title: "Webdesign für Lingen"
 seoTitle: "Webdesign Lingen: Website erstellen lassen"
 description: "Webdesign Lingen (Ems): Firmenwebsite, Karriereseite oder Onlineshop erstellen lassen, vom Freelancer aus Bad Bentheim. Ein Ansprechpartner, Festpreis nach Briefing."
-lead: "Für Betriebe aus Lingen und dem südlichen Emsland baue ich Firmenwebsites, Karriereseiten und Onlineshops. Bisher: 35+ ausgelieferte Onlineshops, Top Rated auf Upwork mit 100 % Job Success."
+lead: "Für Betriebe aus Lingen und dem südlichen Emsland baue ich Firmenwebsites, Karriereseiten und Onlineshops. Bisher: 50+ Projekte auf Upwork, Top Rated mit 100 % Job Success."
 area:
   place: "Lingen (Ems)"
   nearby:
@@ -24,7 +24,7 @@ scope:
   - title: "Kleiner Start"
     text: "Eine kompakte erste Website, die später um Seiten oder einen Shop wachsen kann."
   - title: "Onlineshop"
-    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify; bisher sind es 35+ ausgelieferte Stores."
+    text: "Wenn Sie online verkaufen wollen, baue ich den Shop auf Shopify."
   - title: "Ladezeit"
     text: "Schlanker Code ohne unnötige Skripte; bei Pedchem stieg der Mobile-PageSpeed mit einem neuen Theme ohne neue Apps von 57 auf 82."
 steps:

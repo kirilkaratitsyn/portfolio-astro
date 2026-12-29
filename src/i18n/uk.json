@@ -418,12 +418,12 @@
   "stats": {
     "items": [
       {
-        "value": "35+",
-        "label": "Запущених магазинів"
+        "value": "50+",
+        "label": "Проєктів на Upwork"
       },
       {
-        "value": "50+",
-        "label": "Робіт на Upwork"
+        "value": "26",
+        "label": "Відгуків на Upwork"
       },
       {
         "value": "601",
@@ -1040,7 +1040,7 @@
     "cards": {
       "languagesTitle": "Три мови",
       "languagesText": "Працюю англійською, німецькою та українською.",
-      "storesText": "Зокрема для цих брендів:",
+      "storesText": "Бренди, для яких я працював:",
       "coffeeTitle": "E-commerce Coffee Meetings",
       "coffeeText": "Я проводжу невеликі зустрічі для тих, хто продає онлайн.",
       "startWhen": "Жовтень 2022",
