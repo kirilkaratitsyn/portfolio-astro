@@ -110,7 +110,7 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
       <PersonBadge locale={locale} class="mb-3 md:mb-6" />
       <h1 class="intro-lift font-head text-[clamp(29px,8vw,42px)] font-bold leading-[1.08] tracking-[-0.025em] md:text-[56px] lg:text-[64px]">{service.title}</h1>
       <p class="mt-3 md:mt-4 max-w-2xl text-[16px] leading-normal text-mute md:text-xl">{service.lead}</p>
-      <ShopActions locale={locale} />
+      <ShopActions locale={locale} cta={service.cta} />
       {service.points && (
         <ul class="mt-7 grid max-w-2xl gap-2 text-[16px] leading-snug md:mt-5 md:text-lg">
           {service.points.map((point) => (

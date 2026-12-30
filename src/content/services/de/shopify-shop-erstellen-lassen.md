@@ -1,6 +1,7 @@
 ---
 order: 1
 kind: build
+cta: project
 title: "Shopify-Shop erstellen lassen"
 seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
 description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
@@ -8,7 +9,7 @@ lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen The
 points:
   - text: "Aufbau auf einem angepassten Theme oder als individuelles Theme nach Ihrem Design."
   - text: "Festpreis-Angebot nach dem Briefing, Zahlung Etappe für Etappe."
-  - text: "Pedchem: Mobile-Speed von 57 auf 82 live."
+  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
 audience:
   - "Marken und Händler, die zum ersten Mal online verkaufen."
@@ -53,7 +54,11 @@ faq:
   - q: "Fertiges Theme oder individuelles Theme?"
     a: "Für die meisten Shops reicht ein Theme aus dem Theme Store, an die Marke angepasst. Ein individuelles Theme lohnt sich bei einem eigenen Figma-Design, das kein Theme sauber abbildet, oder bei Funktionen, die kein Theme mitbringt."
   - q: "Was kostet es, einen Shopify-Shop erstellen zu lassen?"
-    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.400 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+    a: "Ausgangspreise: ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.400 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG. Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis, wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+  - q: "Wie lange dauert es, bis mein Shop online ist?"
+    a: "Das hängt davon ab, ob Sie eine fertige Designvorlage oder ein eigenes Design wählen, ob Produktdaten und Texte vorliegen, ob Sie umziehen und wie schnell Sie Rückmeldung geben. Den Zeitplan bekommen Sie nach dem Briefing, zusammen mit dem Festpreis."
+  - q: "Welche Kosten laufen nach dem Start weiter?"
+    a: "Der Shopify-Tarif, die Domain, Zahlungsgebühren pro Bestellung und kostenpflichtige Apps, falls Ihr Shop welche braucht."
   - q: "Gehört der Shop danach mir?"
     a: "Ja. Der Shop liegt auf Ihrem eigenen Shopify-Konto, ich arbeite mit einem Mitarbeiterzugang, den Sie jederzeit entziehen können."
   - q: "Was muss ich für den Start mitbringen?"

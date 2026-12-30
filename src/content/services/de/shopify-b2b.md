@@ -1,6 +1,5 @@
 ---
 order: 2
-kind: features
 title: "Shopify B2B und Großhandel"
 seoTitle: "Shopify B2B einrichten lassen: Großhandel und Endkunden"
 description: "Shopify B2B: Großhandelspreise, Quick Order und Händlerkonten. Der Server setzt die Regeln durch, Händler und Endkunden kaufen im selben Shop."

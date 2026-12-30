@@ -71,6 +71,22 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
     const clearError = () => shopField.setCustomValidity('');
     form.addEventListener('input', clearError);
     project.addEventListener('change', () => { extra.open = true; });
+    // "Projekt anfragen" (components/ShopActions.astro) opens the form with the project enquiry picked.
+    document.addEventListener('click', (event) => {
+      if (!(event.target instanceof Element) || !event.target.closest('[data-pick-topic="project"]')) return;
+      project.checked = true;
+      // The extra fields open once the scroll to the form has ended: a page that changes length on the way stops the
+      // scroll (scripts/motion.ts measures it again).
+      let last = -1;
+      let left = 40;
+      const timer = window.setInterval(() => {
+        const arrived = window.scrollY === last && form.getBoundingClientRect().top < window.innerHeight;
+        last = window.scrollY;
+        if (!arrived && --left > 0) return;
+        window.clearInterval(timer);
+        if (project.checked) extra.open = true;
+      }, 150);
+    });
     form.addEventListener('reset', () => {
       extra.open = false;
       clearError();

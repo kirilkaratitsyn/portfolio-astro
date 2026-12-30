@@ -114,7 +114,7 @@ Angebote sind nur vergleichbar, wenn sie dasselbe beschreiben. Prüfen Sie:
 
 **Welche Kosten kommen nach dem Launch dazu?** Der Shopify-Tarif, kostenpflichtige Apps, die Domain, Zahlungsgebühren pro Bestellung und bei Bedarf Pflege und Weiterentwicklung.
 
-**Was kostet ein Shopify-Shop bei Ihnen?** Ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.400 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG Die feste Zahl für Ihren Shop bekommen Sie nach dem Briefing.
+**Was kostet ein Shopify-Shop bei Ihnen?** Ab 500 € für einen Shop auf einem fertigen Theme, ab 1.500 € mit individuellem Design und ab 1.400 € für den Umzug von einem anderen System, jeweils Endpreise, keine Umsatzsteuer nach § 19 UStG. Die feste Zahl für Ihren Shop bekommen Sie nach dem Briefing.
 
 **Wie hoch ist der Preis, wenn ich einen Shopify-Shop einrichten lassen will?** Er hängt von Theme, Seiten, Produktdaten, Umzug und Sonderfunktionen ab. Ab-Preise stehen im Abschnitt „Was es bei mir ungefähr kostet“, die feste Zahl nennt das Angebot nach dem Briefing.
 

@@ -1,5 +1,6 @@
 ---
 order: 7
+kind: features
 title: "Shopify App-Entwicklung"
 seoTitle: "Shopify App entwickeln lassen: Custom App für Ihren Shop"
 description: "Shopify App-Entwicklung: Custom Apps mit Admin API, Webhooks und App Proxy, wenn keine App im App Store passt. Eigene App im Shopify App Store seit April 2026."

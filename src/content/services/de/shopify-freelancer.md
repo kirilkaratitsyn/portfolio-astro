@@ -5,9 +5,9 @@ seoTitle: "Shopify-Freelancer: Aufbau und Umzug Ihres Shops"
 description: "Möchten Sie einen Shop eröffnen oder von WooCommerce zu Shopify wechseln? Ich berate Sie per Video und betreue Ihren Shop auch nach dem Start."
 lead: "Shopify-Entwickler aus Bad Bentheim für Händler in Deutschland: Aufbau, Umzug, Betreuung. Sie sprechen direkt mit mir."
 points:
-  - text: "Shop-Aufbau, Umzug von WooCommerce, schnellere Shops, laufende Betreuung."
+  - text: "Neuer Shop ab 500 €, Umzug von WooCommerce ab 1.400 €, laufende Betreuung im Schnitt 300 bis 500 € im Monat."
   - text: "Festpreis-Angebot nach dem Briefing; Arbeit in einer unveröffentlichten Kopie, der Live-Shop verkauft weiter."
-  - text: "Pedchem: Mobile-Speed von 57 auf 82 live."
+  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
 audience:
   - "Händler und Marken, die einen Shopify-Shop aufbauen oder anpassen lassen wollen."
@@ -55,7 +55,7 @@ faq:
   - q: "Was passiert, wenn Sie ausfallen?"
     a: "Der Shop liegt auf Ihrem eigenen Shopify-Konto, meinen Zugriff können Sie jederzeit entziehen. Änderungen halte ich nachvollziehbar fest, damit ein anderer Entwickler übernehmen kann."
   - q: "Was kostet ein Shopify-Freelancer?"
-    a: "Das hängt vom Umfang ab, nach dem Briefing bekommen Sie ein schriftliches Festpreis-Angebot. Wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
+    a: "Ein neuer Shop auf einer fertigen Designvorlage kostet ab 500 €, mit individuellem Design ab 1.500 €. Der Umzug von einem anderen System kostet ab 1.400 €, die laufende Betreuung im Schnitt 300 bis 500 € im Monat. Das sind Endpreise, keine Umsatzsteuer nach § 19 UStG. Nach dem Briefing bekommen Sie ein schriftliches Festpreis-Angebot. Wovon der Preis abhängt, steht im Artikel zu den Kosten eines Shopify-Shops."
   - q: "Arbeiten Sie auch für Shops in Hamburg, Berlin oder anderen Städten?"
     a: "Ja. Ich sitze in Bad Bentheim und arbeite für Shops in ganz Deutschland, per Videocall und E-Mail auf Deutsch, Englisch oder Ukrainisch. Für die Arbeit am Shop brauche ich keinen Termin vor Ort."
   - q: "Wie läuft die Zusammenarbeit mit einem Shopify-Freelancer ab?"

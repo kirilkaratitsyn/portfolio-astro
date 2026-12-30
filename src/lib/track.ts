@@ -37,6 +37,7 @@ export function trackClicks() {
     if (target.closest('[data-cal-link]')) return track('book_call');
     if (target.closest('a[href^="mailto:"]')) return track('email_click');
     if (target.closest('a[href^="https://wa.me/"]')) return track('whatsapp_click');
+    if (target.closest('[data-pick-topic="project"]')) return track('cta_project');
     if (target.closest('a[href$="#contact"], a[href$="#shop-check"]')) track('cta_shop_check');
   });
   // Cal.com reports a confirmed booking (layouts/BaseLayout.astro).
