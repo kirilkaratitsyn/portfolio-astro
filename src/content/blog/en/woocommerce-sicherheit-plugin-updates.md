@@ -57,7 +57,7 @@ With all automatic updates on, an update can break the checkout at night. That c
 
 - **Choosing and pruning apps.** Every app is third-party code with access to your data. Fewer apps mean less risk and a faster store (see [Slow Shopify store? 7 reasons](/blog/slow-shopify-store)).
 - **Managing access.** Who has access, with which permissions, with two-factor authentication? Former employees and agencies should be removed.
-- **Theme updates and theme code.** You adopt new versions from the Theme Store deliberately. A customized theme does not update itself. You or your developer are responsible for custom changes.
+- **Theme updates and theme code.** You adopt new versions from the Theme Store deliberately. A customized theme does not update itself. You or your developer are responsible for custom changes. If you have nobody for that, a [Shopify freelancer](/services/shopify-freelancer) can take it on.
 - **Phishing and passwords.** Accounts are often taken over not through vulnerabilities but through stolen credentials.
 
 So you look after a small circle of access and apps instead of a whole system.

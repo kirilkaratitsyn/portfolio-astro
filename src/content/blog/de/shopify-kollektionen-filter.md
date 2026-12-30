@@ -128,7 +128,7 @@ Kollektionen und Standardfilter richten Sie selbst ein. Hilfe lohnt sich, wenn:
 - Metafelder für Filter erst angelegt und befüllt werden müssen,
 - ein großer Katalog neu gegliedert werden soll.
 
-Das gehört oft zu einem [Shopify-Redesign](/de/services/shopify-redesign). Verwandt: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Geht es um mehr als Filter, etwa Ladezeit, Produktseiten und Checkout, lesen Sie [Shopify-Shop optimieren lassen: was dazugehört](/de/blog/shopify-shop-optimieren-lassen).
+Das gehört oft zu einem [Shopify-Redesign](/de/services/shopify-redesign). Geht es nur um einen einzelnen Punkt, etwa Filter oder Farbmuster im Theme, reicht ein [Shopify-Freelancer](/de/services/shopify-freelancer). Verwandt: [Shopify-Theme anpassen lassen](/de/blog/shopify-theme-customization). Geht es um mehr als Filter, etwa Ladezeit, Produktseiten und Checkout, lesen Sie [Shopify-Shop optimieren lassen: was dazugehört](/de/blog/shopify-shop-optimieren-lassen).
 
 ## Häufige Fragen
 

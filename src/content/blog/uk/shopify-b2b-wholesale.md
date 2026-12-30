@@ -67,7 +67,7 @@ tags:
 
 ## Плануєте B2B?
 
-Я налаштовую [B2B та опт у Shopify](/uk/services/shopify-b2b) за фіксованою ціною після брифінгу. Замовте безкоштовну перевірку магазину або забронюйте перший дзвінок.
+Я налаштовую [B2B та опт у Shopify](/uk/services/shopify-b2b) за фіксованою ціною після брифінгу. Замовте [безкоштовну перевірку магазину](#contact) або забронюйте перший дзвінок.
 
 **Читайте також:** [Shopify Markets](/uk/blog/shopify-markets-mehrere-laender) · [Створення магазину Shopify: вартість](/uk/blog/shopify-shop-erstellen-lassen-kosten) · [Способи оплати Shopify](/uk/blog/shopify-zahlungsarten-deutschland) · [Імпорт товарів через CSV](/uk/blog/shopify-produkte-importieren-csv) · [Метаполя й метаоб'єкти Shopify](/uk/blog/shopify-metafelder-metaobjects) · [Податки й ПДВ у Shopify](/uk/blog/shopify-steuern-mwst-einrichten)
 

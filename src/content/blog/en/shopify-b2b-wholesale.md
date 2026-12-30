@@ -67,7 +67,7 @@ Not necessarily. According to the Shopify Help Center, Shopify B2B is available 
 
 ## Planning B2B?
 
-I set up [B2B and wholesale in Shopify](/services/shopify-b2b), at a fixed price after the briefing. Request the free store check or book an intro call.
+I set up [B2B and wholesale in Shopify](/services/shopify-b2b), at a fixed price after the briefing. Request the [free store check](#contact) or book an intro call. If you only need one part, such as a purchase rule or Quick Order, that is work for a [Shopify freelancer](/services/shopify-freelancer).
 
 **Further reading:** [Shopify Markets](/blog/shopify-markets-mehrere-laender) · [Having a Shopify store built: cost](/blog/shopify-shop-erstellen-lassen-kosten) · [Shopify payment methods](/blog/shopify-zahlungsarten-deutschland) · [Importing products with CSV](/blog/shopify-produkte-importieren-csv) · [Shopify metafields and metaobjects](/blog/shopify-metafelder-metaobjects) · [Shopify taxes and VAT](/blog/shopify-steuern-mwst-einrichten) · [Shopify Flow: workflow automation without code](/blog/shopify-flow-automatisierung)
 

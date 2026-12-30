@@ -108,7 +108,7 @@ Wie viel zurückkommt, kann niemand vorher sagen oder garantieren.
 
 ## Umzug geplant oder schon passiert?
 
-Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich prüfe nur öffentlich sichtbare Daten, etwa wie alte Adressen antworten und welche Seiten im Google-Index fehlen. Kommen Sie von WooCommerce, übernehme ich den [Umzug zu Shopify](/de/services/woocommerce-to-shopify) mit Redirect-Map und Launch-Begleitung zum Festpreis nach dem Briefing. Bei anderen Systemen klären wir im Erstgespräch, was machbar ist. Gründe für einen Wechsel: [WooCommerce Sicherheit und Plugin-Updates: pflegen oder wechseln?](/de/blog/woocommerce-sicherheit-plugin-updates).
+Schicken Sie mir die Adresse Ihres Shops für den [kostenlosen Shop-Check](#contact). Ich prüfe nur öffentlich sichtbare Daten, etwa wie alte Adressen antworten und welche Seiten im Google-Index fehlen. Kommen Sie von WooCommerce, übernehme ich den [Umzug zu Shopify](/de/services/woocommerce-to-shopify) mit Redirect-Map und Launch-Begleitung zum Festpreis nach dem Briefing. Bei anderen Systemen klären wir im Erstgespräch, was machbar ist. Fehlen nach einem Umzug nur Weiterleitungen, ist das eine abgegrenzte Aufgabe für einen [Shopify-Freelancer](/de/services/shopify-freelancer). Gründe für einen Wechsel: [WooCommerce Sicherheit und Plugin-Updates: pflegen oder wechseln?](/de/blog/woocommerce-sicherheit-plugin-updates).
 
 **Weiterlesen:** [Shopify Domain verbinden](/de/blog/shopify-domain-verbinden)
 

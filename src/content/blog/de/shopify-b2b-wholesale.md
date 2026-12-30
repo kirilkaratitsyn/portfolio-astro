@@ -69,7 +69,7 @@ Sind Tarif, Kataloge und Freigabe der Händler noch offen, klären Sie das vor d
 
 ## B2B geplant?
 
-Ich richte [B2B und Großhandel in Shopify](/de/services/shopify-b2b) ein, zum Festpreis nach dem Briefing. Fragen Sie den kostenlosen Shop-Check an oder buchen Sie ein Erstgespräch.
+Ich richte [B2B und Großhandel in Shopify](/de/services/shopify-b2b) ein, zum Festpreis nach dem Briefing. Fragen Sie den [kostenlosen Shop-Check](#contact) an oder buchen Sie ein Erstgespräch.
 
 **Weiterlesen:** [Shopify Markets](/de/blog/shopify-markets-mehrere-laender) · [Shopify-Shop erstellen lassen: Kosten](/de/blog/shopify-shop-erstellen-lassen-kosten) · [Shopify Zahlungsarten](/de/blog/shopify-zahlungsarten-deutschland) · [Produkte per CSV importieren](/de/blog/shopify-produkte-importieren-csv) · [Shopify Metafelder und Metaobjekte](/de/blog/shopify-metafelder-metaobjects) · [Shopify Steuern und MwSt.](/de/blog/shopify-steuern-mwst-einrichten)
 
