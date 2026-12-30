@@ -16,6 +16,9 @@ const TO = process.env.CONTACT_TO || 'kiril@karatitsyn.com';
 const FROM = process.env.CONTACT_FROM || 'karatitsyn.com <website@updates.karatitsyn.com>';
 const LIMITS = { topic: 20, name: 120, email: 200, shop: 300, message: 4000, source: 60, callback: 5, phone: 40, page: 300, utm: 600, ref: 200, land: 300, lang: 5 };
 
+/** What the visitor needs (first step of the form in sections/Contact.astro), as it reads in the email to Kiril. */
+const NEEDS = new Map([['new', 'Neuer Shop'], ['move', 'Umzug zu Shopify'], ['improve', 'Bestehenden Shop verbessern'], ['support', 'Laufende Betreuung']]);
+
 /** What a visitor sees when the form was sent without scripts (a plain HTML post). */
 const PAGES = {
   de: { ok: 'Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von 24 Stunden von mir.', fail: 'Das hat leider nicht geklappt. Schreiben Sie mir bitte direkt an kiril@karatitsyn.com.', back: 'Zurück' },
@@ -182,7 +185,7 @@ export default {
     // The hidden field, links in the name, mash and the like: "thank you", nothing sent.
     const spam = spamReason(field, data);
     if (spam) return drop(request, spam, lang);
-    if (!isEmail(field.email) || (!field.message && !field.shop)) return answer(request, 422, false, lang, field.page);
+    if (!isEmail(field.email) || (!field.message && !field.shop && !NEEDS.has(field.topic))) return answer(request, 422, false, lang, field.page);
     // A call only when the box is ticked, and then a number is needed; without the box a number is not passed on.
     const callback = Boolean(field.callback);
     if (callback && !isPhone(field.phone)) return answer(request, 422, false, lang, field.page);
@@ -218,6 +221,7 @@ export default {
     const id = randomBytes(3).toString('hex').toUpperCase();
     const text = [
       check ? 'Kostenloser Shop-Check' : umzug ? (field.message.startsWith('Festpreis-Rechner') ? 'Umzug zu Shopify: Preis gesichert' : 'Umzug zu Shopify: Anfrage ohne Rechner') : 'Projektanfrage',
+      NEEDS.has(field.topic) ? `Thema: ${NEEDS.get(field.topic)}` : '',
       '',
       `Name: ${field.name || '–'}`,
       `E-Mail: ${field.email}`,

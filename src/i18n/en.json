@@ -287,16 +287,12 @@
       "button": "Request a store check"
     },
     "form": {
-      "shortCheck": "Store check",
-      "details": "Message and other details",
-      "missing": "Enter your store URL or write a message.",
+      "details": "Name and other details",
       "check": "Free store check",
-      "project": "Project enquiry",
       "name": "Name (optional)",
       "email": "Email",
       "shop": "Store URL",
-      "message": "Your message",
-      "messageHint": "What is the biggest problem with your store?",
+      "message": "Your message (optional)",
       "source": "How did you find me?",
       "sourcePick": "Please choose",
       "sources": [
@@ -314,7 +310,34 @@
       "sent": "Thank you! Your message has arrived. You will hear from me within 24 hours.",
       "failed": "Sorry, that did not work. Please write to me directly at kiril@karatitsyn.com.",
       "privacy": "I use your details only to reply to you. More in the",
-      "privacyLink": "privacy policy"
+      "privacyLink": "privacy policy",
+      "title": "Get in touch",
+      "step": "Step {n} of {total}",
+      "topic": "How can I help?",
+      "aboutCheck": "Which store should I check?",
+      "about": "What are you planning?",
+      "contact": "Where should I reply?",
+      "next": "Next",
+      "back": "Back",
+      "optional": "(optional)",
+      "needs": {
+        "new": {
+          "label": "New store",
+          "hint": "What will you sell? Roughly how many products?"
+        },
+        "move": {
+          "label": "Move to Shopify",
+          "hint": "What platform do you use today? Roughly how many products do you have?"
+        },
+        "improve": {
+          "label": "Improve my store",
+          "hint": "What would you like to change?"
+        },
+        "support": {
+          "label": "Ongoing support",
+          "hint": "Which tasks come up regularly?"
+        }
+      }
     }
   },
   "blog": {

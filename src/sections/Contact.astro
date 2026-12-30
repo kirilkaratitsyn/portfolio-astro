@@ -17,6 +17,7 @@ const { locale, cta = 'check' } = Astro.props;
 const project = cta === 'project';
 const t = useTranslations(locale);
 const f = t.contact.form;
+const needs = Object.entries(f.needs);
 const privacyHref = locale === 'de' ? '/de/datenschutz' : '/privacy';
 const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16px] text-ink placeholder:text-[#8a8fa3] focus:outline-none focus:ring-2 focus:ring-white/70';
 ---
@@ -29,46 +30,57 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
       <a href={`mailto:${t.contact.email}?subject=Shopify%20project%20inquiry`} class="underline decoration-white/40 underline-offset-4 hover:decoration-white">{t.contact.email}</a>
     </div>
     <!-- A second door for those not ready for a call: the store check or a project enquiry, sent to Kiril by email
-         through api/contact.js. Works without scripts too (a plain post and a thank-you page). -->
+         through api/contact.js. scripts/contact-form.ts shows it step by step: the store check in two steps, a project in
+         three. Without scripts all fields are visible at once (a plain post and a thank-you page). -->
     <div id="shop-check" class="relative z-[2] mt-20 max-w-[720px] scroll-mt-20 border-t border-white/25 pt-5 md:pt-8">
       <div class="flex items-center gap-4">
         <img src="/source/kiril/laptop-sq-112.webp" srcset="/source/kiril/laptop-sq-112.webp 112w, /source/kiril/laptop-sq-224.webp 224w" sizes="56px" width="112" height="112" alt={t.hero.check.photoAlt} loading="lazy" decoding="async" class="size-14 shrink-0 rounded-2xl bg-[#2a4467] object-cover" />
         <div>
-          <h3 class="font-head text-[20px] font-bold leading-tight md:text-[30px]">{t.contact.shopCheck.title}</h3>
+          <h3 class="font-head text-[20px] font-bold leading-tight md:text-[30px]">{f.title}</h3>
           <p class="mt-0.5 text-[15px] text-white/80">{t.hero.check.caption}</p>
         </div>
       </div>
-      <p class="mt-3 text-[16px] leading-normal text-white/90 md:text-lg">{t.contact.shopCheck.text}</p>
-      <form id="project-form" data-contact-form action="/api/contact" method="post" data-missing={f.missing} class="mt-4 scroll-mt-24 grid gap-3 md:grid-cols-2 md:gap-4">
-        <fieldset class="flex flex-wrap gap-2 md:col-span-2">
-          <legend class="sr-only">{f.check} / {f.project}</legend>
-          <label class="cf-topic"><input type="radio" name="topic" value="check" checked class="sr-only" /><span>{f.shortCheck}</span></label>
-          <label class="cf-topic"><input type="radio" name="topic" value="project" class="sr-only" /><span>{f.project}</span></label>
-        </fieldset>
-        <label class="text-[15px] font-medium">{f.email}<input type="email" name="email" required autocomplete="email" class={input} /></label>
-        <label class="text-[15px] font-medium">{f.shop}<input type="text" name="shop" inputmode="url" autocomplete="url" placeholder="https://" class={input} /></label>
-        <details data-extra class="md:col-span-2">
-          <summary class="flex min-h-11 cursor-pointer list-none items-center gap-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
-            <span aria-hidden="true" class="text-xl">+</span>{f.details}
-          </summary>
-          <div class="grid gap-4 pt-2 md:grid-cols-2">
-            <label class="text-[15px] font-medium md:col-span-2">{f.message}<textarea name="message" rows="3" placeholder={f.messageHint} class={`${input} resize-y`}></textarea></label>
-            <label class="text-[15px] font-medium">{f.name}<input type="text" name="name" autocomplete="name" class={input} /></label>
-            <label class="text-[15px] font-medium">{f.source}
-              <select name="source" class={`${input} cursor-pointer appearance-none bg-no-repeat pr-12`} style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' viewBox='0 0 14 14'%3E%3Cpath stroke='%2310121a' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.8' d='m3 5.25 4 4 4-4'/%3E%3C/svg%3E&quot;);background-position:right 1.1rem center">
-                <option value="">{f.sourcePick}</option>
-                {f.sources.map((item) => <option value={item}>{item}</option>)}
-              </select>
-            </label>
+      <form id="project-form" data-contact-form data-steps action="/api/contact" method="post" class="mt-6 scroll-mt-24 grid gap-5">
+        <p data-step-count data-text={f.step} class="text-[14px] text-white/75" hidden></p>
+        <fieldset data-step="topic">
+          <legend data-step-title tabindex="-1" class="mb-3 text-[18px] font-semibold outline-none md:text-[20px]">{f.topic}</legend>
+          <div class="flex flex-wrap gap-2">
+            <label class="cf-topic"><input type="radio" name="topic" value="check" checked class="sr-only" /><span>{f.check}</span></label>
+            {needs.map(([value, need]) => <label class="cf-topic"><input type="radio" name="topic" value={value} data-hint={need.hint} class="sr-only" /><span>{need.label}</span></label>)}
           </div>
-        </details>
-        <!-- A call only on request: the box is off by default, and the phone field (shown once it is ticked) is required
-             only then. Without scripts the field stays visible and optional; the server checks the pair again. -->
-        <label class="flex cursor-pointer items-start gap-3 text-[15px] font-medium md:col-span-2">
-          <input type="checkbox" name="callback" value="ja" data-callback class="mt-0.5 size-5 shrink-0 cursor-pointer accent-white" />
-          <span>{f.callback}</span>
-        </label>
-        <label data-phone class="text-[15px] font-medium">{f.phone}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+49" class={input} /></label>
+        </fieldset>
+        <div data-step="about" class="grid gap-3">
+          <p data-step-title data-for="check" tabindex="-1" class="text-[18px] font-semibold outline-none md:text-[20px]">{f.aboutCheck}</p>
+          <p data-step-title data-for="project" tabindex="-1" class="text-[18px] font-semibold outline-none md:text-[20px]" hidden>{f.about}</p>
+          <p data-for="check" class="text-[16px] leading-normal text-white/90">{t.contact.shopCheck.text}</p>
+          <label data-message class="text-[15px] font-medium">{f.message}<textarea name="message" rows="3" class={`${input} resize-y`}></textarea></label>
+          <label data-shop class="text-[15px] font-medium">{f.shop}<span data-for="project" hidden> {f.optional}</span><input type="text" name="shop" inputmode="url" autocomplete="url" placeholder="https://" class={input} /></label>
+        </div>
+        <div data-step="contact" class="grid gap-3">
+          <p data-step-title data-for="project" tabindex="-1" class="text-[18px] font-semibold outline-none md:text-[20px]" hidden>{f.contact}</p>
+          <label class="text-[15px] font-medium">{f.email}<input type="email" name="email" required autocomplete="email" class={input} /></label>
+          <details data-extra>
+            <summary class="flex min-h-11 cursor-pointer list-none items-center gap-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+              <span aria-hidden="true" class="text-xl">+</span>{f.details}
+            </summary>
+            <div class="grid gap-4 pt-2 md:grid-cols-2">
+              <label class="text-[15px] font-medium">{f.name}<input type="text" name="name" autocomplete="name" class={input} /></label>
+              <label class="text-[15px] font-medium">{f.source}
+                <select name="source" class={`${input} cursor-pointer appearance-none bg-no-repeat pr-12`} style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' viewBox='0 0 14 14'%3E%3Cpath stroke='%2310121a' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.8' d='m3 5.25 4 4 4-4'/%3E%3C/svg%3E&quot;);background-position:right 1.1rem center">
+                  <option value="">{f.sourcePick}</option>
+                  {f.sources.map((item) => <option value={item}>{item}</option>)}
+                </select>
+              </label>
+            </div>
+          </details>
+          <!-- A call only on request: the box is off by default, and the phone field (shown once it is ticked) is required
+               only then. Without scripts the field stays visible and optional; the server checks the pair again. -->
+          <label class="flex cursor-pointer items-start gap-3 text-[15px] font-medium">
+            <input type="checkbox" name="callback" value="ja" data-callback class="mt-0.5 size-5 shrink-0 cursor-pointer accent-white" />
+            <span>{f.callback}</span>
+          </label>
+          <label data-phone class="text-[15px] font-medium">{f.phone}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+49" class={input} /></label>
+        </div>
         <!-- Only bots fill this in. -->
         <label class="cf-trap" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
         <input type="hidden" name="lang" value={locale} />
@@ -76,11 +88,13 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
         <input type="hidden" name="utm" value="" />
         <input type="hidden" name="ref" value="" />
         <input type="hidden" name="land" value="" />
-        <div class="flex flex-col items-start gap-4 md:col-span-2 md:flex-row md:items-center md:gap-6">
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <button type="button" data-next class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-blue-dark" hidden>{f.next}</button>
           <button type="submit" data-label={f.send} data-sending={f.sending} class="inline-flex rounded-full bg-white px-7 py-[15px] text-[16px] font-semibold text-blue-dark transition-opacity disabled:opacity-60">{f.send}</button>
-          <p class="text-[14px] leading-snug text-white/75">{f.privacy} <a href={privacyHref} class="underline underline-offset-2 hover:text-white">{f.privacyLink}</a>.</p>
+          <button type="button" data-back class="min-h-11 text-[16px] font-medium underline decoration-white/40 underline-offset-4 hover:decoration-white" hidden>{f.back}</button>
         </div>
-        <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium md:col-span-2" hidden></p>
+        <p data-privacy class="text-[14px] leading-snug text-white/75">{f.privacy} <a href={privacyHref} class="underline underline-offset-2 hover:text-white">{f.privacyLink}</a>.</p>
+        <p data-form-status role="status" aria-live="polite" class="text-[17px] font-medium" hidden></p>
         <p data-form-sent hidden>{f.sent}</p>
         <p data-form-failed hidden>{f.failed}</p>
       </form>
@@ -99,7 +113,7 @@ const input = 'mt-2 block w-full rounded-xl border-0 bg-white px-4 py-3 text-[16
 
 <!-- Phones: the main action of the page stays one tap away while reading, until the form itself is on screen. -->
 <div data-sticky-check class="sticky-check fixed inset-x-4 bottom-4 z-50 flex gap-2 md:hidden" inert>
-  <a href={project ? '#project-form' : '#shop-check'} data-pick-topic={project ? 'project' : undefined} class="flex min-w-0 flex-1 items-center justify-center rounded-full bg-blue-dark px-4 py-[15px] text-center text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(14,16,24,0.25)]">{project ? t.contact.projectCta : t.contact.shopCheck.cta}</a>
+  <a href={project ? '#project-form' : '#shop-check'} data-pick-topic={project ? 'new' : undefined} class="flex min-w-0 flex-1 items-center justify-center rounded-full bg-blue-dark px-4 py-[15px] text-center text-[16px] font-semibold text-white shadow-[0_10px_30px_rgba(14,16,24,0.25)]">{project ? t.contact.projectCta : t.contact.shopCheck.cta}</a>
   <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label={t.header.whatsapp} class="flex size-[54px] shrink-0 items-center justify-center rounded-full bg-white text-ink shadow-[0_10px_30px_rgba(14,16,24,0.25)]"><WhatsAppIcon size={24} /></a>
 </div>
 

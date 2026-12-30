@@ -141,6 +141,10 @@ h1, h2, h3, h4 { font-family: 'e-UkraineHead', 'e-UkraineHead Fallback', 'Onest'
 .cf-topic span { display: inline-flex; min-height: 44px; align-items: center; cursor: pointer; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.8); padding: 9px 12px; font-size: 15px; font-weight: 600; transition: background-color 0.2s, color 0.2s; }
 .cf-topic input:checked + span { background: #fff; color: #213554; border-color: #fff; }
 .cf-topic input:focus-visible + span { outline: 2px solid #fff; outline-offset: 2px; }
+/* Steps and buttons of the contact form that are not due yet: their layout classes would show them again. */
+[data-steps] [hidden] { display: none !important; }
+/* The question takes the focus when a step opens (screen readers), but it is not a control: no ring. */
+[data-steps] [data-step-title]:focus-visible { outline: none !important; }
 .cf-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 /* Blog article text (views/BlogPostView.astro): headings, lists and links from Markdown. */

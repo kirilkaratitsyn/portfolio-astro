@@ -287,16 +287,12 @@
       "button": "Shop-Check anfordern"
     },
     "form": {
-      "shortCheck": "Shop-Check",
-      "details": "Nachricht und weitere Angaben",
-      "missing": "Bitte geben Sie Ihre Shop-Adresse ein oder schreiben Sie eine Nachricht.",
+      "details": "Name und weitere Angaben",
       "check": "Kostenloser Shop-Check",
-      "project": "Projektanfrage",
       "name": "Name (optional)",
       "email": "E-Mail",
       "shop": "Shop-URL",
-      "message": "Ihre Nachricht",
-      "messageHint": "Was ist Ihr größtes Problem mit dem Shop?",
+      "message": "Ihre Nachricht (optional)",
       "source": "Wie haben Sie mich gefunden?",
       "sourcePick": "Bitte wählen",
       "sources": [
@@ -314,7 +310,34 @@
       "sent": "Danke! Ihre Nachricht ist angekommen. Sie hören innerhalb von 24 Stunden von mir.",
       "failed": "Das hat leider nicht geklappt. Schreiben Sie mir bitte direkt an kiril@karatitsyn.com.",
       "privacy": "Ich nutze Ihre Angaben nur, um Ihnen zu antworten. Mehr in der",
-      "privacyLink": "Datenschutzerklärung"
+      "privacyLink": "Datenschutzerklärung",
+      "title": "Schreiben Sie mir",
+      "step": "Schritt {n} von {total}",
+      "topic": "Worum geht es?",
+      "aboutCheck": "Welchen Shop soll ich prüfen?",
+      "about": "Was haben Sie vor?",
+      "contact": "Wohin darf ich antworten?",
+      "next": "Weiter",
+      "back": "Zurück",
+      "optional": "(optional)",
+      "needs": {
+        "new": {
+          "label": "Neuer Shop",
+          "hint": "Was möchten Sie verkaufen? Wie viele Produkte sind es ungefähr?"
+        },
+        "move": {
+          "label": "Umzug zu Shopify",
+          "hint": "Welches Shopsystem nutzen Sie heute? Wie viele Produkte haben Sie ungefähr?"
+        },
+        "improve": {
+          "label": "Shop verbessern",
+          "hint": "Was soll sich am Shop ändern?"
+        },
+        "support": {
+          "label": "Laufende Betreuung",
+          "hint": "Welche Aufgaben fallen regelmäßig an?"
+        }
+      }
     }
   },
   "blog": {

@@ -64,34 +64,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
       /* storage off */
     }
   }
-  const extra = form.querySelector<HTMLDetailsElement>('[data-extra]');
-  const message = form.querySelector<HTMLTextAreaElement>('textarea[name="message"]');
-  if (extra && shopField && message) {
-    const project = form.querySelector<HTMLInputElement>('input[value="project"]')!;
-    const clearError = () => shopField.setCustomValidity('');
-    form.addEventListener('input', clearError);
-    project.addEventListener('change', () => { extra.open = true; });
-    // "Projekt anfragen" (components/ShopActions.astro) opens the form with the project enquiry picked.
-    document.addEventListener('click', (event) => {
-      if (!(event.target instanceof Element) || !event.target.closest('[data-pick-topic="project"]')) return;
-      project.checked = true;
-      // The extra fields open once the scroll to the form has ended: a page that changes length on the way stops the
-      // scroll (scripts/motion.ts measures it again).
-      let last = -1;
-      let left = 40;
-      const timer = window.setInterval(() => {
-        const arrived = window.scrollY === last && form.getBoundingClientRect().top < window.innerHeight;
-        last = window.scrollY;
-        if (!arrived && --left > 0) return;
-        window.clearInterval(timer);
-        if (project.checked) extra.open = true;
-      }, 150);
-    });
-    form.addEventListener('reset', () => {
-      extra.open = false;
-      clearError();
-    });
-  }
+  const steps = form.hasAttribute('data-steps') ? stepByStep(form) : null;
   const hidden = (name: string) => form.querySelector<HTMLInputElement>(`input[name="${name}"]`)!;
   hidden('page').value = location.pathname;
   // Filled when the form is sent, so a consent given meanwhile still counts (lib/source.ts).
@@ -106,11 +79,8 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (button.disabled) return;
-    if (extra && shopField && !shopField.value.trim() && !message?.value.trim()) {
-      shopField.setCustomValidity(form.dataset.missing!);
-      shopField.reportValidity();
-      return;
-    }
+    // Enter in an early step goes on to the next one; the last step sends.
+    if (steps && !steps.ready()) return;
     button.disabled = true;
     button.textContent = button.dataset.sending!;
     status.hidden = true;
@@ -138,4 +108,115 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-contact-for
       button.textContent = button.dataset.label!;
     }
   });
+}
+
+/** The form of sections/Contact.astro, one question at a time: the store check in two steps (topic, then shop and email),
+    a project in three (topic, plan, email). */
+function stepByStep(form: HTMLFormElement) {
+  const find = <T extends HTMLElement = HTMLElement>(selector: string) => form.querySelector<T>(selector)!;
+  const panels = [...form.querySelectorAll<HTMLElement>('[data-step]')];
+  const [topicPanel, aboutPanel, contactPanel] = panels;
+  const next = find('[data-next]');
+  const back = find('[data-back]');
+  const send = find('button[type="submit"]');
+  const count = find('[data-step-count]');
+  const privacy = find('[data-privacy]');
+  const shop = find<HTMLInputElement>('input[name="shop"]');
+  const message = find<HTMLTextAreaElement>('textarea[name="message"]');
+  let step = 0;
+  const topic = () => find<HTMLInputElement>('input[name="topic"]:checked');
+  const plan = () => (topic().value === 'check' ? [[topicPanel], [aboutPanel, contactPanel]] : [[topicPanel], [aboutPanel], [contactPanel]]);
+
+  const show = (to = step) => {
+    const check = topic().value === 'check';
+    const pages = plan();
+    step = Math.min(to, pages.length - 1);
+    const last = step === pages.length - 1;
+    for (const panel of panels) panel.hidden = !pages[step].includes(panel);
+    for (const part of form.querySelectorAll<HTMLElement>('[data-for]')) part.hidden = part.dataset.for !== (check ? 'check' : 'project');
+    shop.required = check;
+    // A new shop has no address yet, and the store check needs no message.
+    find('[data-shop]').hidden = topic().value === 'new';
+    find('[data-message]').hidden = check;
+    message.placeholder = topic().dataset.hint || '';
+    count.textContent = count.dataset.text!.replace('{n}', String(step + 1)).replace('{total}', String(pages.length));
+    count.hidden = false;
+    next.hidden = last;
+    send.hidden = !last;
+    privacy.hidden = !last;
+    back.hidden = step === 0;
+  };
+
+  /** The first field of the step that is not filled in properly gets the browser's own hint. */
+  const valid = (index: number) => {
+    for (const panel of plan()[index]) {
+      for (const field of panel.querySelectorAll<HTMLInputElement>('input, textarea')) {
+        if (field.checkValidity()) continue;
+        if (index !== step) show(index);
+        field.reportValidity();
+        return false;
+      }
+    }
+    return true;
+  };
+
+  const move = (to: number) => {
+    find('[data-form-status]').hidden = true;
+    show(to);
+    [...form.querySelectorAll<HTMLElement>('[data-step-title]')].find((title) => title.offsetParent)?.focus({ preventScroll: true });
+    const top = form.getBoundingClientRect().top;
+    if (top < 80 || top > window.innerHeight / 2) form.scrollIntoView({ block: 'start' });
+  };
+  const forward = () => {
+    if (!valid(step)) return;
+    move(step + 1);
+    track(`form_step_${step + 1}`);
+  };
+
+  // Hidden steps hold required fields, so the steps check themselves (valid) instead of the browser on submit.
+  form.noValidate = true;
+  next.addEventListener('click', forward);
+  back.addEventListener('click', () => move(step - 1));
+  topicPanel.addEventListener('change', () => show());
+  // Sent: only the thank-you stays. A link to the form (pick) starts it again.
+  form.addEventListener('reset', () => setTimeout(() => {
+    find<HTMLDetailsElement>('[data-extra]').open = false;
+    for (const part of [...panels, count, next, back, send, privacy]) part.hidden = true;
+  }));
+
+  const pick = (value: string) => {
+    form.querySelector<HTMLInputElement>(`input[name="topic"][value="${value}"]`)!.checked = true;
+    find('[data-form-status]').hidden = true;
+    show(value === 'check' ? 1 : 0);
+  };
+  // "Projekt anfragen" (data-pick-topic) opens the form with that topic picked, a store check link opens the check itself.
+  document.addEventListener('click', (event) => {
+    const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[data-pick-topic], a[href$="#shop-check"]') : null;
+    if (!link || link.pathname !== location.pathname) return;
+    // The step changes once the scroll to the form has ended: a page that changes length on the way stops the scroll
+    // (scripts/motion.ts measures it again).
+    let last = -1;
+    let left = 40;
+    const timer = window.setInterval(() => {
+      const arrived = window.scrollY === last && form.getBoundingClientRect().top < window.innerHeight;
+      last = window.scrollY;
+      if (!arrived && --left > 0) return;
+      window.clearInterval(timer);
+      pick(link.dataset.pickTopic || 'check');
+    }, 150);
+  });
+
+  if (location.hash === '#shop-check') pick('check');
+  else show(0);
+
+  return {
+    /** True on the last step with every step filled in; otherwise it goes on, or shows what is missing. */
+    ready() {
+      if (step < plan().length - 1) {
+        forward();
+        return false;
+      }
+      return plan().every((_, index) => valid(index));
+    },
+  };
 }
