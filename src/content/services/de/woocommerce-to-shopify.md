@@ -4,7 +4,7 @@ kind: migration
 title: "Umzug von WooCommerce zu Shopify"
 seoTitle: "WooCommerce zu Shopify migrieren lassen: ohne Ranking-Verlust"
 description: "WooCommerce zu Shopify migrieren lassen: Produkte, Kunden, Bestellungen und Redirect-Map, damit Google-Rankings bleiben. Festpreis nach dem Briefing."
-lead: "Sie wollen weg von WordPress-Updates und Plugin-Konflikten, ohne Google-Rankings und Stammkunden zu verlieren. Ich ziehe Ihren Shop von WooCommerce zu Shopify um: Daten, Design und alle alten Links."
+lead: "Ich ziehe Ihren Shop von WooCommerce zu Shopify um: Daten, Design und alle alten Links."
 audience:
   - "WooCommerce-Shops, die Wartung und Plugins leid sind."
   - "Shops, die über Google gefunden werden und keinen Traffic verlieren dürfen."
@@ -53,7 +53,7 @@ faq:
   - q: "Welchen Zugang brauchen Sie für den Umzug?"
     a: "Für WooCommerce ein eigenes Administrator-Konto in WordPress, das Sie nach dem Umzug löschen. Für Shopify eine Zugriffsanfrage (Collaborator) über mein Partner-Konto, die Sie jederzeit entfernen können."
   - q: "Was kostet es, den Umzug machen zu lassen?"
-    a: "Das hängt vom Umfang ab: Produkte und Varianten, Bestellungen und Blog, Zahl der alten URLs, neues Design oder nicht. Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis."
+    a: "Ab 1.400 €. Der Preis hängt vom Umfang ab: Produkte und Varianten, Bestellungen und Blog, Zahl der alten URLs, neues Design oder nicht. Nach dem Briefing bekommen Sie ein schriftliches Angebot zum Festpreis."
 articleSlug: woocommerce-to-shopify
 alsoArticles:
   - shopify-migration-weiterleitungen

@@ -101,14 +101,15 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
 
 <BaseLayout title={service.seoTitle} description={service.description} path={`/services/${service.slug}`} locale={locale} structuredData={structuredData} alternates={alternates} switchLinks={switchLinks}>
   <article>
-   <div class="mx-auto max-w-[1440px] px-5 pt-24 md:px-10 md:pt-32">
-    <a href={localizePath(locale, '/services')} class="text-sm font-medium text-mute hover:text-ink">← {copy.back}</a>
+   {/* With a client's words on the first screen, phones drop the back link and some air, so the client shows above the cookie banner. */}
+   <div class:list={['mx-auto max-w-[1440px] px-5 md:px-10 md:pt-32', service.voice ? 'pt-[76px]' : 'pt-24']}>
+    <a href={localizePath(locale, '/services')} class:list={['text-sm font-medium text-mute hover:text-ink', service.voice && 'max-md:hidden']}>← {copy.back}</a>
 
     <div class="relative">
     {/* Phones: the buttons come before the three points, or the cookie banner covers them on the first screen. */}
     <header class="relative z-[2] mt-4 flex max-w-4xl flex-col items-start">
       {/* The person first: photo, name and Upwork record above the heading (first-screen check 07.12.2026). */}
-      <PersonBadge locale={locale} class="mb-3 md:mb-6" />
+      <PersonBadge locale={locale} class="mb-3 md:mb-6" compact={!!service.voice} />
       <h1 class="intro-lift font-head text-[clamp(29px,8vw,42px)] font-bold leading-[1.08] tracking-[-0.025em] md:text-[56px] lg:text-[64px]">{service.title}</h1>
       <p class="mt-3 md:mt-4 max-w-2xl text-[16px] leading-normal text-mute md:text-xl">{service.lead}</p>
       <ShopActions locale={locale} cta={service.cta} />

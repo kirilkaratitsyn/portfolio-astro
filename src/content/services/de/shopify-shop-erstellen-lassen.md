@@ -5,13 +5,13 @@ cta: project
 title: "Shopify-Shop erstellen lassen"
 seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
 description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
-lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design. Festpreis nach dem Briefing, Sie zahlen pro Etappe nach Ihrer Prüfung."
+lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design."
 points:
   - text: "Orska Rituals: Endkunden und Großhandel in einem Shop statt zwei."
     href: /de/projects/orska-rituals
   - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
-  - text: "Festpreis-Angebot nach dem Briefing, Zahlung Etappe für Etappe."
+  - text: "Festpreis-Angebot nach dem Briefing, Sie zahlen pro Etappe nach Ihrer Prüfung."
 audience:
   - "Marken und Händler, die zum ersten Mal online verkaufen."
   - "Shopify-Shops, deren altes Theme nicht mehr passt."

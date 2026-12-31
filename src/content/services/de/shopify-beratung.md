@@ -3,7 +3,7 @@ order: 10
 title: "Shopify-Beratung für Ihren Onlineshop in Deutschland"
 seoTitle: "Shopify-Beratung in Deutschland für Aufbau und Umzug"
 description: "Neues Theme oder das bestehende anpassen? Von WooCommerce zu Shopify wechseln? Ich prüfe Ihren Shop und zeige Ihnen, welche Arbeiten dafür nötig sind."
-lead: "Ihr Shop lädt langsam und Sie überlegen, ob Sie dafür ein neues Theme brauchen? Ich prüfe, was sich an Ihrem Shop von außen erkennen lässt, und schreibe Ihnen, was mir auffällt."
+lead: "Ihr Shop lädt langsam? Ich prüfe, was sich von außen erkennen lässt, und schreibe Ihnen, was mir auffällt."
 points:
   - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem

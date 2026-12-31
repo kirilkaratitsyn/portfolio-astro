@@ -19,12 +19,12 @@ const person = entry.data;
 const t = useTranslations(locale);
 ---
 
-<figure class="mt-5 flex max-w-2xl items-start gap-3 rounded-[22px] bg-white p-3.5 md:gap-5 md:p-6">
+<figure class="mt-4 flex max-w-2xl items-start gap-3 rounded-[22px] bg-white p-3.5 md:gap-5 md:p-6">
   <img src={person.photo} alt={person.name} width="160" height="160" decoding="async" class="size-11 shrink-0 rounded-full object-cover md:size-16" />
   <div class="min-w-0">
-    <blockquote class="font-head text-[15px] font-medium leading-[1.35] tracking-[-0.01em] md:text-[19px]">„{quote}“</blockquote>
-    <figcaption class="mt-1.5 text-[13px] leading-snug text-mute md:text-[15px]">
-      <b class="font-semibold text-ink">{person.name}</b>, {person.project}{context && ` (${context})`} · <a href="#reviews" class="whitespace-nowrap underline decoration-1 underline-offset-4 hover:no-underline">{t.reviews.showFull}</a>
-    </figcaption>
+    {/* The name comes first: a card cut by the cookie banner still says who is speaking. */}
+    <figcaption class="text-[13px] leading-snug text-mute md:text-[15px]"><b class="font-semibold text-ink">{person.name}</b>, {person.project}{context && ` (${context})`}</figcaption>
+    <blockquote class="mt-1 font-head text-[15px] font-medium leading-[1.35] tracking-[-0.01em] md:text-[19px]">„{quote}“</blockquote>
+    <a href="#reviews" class="mt-1.5 inline-block text-[13px] text-mute underline decoration-1 underline-offset-4 hover:no-underline md:text-[15px]">{t.reviews.showFull}</a>
   </div>
 </figure>

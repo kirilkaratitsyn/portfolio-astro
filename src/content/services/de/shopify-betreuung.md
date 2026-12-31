@@ -65,5 +65,5 @@ faq:
   - q: "Können Sie meinen Shop von der bisherigen Agentur übernehmen?"
     a: "Ja. Zuerst holen wir die Zugänge auf Ihr Konto: Shopify, Domain, Apps, Analyse und Versand. Danach prüfe ich Theme und Apps in einer Kopie. Was Sie vor der Kündigung sichern sollten, steht im Artikel „Shopify-Agentur wechseln“."
   - q: "Was kostet die Betreuung?"
-    a: "Das hängt vom Umfang ab. Nach dem Erstgespräch bekommen Sie ein schriftliches Angebot."
+    a: "Im Schnitt 300 bis 500 € im Monat, je nach Umfang. Nach dem Erstgespräch bekommen Sie ein schriftliches Angebot."
 ---

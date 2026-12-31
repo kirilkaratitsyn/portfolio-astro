@@ -6,9 +6,11 @@ import { useTranslations, type Locale } from '../i18n';
 interface Props {
   locale: Locale;
   class?: string;
+  /** Smaller on phones, for first screens that also carry a client's words. */
+  compact?: boolean;
 }
 
-const { locale, class: className = '' } = Astro.props;
+const { locale, class: className = '', compact = false } = Astro.props;
 const t = useTranslations(locale);
 const c = t.hero.check;
 const PROFILE = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
@@ -23,11 +25,11 @@ const PROFILE = 'https://www.upwork.com/freelancers/~0165dda3529105e6f3';
     height="192"
     alt={c.photoAlt}
     decoding="async"
-    class="size-[68px] shrink-0 rounded-[20px] bg-[#2a4467] object-cover md:size-[84px] md:rounded-[24px]"
+    class:list={[compact ? 'size-14 rounded-[17px]' : 'size-[68px] rounded-[20px]', 'shrink-0 bg-[#2a4467] object-cover md:size-[84px] md:rounded-[24px]']}
   />
   <div class="leading-snug">
-    <p class="font-head text-[17px] font-bold md:text-[19px]">{c.caption}</p>
-    <a href={PROFILE} target="_blank" rel="noopener noreferrer" title={t.reviews.openProfile} class="mt-1 flex items-start gap-1.5 text-[14px] font-medium text-mute hover:text-ink md:text-[16px]">
+    <p class:list={['font-head font-bold md:text-[19px]', compact ? 'text-[15px]' : 'text-[17px]']}>{c.caption}</p>
+    <a href={PROFILE} target="_blank" rel="noopener noreferrer" title={t.reviews.openProfile} class:list={[compact ? 'mt-0.5 text-[13px]' : 'mt-1 text-[14px]', 'flex items-start gap-1.5 font-medium text-mute hover:text-ink md:text-[16px]']}>
       <img src="/source/logos/upwork-top-rated.svg" alt="" width="20" height="20" class="mt-px size-5 shrink-0" />
       <span>{c.trust}</span>
     </a>
