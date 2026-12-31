@@ -36,7 +36,7 @@ points:
 voice:
   person: chad-gill
   context: Theme-Wechsel
-  quote: "Kiril Karatitsyn kam mit einem Plan und konkreten Meilensteinen …"
+  quote: "Kiril Karatitsyn kam mit einem Plan und konkreten Meilensteinen"
 caseSlug: jula-bloom
 caseText:
   - "Eine Marke für Seidenblumen aus Seattle, von WordPress und WooCommerce zu Shopify."

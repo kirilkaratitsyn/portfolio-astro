@@ -40,7 +40,7 @@ alsoArticles:
   - shopify-shop-erstellen-lassen-kosten
 voice:
   person: chad-gill
-  quote: "Vergleichen Sie meine Zahlen vor und nach Kirils Arbeit … Die Zahlen lügen nicht."
+  quote: "Vergleichen Sie meine Zahlen vor und nach Kirils Arbeit an der Website."
 caseSlug: peter-bijoux
 alsoCases:
   - lineargent

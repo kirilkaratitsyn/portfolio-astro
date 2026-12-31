@@ -38,7 +38,7 @@ steps:
 articleSlug: shopify-beratung
 voice:
   person: humphrey-hu
-  quote: "… er hat mich durch den ganzen Prozess geführt …"
+  quote: "Die Zusammenarbeit mit ihm ist unkompliziert, und er war sehr geduldig mit mir."
 caseSlug: pedchem
 alsoCases:
   - jula-bloom

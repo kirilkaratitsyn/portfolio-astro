@@ -45,7 +45,7 @@ points:
   - text: "Einzelne Anpassungen oder laufend, im Schnitt 300 bis 500 € im Monat"
 voice:
   person: sam-van-wieren
-  quote: "Er … setzt Verbesserungen um, an die wir selbst nicht einmal gedacht hatten."
+  quote: "Kiril ist zuverlässig und hält stets, was er verspricht."
 caseSlug: lineargent
 alsoCases:
   - elanora-skin

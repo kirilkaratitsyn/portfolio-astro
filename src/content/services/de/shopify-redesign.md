@@ -40,7 +40,7 @@ points:
   - text: "Shopify-Webdesign zum Festpreis nach dem Briefing"
 voice:
   person: humphrey-hu
-  quote: "Er hat meine Website modern und stilvoll gemacht …"
+  quote: "Er hat meine Website modern und stilvoll gemacht"
 caseSlug: peter-bijoux
 alsoCases:
   - lumppings
