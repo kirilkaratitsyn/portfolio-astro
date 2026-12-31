@@ -5,10 +5,10 @@ seoTitle: "Shopify-Freelancer: Aufbau und Umzug Ihres Shops"
 description: "Möchten Sie einen Shop eröffnen oder von WooCommerce zu Shopify wechseln? Ich berate Sie per Video und betreue Ihren Shop auch nach dem Start."
 lead: "Shopify-Entwickler aus Bad Bentheim für Händler in Deutschland: Aufbau, Umzug, Betreuung. Sie sprechen direkt mit mir."
 points:
-  - text: "Neuer Shop ab 500 €, Umzug von WooCommerce ab 1.400 €, laufende Betreuung im Schnitt 300 bis 500 € im Monat."
-  - text: "Festpreis-Angebot nach dem Briefing; Arbeit in einer unveröffentlichten Kopie, der Live-Shop verkauft weiter."
   - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
+  - text: "Neuer Shop ab 500 €, Umzug von WooCommerce ab 1.400 €, laufende Betreuung im Schnitt 300 bis 500 € im Monat."
+  - text: "Festpreis-Angebot nach dem Briefing; Arbeit in einer unveröffentlichten Kopie, der Live-Shop verkauft weiter."
 audience:
   - "Händler und Marken, die einen Shopify-Shop aufbauen oder anpassen lassen wollen."
   - "Shops, die von WooCommerce oder einem anderen System zu Shopify wechseln."
@@ -39,6 +39,9 @@ steps:
 articleSlug: shopify-freelancer-oder-agentur
 alsoArticles:
   - shopify-shop-erstellen-lassen-kosten
+voice:
+  person: chad-gill
+  quote: "Vergleichen Sie meine Zahlen vor und nach Kirils Arbeit an der Website. Die Zahlen lügen nicht."
 caseSlug: peter-bijoux
 alsoCases:
   - lineargent

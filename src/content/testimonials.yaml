@@ -1,5 +1,5 @@
 # Personal testimonials: a client's own words with their photo and name, shown with their consent.
-# One entry per client. `quote` is the client's wording (English), never edited or translated here.
+# One entry per client. `quote` is the client's wording (English), never edited. `de` is its German translation.
 # `caseSlug` is the case study in src/content/projects. `photo` is a square image in public/source/testimonials.
 humphrey-hu:
   order: 2
@@ -11,6 +11,7 @@ humphrey-hu:
   source: Upwork
   photo: /source/testimonials/humphrey-hu.jpg
   quote: "Kiril is a professional that helped redesign my entire website from the ground up. I gave him a vague idea of what i wanted and he guided me through the entire process, as I don't know much about website design. He made my website look modern and sleek, for the customer base that I was catering towards. He is easy to work with, and was very patient with me. I would gladly continue working with him for my Shopify related needs"
+  de: "Kiril ist ein Profi, der mir geholfen hat, meine gesamte Website von Grund auf neu zu gestalten. Ich hatte nur eine vage Vorstellung davon, was ich wollte, und er hat mich durch den ganzen Prozess geführt, da ich mich mit Webdesign nicht gut auskenne. Er hat meine Website modern und stilvoll gemacht, passend für die Kundschaft, die ich ansprechen wollte. Die Zusammenarbeit mit ihm ist unkompliziert, und er war sehr geduldig mit mir. Ich würde gerne weiter mit ihm an meinen Shopify-Themen arbeiten"
 scott-nelles:
   order: 3
   name: Scott Nelles
@@ -21,6 +22,7 @@ scott-nelles:
   source: Upwork
   photo: /source/testimonials/scott-nelles.jpg
   quote: "Kiril did an amazing job building our custom shopify. We used Claude to design the site and Kiril implemented the design perfectly. We did have a lot of complexities. We are a B2B skincare product website with some custom javascript and also have workers running off site on Cloudflare that help our shopify store run the way we want. I will continue to work with him. Great job!"
+  de: "Kiril hat bei der Entwicklung unseres individuellen Shopify-Shops großartige Arbeit geleistet. Wir haben die Website mit Claude entworfen, und Kiril hat das Design perfekt umgesetzt. Vieles bei uns war komplex. Wir betreiben eine B2B-Website für Hautpflegeprodukte mit eigenem JavaScript. Außerdem laufen extern bei Cloudflare Worker, die dazu beitragen, dass unser Shopify-Shop so funktioniert, wie wir es möchten. Ich werde weiter mit ihm arbeiten. Großartige Arbeit!"
 sam-van-wieren:
   order: 4
   name: Sam van Wieren
@@ -30,6 +32,7 @@ sam-van-wieren:
   rating: 5
   photo: /source/testimonials/sam-van-wieren.jpg
   quote: "Kiril is reliable and consistently delivers on what he promises. What really sets him apart is that he doesn't just execute tasks, but proactively identifies opportunities and implements improvements we hadn't even thought of ourselves. He's increasingly taking full ownership of key areas within our business, which makes him a very valuable part of our team."
+  de: "Kiril ist zuverlässig und hält stets, was er verspricht. Was ihn wirklich auszeichnet: Er arbeitet nicht nur Aufgaben ab, sondern erkennt von sich aus Chancen und setzt Verbesserungen um, an die wir selbst nicht einmal gedacht hatten. Er übernimmt zunehmend die volle Verantwortung für wichtige Bereiche unseres Unternehmens und ist damit ein sehr wertvoller Teil unseres Teams."
 chad-gill:
   order: 1
   name: C. Chad Gill
@@ -39,3 +42,4 @@ chad-gill:
   rating: 5
   photo: /source/testimonials/chad-gill.jpg
   quote: "It had been over seven years since I last updated my site. It was old and tired, and I was missing sales because it was outdated. Kiril Karatitsyn came in with a game plan and specific milestones to get the site up and running. Look at my stats before Kiril and after he worked on the site. The numbers don't lie."
+  de: "Es war über sieben Jahre her, dass ich meine Website zuletzt aktualisiert hatte. Sie war alt und wirkte verbraucht, und mir entgingen Verkäufe, weil sie veraltet war. Kiril Karatitsyn kam mit einem Plan und konkreten Meilensteinen, um die Website zum Laufen zu bringen. Vergleichen Sie meine Zahlen vor und nach Kirils Arbeit an der Website. Die Zahlen lügen nicht."

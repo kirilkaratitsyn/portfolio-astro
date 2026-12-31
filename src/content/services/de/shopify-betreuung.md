@@ -39,6 +39,14 @@ alsoArticles:
   - shopify-app-entwickeln-lassen
   - shopify-mehrsprachig-uebersetzen
   - shopify-google-shopping-merchant-center
+points:
+  - text: "Lineargent: Google-Tags laden nach 2,9 statt 15,4 Sekunden, die Zusammenarbeit läuft in einem zweiten Vertrag weiter."
+    href: /de/projects/lineargent
+  - text: "Einzelne Anpassungen und Optimierungen sind auch ohne Betreuungsvertrag möglich."
+  - text: "Die laufende Betreuung kostet im Schnitt 300 bis 500 € im Monat."
+voice:
+  person: sam-van-wieren
+  quote: "Er […] setzt Verbesserungen um, an die wir selbst nicht einmal gedacht hatten."
 caseSlug: lineargent
 alsoCases:
   - elanora-skin

@@ -7,10 +7,11 @@ seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
 description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
 lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design. Festpreis nach dem Briefing, Sie zahlen pro Etappe nach Ihrer Prüfung."
 points:
-  - text: "Aufbau auf einem angepassten Theme oder als individuelles Theme nach Ihrem Design."
-  - text: "Festpreis-Angebot nach dem Briefing, Zahlung Etappe für Etappe."
+  - text: "Orska Rituals: Endkunden und Großhandel in einem Shop statt zwei."
+    href: /de/projects/orska-rituals
   - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
+  - text: "Festpreis-Angebot nach dem Briefing, Zahlung Etappe für Etappe."
 audience:
   - "Marken und Händler, die zum ersten Mal online verkaufen."
   - "Shopify-Shops, deren altes Theme nicht mehr passt."
@@ -42,13 +43,16 @@ articleSlug: shopify-shop-erstellen-lassen-kosten
 alsoArticles:
   - shopify-freelancer-oder-agentur
   - shopify-domain-verbinden
-caseSlug: minbie
+voice:
+  person: scott-nelles
+  quote: "Kiril hat das Design perfekt umgesetzt. […] Ich werde weiter mit ihm arbeiten."
+caseSlug: orska-rituals
 alsoCases:
-  - orska-rituals
+  - minbie
   - jula-bloom
 caseText:
-  - "Minbie, eine australische Marke für Baby-Fütterprodukte: eigene Sections auf dem Blum-Theme mit dem Preset Monti, ein Farbwähler über vier Trinklernbecher-Produkte und Okendo-Sternebewertungen."
   - "Orska Rituals, eine Marke für professionelle Hautpflege: ein Shopify-Store nach einem HTML-Prototyp, mit Großhandelspreisen und Quick Order für freigegebene Profis."
+  - "Minbie, eine australische Marke für Baby-Fütterprodukte: eigene Sections auf dem Blum-Theme mit dem Preset Monti, ein Farbwähler über vier Trinklernbecher-Produkte und Okendo-Sternebewertungen."
   - "Jula Bloom, eine Marke für Seidenblumen aus Seattle: einen unfertigen Theme-Aufbau fertiggestellt und den Umzug von WooCommerce vorbereitet. Live seit September 2026."
 faq:
   - q: "Fertiges Theme oder individuelles Theme?"

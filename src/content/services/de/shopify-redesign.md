@@ -34,6 +34,14 @@ alsoArticles:
   - shopify-shop-optimieren-lassen
   - shopify-relaunch-theme-wechsel
   - shopify-shop-erstellen-lassen-kosten
+points:
+  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
+    href: /de/projects/pedchem
+  - text: "Shopify-Webdesign für Startseite, Kollektionen und Produktseiten, für das Smartphone optimiert."
+  - text: "Festpreis-Angebot nach dem Briefing."
+voice:
+  person: humphrey-hu
+  quote: "Er hat meine Website modern und stilvoll gemacht, passend für die Kundschaft, die ich ansprechen wollte."
 caseSlug: peter-bijoux
 alsoCases:
   - lumppings

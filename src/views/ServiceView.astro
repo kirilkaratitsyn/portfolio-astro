@@ -5,6 +5,7 @@ import PersonBadge from '../components/PersonBadge.astro';
 // proves it, FAQ and the two doors (a call, or the free store check by email in the Contact block). Laid out like a
 // case study, so the two kinds of page read as one site.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ClientVoice from '../components/ClientVoice.astro';
 import ShopActions from '../components/ShopActions.astro';
 import CalButton from '../components/CalButton.astro';
 import Contact from '../sections/Contact.astro';
@@ -111,8 +112,9 @@ const scopeIcons = ['rocket', 'migrate', 'puzzle', 'chart', 'layers', 'lifebuoy'
       <h1 class="intro-lift font-head text-[clamp(29px,8vw,42px)] font-bold leading-[1.08] tracking-[-0.025em] md:text-[56px] lg:text-[64px]">{service.title}</h1>
       <p class="mt-3 md:mt-4 max-w-2xl text-[16px] leading-normal text-mute md:text-xl">{service.lead}</p>
       <ShopActions locale={locale} cta={service.cta} />
+      {service.voice && <ClientVoice locale={locale} person={service.voice.person} quote={service.voice.quote} context={service.voice.context} />}
       {service.points && (
-        <ul class="mt-7 grid max-w-2xl gap-2 text-[16px] leading-snug md:mt-5 md:text-lg">
+        <ul class={`${service.voice ? 'mt-4' : 'mt-7'} grid max-w-2xl gap-2 text-[16px] leading-snug md:mt-5 md:text-lg`}>
           {service.points.map((point) => (
             <li class="flex gap-2.5"><span aria-hidden="true" class="mt-[0.15em] text-blue">✓</span>{point.href ? <a href={point.href} class="font-semibold text-blue-dark underline-offset-4 hover:underline">{point.text} →</a> : <span>{point.text}</span>}</li>
           ))}

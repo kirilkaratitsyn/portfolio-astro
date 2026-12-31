@@ -1,0 +1,30 @@
+---
+// One client's words under the buttons of a service page: photo, name, project and a short excerpt. A visitor from an
+// ad sees a real client before scrolling; the full review with the English original stands in the Reviews section.
+import { getEntry } from 'astro:content';
+import { useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  person: string;
+  quote: string;
+  /** What the job was, when it differs from the page's service. */
+  context?: string;
+}
+
+const { locale, person: id, quote, context } = Astro.props;
+const entry = await getEntry('testimonials', id);
+if (!entry) throw new Error(`ClientVoice: "${id}" is not in testimonials.yaml`);
+const person = entry.data;
+const t = useTranslations(locale);
+---
+
+<figure class="mt-5 flex max-w-2xl items-start gap-3 rounded-[22px] bg-white p-3.5 md:gap-5 md:p-6">
+  <img src={person.photo} alt={person.name} width="160" height="160" decoding="async" class="size-11 shrink-0 rounded-full object-cover md:size-16" />
+  <div class="min-w-0">
+    <blockquote class="font-head text-[15px] font-medium leading-[1.35] tracking-[-0.01em] md:text-[19px]">„{quote}“</blockquote>
+    <figcaption class="mt-1.5 text-[13px] leading-snug text-mute md:text-[15px]">
+      <b class="font-semibold text-ink">{person.name}</b>, {person.project}{context && ` (${context})`} · <a href="#reviews" class="whitespace-nowrap underline decoration-1 underline-offset-4 hover:no-underline">{t.reviews.showFull}</a>
+    </figcaption>
+  </div>
+</figure>

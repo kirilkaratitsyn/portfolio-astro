@@ -5,7 +5,7 @@ seoTitle: "Shopify-Beratung in Deutschland für Aufbau und Umzug"
 description: "Neues Theme oder das bestehende anpassen? Von WooCommerce zu Shopify wechseln? Ich prüfe Ihren Shop und zeige Ihnen, welche Arbeiten dafür nötig sind."
 lead: "Ihr Shop lädt langsam und Sie überlegen, ob Sie dafür ein neues Theme brauchen? Ich prüfe, was sich an Ihrem Shop von außen erkennen lässt, und schreibe Ihnen, was mir auffällt."
 points:
-  - text: "Pedchem nach dem Theme-Wechsel: mobile PageSpeed 57 → 82 live."
+  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
     href: /de/projects/pedchem
   - text: "Kiril Karatitsyn, E-commerce Solutions Expert aus Bad Bentheim. Ihre Anfrage beantworte ich selbst."
   - text: "Der erste Shop-Check ist kostenlos und unverbindlich. Dafür brauche ich keinen Zugang zu Ihrem Shop."
@@ -37,6 +37,9 @@ steps:
   - title: "Empfehlung und offene Punkte"
     text: "Ein Beispiel bei einem geplanten Theme-Wechsel: Die Produkttabelle lässt sich im neuen Theme nachbauen. Offen ist noch, ob alle benötigten Angaben als Produktdaten vorliegen. Dafür muss ich die Daten im Shopify-Admin prüfen."
 articleSlug: shopify-beratung
+voice:
+  person: humphrey-hu
+  quote: "Ich hatte nur eine vage Vorstellung davon, was ich wollte, und er hat mich durch den ganzen Prozess geführt […]"
 caseSlug: pedchem
 alsoCases:
   - jula-bloom

@@ -101,6 +101,8 @@ const services = defineCollection({
     lead: z.string(),
     /** Up to three short points under the lead on the first screen; href links a point (a case page). */
     points: z.array(z.object({ text: z.string(), href: z.string().optional() })).max(3).optional(),
+    /** A client's words under the buttons: the entry in testimonials.yaml and a short excerpt in the page's language. */
+    voice: z.object({ person: z.string(), quote: z.string(), context: z.string().optional() }).optional(),
     /** The main button: the free store check (default) or a project enquiry, for readers who have no shop yet. */
     cta: z.enum(['check', 'project']).default('check'),
     audience: z.array(z.string()).min(1),
@@ -138,6 +140,8 @@ const testimonials = defineCollection({
     photo: z.string(),
     /** The client's own words, in the language they wrote them. */
     quote: z.string(),
+    /** German translation, shown on the German pages with a button to the original. */
+    de: z.string().optional(),
   }),
 });
 
