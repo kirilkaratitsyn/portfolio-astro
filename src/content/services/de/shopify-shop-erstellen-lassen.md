@@ -5,13 +5,11 @@ cta: project
 title: "Shopify-Shop erstellen lassen"
 seoTitle: "Shopify-Shop erstellen lassen: vom Entwickler, zum Festpreis"
 description: "Shopify-Shop erstellen lassen vom freiberuflichen Entwickler aus Bad Bentheim: fertiges oder individuelles Theme. Ab 500 € Festpreis, keine Umsatzsteuer (§ 19 UStG)."
-lead: "Ihr Shopify-Shop vom Entwickler selbst: ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design."
+lead: "Ab 500 € auf einem fertigen Theme, ab 1.500 € mit individuellem Design."
 points:
-  - text: "Orska Rituals: Endkunden und Großhandel in einem Shop statt zwei."
+  - text: "Orska Rituals: Endkunden und Großhandel in einem Shop"
     href: /de/projects/orska-rituals
-  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
-    href: /de/projects/pedchem
-  - text: "Festpreis-Angebot nach dem Briefing, Sie zahlen pro Etappe nach Ihrer Prüfung."
+  - text: "Festpreis nach dem Briefing, Zahlung pro Etappe"
 audience:
   - "Marken und Händler, die zum ersten Mal online verkaufen."
   - "Shopify-Shops, deren altes Theme nicht mehr passt."
@@ -45,7 +43,7 @@ alsoArticles:
   - shopify-domain-verbinden
 voice:
   person: scott-nelles
-  quote: "Kiril hat das Design perfekt umgesetzt. […] Ich werde weiter mit ihm arbeiten."
+  quote: "Kiril hat das Design perfekt umgesetzt."
 caseSlug: orska-rituals
 alsoCases:
   - minbie
@@ -70,7 +68,7 @@ faq:
   - q: "Ich habe schon einen Shop auf WooCommerce. Ist das hier richtig?"
     a: "Für den Umzug mit Produkten, Kunden, Bestellungen und Weiterleitungen gibt es eine eigene Seite: Umzug von WooCommerce zu Shopify. Gehört beides zusammen, bekommen Sie ein Angebot für den ganzen Weg."
   - q: "Arbeiten Sie auch mit Shops außerhalb der Region?"
-    a: "Ja. Ich sitze in Bad Bentheim und arbeite meist remote per Videocall und E-Mail, auf Deutsch, Englisch oder Ukrainisch. Unter meinen Projekten sind Marken aus Australien und den USA, etwa Minbie und Jula Bloom. Ein Treffen in Bad Bentheim ist nach Absprache möglich."
+    a: "Ja. Ich sitze in Niedersachsen und arbeite meist remote per Videocall und E-Mail, auf Deutsch, Englisch oder Ukrainisch. Unter meinen Projekten sind Marken aus Australien und den USA, etwa Minbie und Jula Bloom. Ein Treffen in Bad Bentheim ist nach Absprache möglich."
   - q: "Brauche ich nach dem Go-live weiter einen Entwickler?"
     a: "Für Texte, Bilder, Produkte, Rabatte und Aktionen nicht: Das ändern Sie nach der Einweisung selbst im Shopify-Admin und im Theme-Editor. Einen Entwickler brauchen Sie für Änderungen am Theme-Code, neue Funktionen oder Fehler nach App- und Theme-Updates. Dafür gibt es die Seite Shopify-Betreuung."
 ---

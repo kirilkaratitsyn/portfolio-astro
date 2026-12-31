@@ -3,12 +3,11 @@ order: 10
 title: "Shopify-Beratung für Ihren Onlineshop in Deutschland"
 seoTitle: "Shopify-Beratung in Deutschland für Aufbau und Umzug"
 description: "Neues Theme oder das bestehende anpassen? Von WooCommerce zu Shopify wechseln? Ich prüfe Ihren Shop und zeige Ihnen, welche Arbeiten dafür nötig sind."
-lead: "Ihr Shop lädt langsam? Ich prüfe, was sich von außen erkennen lässt, und schreibe Ihnen, was mir auffällt."
+lead: "Ihr Shop lädt langsam? Ich prüfe ihn von außen und schreibe Ihnen, was mir auffällt."
 points:
-  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
+  - text: "Pedchem: Google-Tempotest am Handy 57 → 82 von 100, live"
     href: /de/projects/pedchem
-  - text: "Kiril Karatitsyn, E-commerce Solutions Expert aus Bad Bentheim. Ihre Anfrage beantworte ich selbst."
-  - text: "Der erste Shop-Check ist kostenlos und unverbindlich. Dafür brauche ich keinen Zugang zu Ihrem Shop."
+  - text: "Der Shop-Check ist kostenlos und braucht keinen Zugang"
 audience:
   - "Sie planen Ihren ersten Shopify-Shop und möchten vor dem Kauf eines Themes wissen, welche Funktionen es mitbringen muss."
   - "Sie möchten von WooCommerce zu Shopify wechseln und wissen noch nicht, was sich aus Ihrem bisherigen Shop übernehmen lässt."
@@ -39,7 +38,7 @@ steps:
 articleSlug: shopify-beratung
 voice:
   person: humphrey-hu
-  quote: "Ich hatte nur eine vage Vorstellung davon, was ich wollte, und er hat mich durch den ganzen Prozess geführt […]"
+  quote: "… er hat mich durch den ganzen Prozess geführt …"
 caseSlug: pedchem
 alsoCases:
   - jula-bloom

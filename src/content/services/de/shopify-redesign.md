@@ -4,7 +4,7 @@ kind: redesign
 title: "Shopify-Redesign und Theme-Wechsel"
 seoTitle: "Shopify-Redesign: neues Theme, der Shop verkauft weiter"
 description: "Shopify-Redesign mit neuem Theme und klarer Struktur. Es entsteht in einem Vorschau-Theme, während Ihr Live-Shop weiter verkauft."
-lead: "Ein Shopify-Redesign beginnt bei mir mit der Struktur der Seiten und Sections. Nach Ihrer Freigabe baue ich das neue Theme als Vorschau, Ihr Live-Shop verkauft weiter."
+lead: "Erst die Struktur, dann das neue Theme. Ihr Shop verkauft währenddessen weiter."
 audience:
   - "Shops auf einem alten oder überladenen Theme."
   - "Marken mit großem Sortiment und unübersichtlichen Kollektionen und Produktseiten."
@@ -35,13 +35,12 @@ alsoArticles:
   - shopify-relaunch-theme-wechsel
   - shopify-shop-erstellen-lassen-kosten
 points:
-  - text: "Pedchem: Google-Tempotest am Handy von 57 auf 82 von 100 Punkten, live."
+  - text: "Pedchem: Google-Tempotest am Handy 57 → 82 von 100, live"
     href: /de/projects/pedchem
-  - text: "Shopify-Webdesign für Startseite, Kollektionen und Produktseiten, für das Smartphone optimiert."
-  - text: "Festpreis-Angebot nach dem Briefing."
+  - text: "Shopify-Webdesign zum Festpreis nach dem Briefing"
 voice:
   person: humphrey-hu
-  quote: "Er hat meine Website modern und stilvoll gemacht, passend für die Kundschaft, die ich ansprechen wollte."
+  quote: "Er hat meine Website modern und stilvoll gemacht …"
 caseSlug: peter-bijoux
 alsoCases:
   - lumppings

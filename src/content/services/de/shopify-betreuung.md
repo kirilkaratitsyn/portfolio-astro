@@ -4,7 +4,7 @@ kind: support
 title: "Shopify Betreuung und Wartung"
 seoTitle: "Shopify Betreuung und Wartung: laufender Support vom Entwickler"
 description: "Shopify Betreuung und Wartung: Theme-Updates in einer Kopie, App-Prüfung, Fehlerbehebung und neue Funktionen, mit einem festen Ansprechpartner."
-lead: "Laufende Shopify-Betreuung und Wartung für Theme, Apps und Zugänge. Jede Änderung entsteht in einer Kopie des Themes und geht erst nach Ihrer Freigabe live."
+lead: "Änderungen teste ich in einer Kopie. Live gehen sie erst nach Ihrer Freigabe."
 audience:
   - "Shops mit angepasstem Theme, bei dem ein Update Sonderlösungen löschen kann."
   - "Shops mit laufend neuen Aktionen, Märkten oder Funktionen."
@@ -40,13 +40,12 @@ alsoArticles:
   - shopify-mehrsprachig-uebersetzen
   - shopify-google-shopping-merchant-center
 points:
-  - text: "Lineargent: Google-Tags laden nach 2,9 statt 15,4 Sekunden, die Zusammenarbeit läuft in einem zweiten Vertrag weiter."
+  - text: "Lineargent: Google-Tags laden nach 2,9 statt 15,4 Sekunden"
     href: /de/projects/lineargent
-  - text: "Einzelne Anpassungen und Optimierungen sind auch ohne Betreuungsvertrag möglich."
-  - text: "Die laufende Betreuung kostet im Schnitt 300 bis 500 € im Monat."
+  - text: "Einzelne Anpassungen oder laufend, im Schnitt 300 bis 500 € im Monat"
 voice:
   person: sam-van-wieren
-  quote: "Er […] setzt Verbesserungen um, an die wir selbst nicht einmal gedacht hatten."
+  quote: "Er … setzt Verbesserungen um, an die wir selbst nicht einmal gedacht hatten."
 caseSlug: lineargent
 alsoCases:
   - elanora-skin

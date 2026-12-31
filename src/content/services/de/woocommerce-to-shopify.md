@@ -30,14 +30,13 @@ steps:
   - title: "Go-live nach Ihrer Freigabe"
     text: "Danach prüfe ich die Weiterleitungen und die Search Console."
 points:
-  - text: "Jula Bloom: von WooCommerce zu Shopify umgezogen, live seit September 2026, alte Links führen auf die neuen Seiten."
+  - text: "Jula Bloom: umgezogen, alte Links führen auf die neuen Seiten"
     href: /de/projects/jula-bloom
-  - text: "Umzug ab 1.400 €, je nach Umfang 2 bis 4 Wochen, Festpreis nach dem Briefing."
-  - text: "Ihr bisheriger Shop verkauft weiter, bis alles geprüft ist."
+  - text: "Ab 1.400 €, je nach Umfang 2 bis 4 Wochen"
 voice:
   person: chad-gill
   context: Theme-Wechsel
-  quote: "Kiril Karatitsyn kam mit einem Plan und konkreten Meilensteinen […]"
+  quote: "Kiril Karatitsyn kam mit einem Plan und konkreten Meilensteinen …"
 caseSlug: jula-bloom
 caseText:
   - "Eine Marke für Seidenblumen aus Seattle, von WordPress und WooCommerce zu Shopify."
