@@ -49,7 +49,7 @@ Search Console then shows "Discovered – currently not indexed" or "Crawled –
 
 ### 5. An app or the theme blocks Google
 
-Some themes and SEO apps put pages on "noindex". A faulty change to `robots.txt` can also lock Google out. A developer can quickly fix a "noindex" on pages that should be findable.
+Some themes and SEO apps put pages on "noindex". A faulty change to `robots.txt` can also lock Google out. A developer can quickly fix a "noindex" on pages that should be findable. That is a typical small job for a [Shopify freelancer](/services/shopify-freelancer).
 
 ### 6. A move without redirects
 

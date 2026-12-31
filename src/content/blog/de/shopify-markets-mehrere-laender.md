@@ -1,9 +1,11 @@
 ---
 publishedAt: 2026-10-22
+updatedAt: 2026-12-31
 title: "Shopify Markets: In mehrere Länder verkaufen, ohne mehrere Shops zu betreiben"
+seoTitle: "Shopify Markets einrichten: international verkaufen"
 date: 22. Oktober 2026
 readingTime: 6 Min
-excerpt: "Shopify Markets: ein Shop für mehrere Länder. Währungen, Sprachen, URL-Struktur, hreflang und Zölle. Und was Sie vorher klären sollten."
+excerpt: "Shopify Markets einrichten und international verkaufen: Schritte im Admin, Währungen, Sprachen, URL-Struktur und Zölle. Und wann mehrere Shops sinnvoll sind."
 image: /og/projects/elanora-skin.jpg
 topic: build
 tags:
@@ -13,7 +15,7 @@ tags:
   - SEO
 ---
 
-Ihr Shop verkauft in Deutschland, und es kommen Bestellungen aus Österreich oder der Schweiz. Brauchen Sie dafür einen zweiten Shop? Meist nicht. Mit **Shopify Markets** verkaufen Sie aus einem Shop in mehrere Länder. Jeder Markt hat eine eigene Währung, Sprache und Adresse.
+Ihr Shop verkauft in Deutschland, und es kommen Bestellungen aus Österreich oder der Schweiz. Brauchen Sie dafür einen zweiten Shop? Meist nicht. Mit **Shopify Markets** verkaufen Sie international aus einem Shop: Sie legen im Admin unter **Markets** einen Markt an, wählen die Länder und aktivieren ihn, sobald Versandraten dafür hinterlegt sind. Jeder Markt kann eine eigene Währung, Sprache und Adresse haben.
 
 ## Vorab eine Einordnung
 
@@ -35,6 +37,17 @@ Es gibt Märkte für Länder oder Regionen, für Ladengeschäfte, für B2B-Kunde
 
 Für Kunden, die zu keinem aktiven Markt passen, gibt es eine „Rückfall-Region“. Bestellen können laut Hilfe aber nur Kunden aus Ländern eines aktiven Marktes. Märkte lassen sich nur für Länder aktivieren, für die Sie Versandraten angelegt haben.
 
+## Shopify Markets einrichten: die Schritte
+
+So beschreibt es die Shopify-Hilfe (geprüft am 31. Dezember 2026, Menünamen englisch):
+
+1. **Versandraten anlegen** für jedes Land, das in den Markt soll. Ohne sie lässt sich der Markt nicht aktivieren.
+2. Im Admin **Markets** öffnen und **Create market** wählen.
+3. Einen **Namen** vergeben und den Status auf **Draft** (Entwurf) lassen, bis alles geprüft ist.
+4. Unter **Includes** mit **Add condition** die **Regions** wählen, also die Länder.
+5. Die **geerbten Einstellungen** prüfen und nur ändern, was in diesem Land anders sein soll, etwa Währung, Sprache oder Domain.
+6. Speichern, den Status auf **Active** setzen und noch einmal speichern.
+
 ## Was Sie vorher klären sollten
 
 Laut Shopify-Hilfe gilt:
@@ -44,7 +57,7 @@ Laut Shopify-Hilfe gilt:
 - **Apps für Angebote nach dem Kauf** funktionieren nur in der Hauptwährung. In Märkten mit anderer Währung erscheinen diese Angebote nicht.
 - **Mitarbeiterrechte** lassen sich nicht pro Markt vergeben.
 - **Ein Theme:** Es ist immer nur ein Theme veröffentlicht. Anpassungen pro Markt gelten für dieses Theme.
-- **Pläne:** Märkte für Regionen sind in allen Plänen kostenlos. Währungen, Domains, Sprachen und Steuern pro Markt gibt es in allen Plänen, Theme-Anpassungen pro Markt laut Hilfe erst ab „Advanced“.
+- **Pläne:** Märkte für Regionen sind in allen Plänen kostenlos. Währungen, Domains, Sprachen und Steuern pro Markt gibt es in allen Plänen, Theme-Anpassungen pro Markt laut Hilfe erst ab „Grow“. In „Starter“ und „Basic“ teilen sich alle Märkte dieselbe Anpassung.
 
 Meine Empfehlung: Prüfen Sie diese Liste, bevor Sie ein Land hinzufügen. Sonst merken Sie erst nach dem Start, dass Ihr Zahlungsanbieter keine zweite Währung kann, und bauen zweimal.
 
@@ -104,11 +117,17 @@ Das ist eine Einschätzung aus der Praxis, keine Vorgabe von Shopify:
 
 Zum Versand je Land: [Shopify Versand einrichten](/de/blog/shopify-versand-einrichten).
 
+Sprachumschalter, Länderwähler oder Inhalte je Markt brauchen oft Arbeit am Theme. Das übernehme ich als [Shopify-Freelancer](/de/services/shopify-freelancer) direkt, ohne Agentur dazwischen.
+
 Ob ein weiterer Markt oder ein eigener Shop besser passt, sollten Sie vor dem Start klären. Wann sich dafür eine [Shopify Beratung](/de/blog/shopify-beratung) lohnt und wie Sie das Gespräch vorbereiten, steht im eigenen Artikel.
 
 ## Häufige Fragen
 
 **Brauche ich für Österreich oder die Schweiz einen eigenen Shop?** Nein, in der Regel reicht ein Shop mit mehreren Märkten.
+
+**Kann ich mehrere Shopify-Shops betreiben?** Ja, aber für mehrere Länder allein brauchen Sie das meist nicht. Jeder weitere Shop hat eigene Apps und eine eigene Theme-Lizenz und will getrennt gepflegt werden. Mehrere Shops unter einem Vertrag (Expansion Stores) sind laut Hilfe Shopify Plus vorbehalten: [Wann sich Shopify Plus lohnt](/de/blog/shopify-plus-wann-lohnt).
+
+**Kann ich mit Shopify Basic international verkaufen?** Ja. Märkte für Regionen gibt es laut Hilfe in allen Plänen, auch mit eigener Währung, Domain und Sprache. Nur Theme-Anpassungen pro Markt fehlen in Basic.
 
 **Muss ich alles übersetzen?** Für Käufer aus Österreich genügt Deutsch. Weitere Sprachen übersetzen Sie mit Translate & Adapt oder einer Übersetzungs-App. Auch Cookie-Banner und Datenschutzerklärung gehören in jede Shop-Sprache: [Shopify Cookie-Banner und Datenschutzerklärung](/de/blog/shopify-cookie-banner-datenschutz).
 

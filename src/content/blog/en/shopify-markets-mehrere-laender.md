@@ -45,7 +45,7 @@ According to the Help Center:
 - **Post-purchase offer apps** only work in the default currency. These offers do not appear in markets with a different currency.
 - **Staff permissions** cannot be assigned per market.
 - **One theme** is published at a time. Per-market changes apply to that theme.
-- **Plans:** regional markets are free on all plans. Currencies, domains, languages and taxes per market are available on all plans, per-market theme customization only from "Advanced" according to the Help Center.
+- **Plans:** regional markets are free on all plans. Currencies, domains, languages and taxes per market are available on all plans, per-market theme customization only from "Grow" according to the Help Center.
 
 My recommendation: go through this list before you add a country. Otherwise you may find out after launch that your payment provider cannot handle a second currency, and build twice.
 

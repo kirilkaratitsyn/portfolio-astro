@@ -82,7 +82,7 @@ Many abandoned checkouts often point to a problem in the checkout itself: unexpe
 
 ## How I handle it
 
-I don't have a case with documented numbers on recovered checkouts in my portfolio. My part is the setup: checking or switching the automation, German texts in the store's design, the wait time in Flow, discount logic, and above all finding the causes in the checkout that make customers leave. The consent question you decide with your lawyer. In the admin I work through a collaborator account with limited permissions.
+I don't have a case with documented numbers on recovered checkouts in my portfolio. My part is the setup: checking or switching the automation, German texts in the store's design, the wait time in Flow, discount logic, and above all finding the causes in the checkout that make customers leave. The consent question you decide with your lawyer. In the admin I work through a collaborator account with limited permissions. For a single job like this you can hire me as a [Shopify freelancer](/services/shopify-freelancer).
 
 ## FAQ
 

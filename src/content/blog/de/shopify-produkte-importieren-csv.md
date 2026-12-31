@@ -1,9 +1,11 @@
 ---
 publishedAt: 2026-10-23
+updatedAt: 2026-12-31
 title: "Shopify Produkte per CSV importieren: was vorher zu beachten ist und wo es schiefgeht"
+seoTitle: "Shopify Produkte importieren: CSV-Datei richtig nutzen"
 date: 23. Oktober 2026
 readingTime: 6 Min
-excerpt: "Shopify Produkte per CSV importieren: wie der Import abläuft, was Überschreiben bedeutet, welche Fehler häufig sind und warum Sie vorher sichern."
+excerpt: "Shopify Produkte importieren per CSV: der Ablauf in 5 Schritten, was beim Überschreiben passiert, häufige Fehler und welche Daten sich sonst importieren lassen."
 image: /og/projects/reserve-kava.jpg
 topic: migration
 tags:
@@ -13,9 +15,9 @@ tags:
   - Migration
 ---
 
-Wer bei Shopify Produkte per CSV importieren will, braucht eine Tabelle, in der jede Zeile ein Produkt oder eine Variante beschreibt. Das brauchen Sie etwa beim Wechsel von einem anderen System oder wenn Sie hunderte Preise auf einmal ändern. Der Import dauert wenige Klicks, die Arbeit steckt in der Vorbereitung. Manche Fehler lassen sich danach nicht rückgängig machen.
+Shopify Produkte importieren Sie im Admin unter **Produkte** > **Import** mit einer CSV-Datei: einer Tabelle, in der jede Zeile ein Produkt oder eine Variante beschreibt. Das brauchen Sie etwa beim Wechsel von einem anderen System oder wenn Sie hunderte Preise auf einmal ändern. Der Import dauert wenige Klicks, die Arbeit steckt in der Vorbereitung. Manche Fehler lassen sich danach nicht rückgängig machen.
 
-Grundlage sind die Hilfeseiten von Shopify zu Import und Export von Produkten (Stand Oktober 2026).
+Grundlage sind die Hilfeseiten von Shopify zu Import und Export von Produkten (Stand Oktober 2026, Import am 31. Dezember 2026 erneut geprüft).
 
 ## Wofür der CSV-Import gedacht ist
 
@@ -114,13 +116,15 @@ Für wenige Dutzend Produkte kommen viele Händler mit Export, Tabelle und Impor
 - bestehende Produkte überschrieben werden sollen, ohne dass Apps oder Bestellungen Schaden nehmen,
 - der Import Teil eines Umzugs mit festem Starttermin ist.
 
-Kommt der Import zusammen mit einem neuen Shop, plane ich ihn als Teil des Aufbaus ein, siehe [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
+Muss nur die Datei umgebaut und sauber importiert werden, können Sie mich dafür als [Shopify-Freelancer](/de/services/shopify-freelancer) beauftragen. Kommt der Import zusammen mit einem neuen Shop, plane ich ihn als Teil des Aufbaus ein, siehe [Shopify-Shop erstellen lassen](/de/services/shopify-shop-erstellen-lassen).
 
 Wer wofür zuständig ist, erklärt [Shopify Hilfe: Wann das Help Center reicht](/de/blog/shopify-help).
 
 ## Häufige Fragen
 
-**Kann ich einen Import rückgängig machen?** Nein. Laut Shopify-Hilfe lässt sich ein laufender CSV-Import nicht abbrechen. Legen Sie deshalb vorher eine Sicherung an.
+**Kann ich einen Import rückgängig machen?** Eine Funktion dafür nennt die Shopify-Hilfe nicht, und ein laufender CSV-Import lässt sich nicht abbrechen. Legen Sie deshalb vorher eine Sicherung an.
+
+**Welche Daten kann ich noch in Shopify importieren?** Per CSV laut Hilfe auch Kunden, Lagerbestände und Weiterleitungen. Bestellungen gehen nicht per CSV, dafür braucht es eine Migrations-App oder die API. Passwörter der Kunden lassen sich nicht übernehmen, die Kunden legen neue an.
 
 **Reicht Excel?** Ja, wenn die Datei als CSV mit Kommas zwischen den Werten und in UTF-8 gespeichert wird.
 
