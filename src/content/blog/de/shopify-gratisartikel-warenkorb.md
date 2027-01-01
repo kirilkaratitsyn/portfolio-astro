@@ -1,9 +1,11 @@
 ---
 publishedAt: 2026-10-23
+updatedAt: 2027-01-01
 title: "Gratisartikel ab Bestellwert in Shopify: Rabatt, automatischer Rabatt oder eigene Logik"
+seoTitle: "Shopify: Gratisprodukt automatisch in den Warenkorb legen"
 date: 23. Oktober 2026
 readingTime: 6 Min
-excerpt: "Gratisartikel ab Bestellwert in Shopify: was „Kaufe X, erhalte Y“ kann, warum das Geschenk nicht selbst im Warenkorb landet und wann eigene Logik nötig ist."
+excerpt: "Gratisprodukt automatisch in den Shopify-Warenkorb legen: Mit „Kaufe X, erhalte Y“ geht das nicht. Was der Rabatt kann und wann App oder eigene Logik hilft."
 image: /og/projects/silk-tallow.jpg
 topic: build
 tags:
@@ -13,7 +15,7 @@ tags:
   - Warenkorb
 ---
 
-Einen Gratisartikel ab Bestellwert richten Sie in Shopify schnell ein, etwa „Ab 50 Euro bekommen Sie eine Probe gratis dazu“. Der Haken zeigt sich im Warenkorb: Das Geschenk landet dort nicht von selbst.
+Einen Gratisartikel ab Bestellwert richten Sie in Shopify schnell ein, etwa „Ab 50 Euro bekommen Sie eine Probe gratis dazu“. Der Haken zeigt sich im Warenkorb: Das Gratisprodukt landet dort nicht automatisch. Mit dem Shopify-Rabatt legt der Kunde es selbst hinein; soll es von allein erscheinen, brauchen Sie eine App oder eigene Logik im Theme.
 
 ## Vorab eine Einordnung
 
@@ -99,7 +101,9 @@ Für ein Geschenk, das der Kunde selbst einlegt, brauchen Sie keinen. Eigene Log
 
 ## Häufige Fragen
 
-**Kann Shopify das Geschenk automatisch in den Warenkorb legen?** Mit „Kaufe X, erhalte Y“ laut Hilfe nicht. Dafür braucht es eine App oder eigene Entwicklung.
+**Kann Shopify ein Gratisprodukt automatisch in den Warenkorb legen?** Mit „Kaufe X, erhalte Y“ nicht: Laut Hilfe wird der kostenlose Artikel nie automatisch hinzugefügt. Dafür braucht es eine App oder eigene Entwicklung.
+
+**Was ist am automatischen Rabatt dann automatisch?** Nur der Preisnachlass. Liegen alle passenden Produkte im Warenkorb, zieht Shopify den Rabatt ohne Code ab. Das Gratisprodukt legt der Kunde selbst hinein.
 
 **Kann ich ein Geschenk ab Bestellwert anbieten, ohne Code?** Ja, als automatischer Rabatt mit Mindestbestellwert, wenn der Kunde das Geschenk selbst einlegt.
 

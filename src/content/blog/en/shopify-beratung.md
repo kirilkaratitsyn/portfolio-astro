@@ -1,6 +1,6 @@
 ---
 publishedAt: 2026-11-12
-updatedAt: 2026-12-11
+updatedAt: 2027-01-01
 title: "Shopify consulting: when it is worth it and how to prepare for the conversation"
 seoTitle: "Shopify Consulting: What You Get and When It Pays Off"
 date: 12 November 2026
@@ -86,13 +86,17 @@ Write down beforehand:
 
 ## How I handle it
 
-I am a Shopify developer, not a marketing, tax or legal consultant. It starts with the [free Shop-Check](#contact): I look at what is visible from the outside, without access to your account, and write down what stands out. Via "Book a Call" you can book a free intro call, in English or German. If the work suits me, you get a fixed-price quote after the briefing.
+I am a Shopify developer, not a marketing, tax or legal consultant. It starts with the [free Shop-Check](#contact): I look at what is visible from the outside, without access to your account, and write down what stands out. Via "Book a Call" you can book a free intro call, in English or German. If the work suits me, you get a fixed-price quote after the briefing. What I take on as a developer is listed under [Shopify freelancer](/services/shopify-freelancer).
 
 ## Frequently asked questions
 
 **What does a Shopify consultant do?** They look at your store, your apps and your plans, answer a specific question, such as a platform move or trade prices, and write down the next steps. Some also build the result, others only advise. Ask which of the two you are getting.
 
 **What is the difference between a free and a paid Shopify consultation?** The free call clarifies what this is about and whether the person is a fit. A paid consultation works through one specific question and ends with a written result that another developer can use too.
+
+**What is covered in a Shopify website consultation?** Your store as it is today. Load time, embedded apps and page structure can be reviewed from the outside; settings and theme code need admin access. You should end up with a written summary and next steps in a clear order.
+
+**Can I get consulting on Shopify Markets?** Yes, and it pays off before you open a new country, because several countries, languages and currencies change how the store is built. What Markets does is covered in [Shopify Markets](/blog/shopify-markets-mehrere-laender).
 
 **Is the intro call really free?** With me, yes.
 

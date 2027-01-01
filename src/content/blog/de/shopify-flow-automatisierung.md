@@ -1,11 +1,11 @@
 ---
 publishedAt: 2026-10-25
-updatedAt: 2026-12-11
+updatedAt: 2027-01-01
 title: "Shopify Flow: Abläufe im Shop automatisieren, ohne Code"
-seoTitle: "Shopify Flow: App, Beispiele und Workflows ohne Code"
+seoTitle: "Shopify Flow: Automatisierung, Vorlagen und Beispiele"
 date: 25. Oktober 2026
 readingTime: 7 Min
-excerpt: "Shopify Flow ist die kostenlose App für Abläufe ohne Code: Beispiele für Bestellungen, Lager und Versand, Vorlagen, Testen und wo ihre Grenzen liegen."
+excerpt: "Shopify Automatisierung mit der kostenlosen App Flow: Auftragsabwicklung, Lager und Versand ohne Code, mit Vorlagen, Beispielen, Test und den Grenzen."
 image: /og/projects/orska-rituals.jpg
 topic: support
 tags:
@@ -15,7 +15,7 @@ tags:
   - Shop-Verwaltung
 ---
 
-„Jeden Morgen gehe ich dieselben Bestellungen durch, tagge Kunden von Hand und schaue, was ausverkauft ist." Solche Routinen kann Shopify Flow übernehmen. Die App beobachtet Ereignisse im Shop und führt dann festgelegte Schritte aus, ohne Code.
+„Jeden Morgen gehe ich dieselben Bestellungen durch, tagge Kunden von Hand und schaue, was ausverkauft ist." Solche Routinen kann Shopify Flow übernehmen, die kostenlose Shopify-App zur Automatisierung. Sie beobachtet Ereignisse im Shop und führt dann festgelegte Schritte aus, ohne Code: in der Auftragsabwicklung zum Beispiel Bestellungen taggen, riskante Bestellungen stornieren oder den Versand zurückhalten.
 
 ## Vorab eine Einordnung
 
@@ -49,6 +49,16 @@ Beispiele aus der Hilfe:
 - **Bestellungen:** Zahlungen mit Geschenkkarte taggen oder das Logistik-Team bei eiligen Bestellungen per E-Mail informieren. Siehe [Shopify Geschenkkarten und Gutscheine](/de/blog/shopify-geschenkkarten-gutscheine).
 - **Versand:** Fulfillments nach Kriterien anfordern oder zurückhalten, ungewöhnlich große Mengen melden, nach Versandart taggen. Siehe [Shopify Versand einrichten](/de/blog/shopify-versand-einrichten).
 - **Zahlung:** nach dem Fälligkeitsdatum an die Zahlung erinnern.
+
+## Welche Aufgaben sich für die Automatisierung eignen
+
+Die Shopify-Hilfe nennt drei Merkmale (geprüft am 1. Januar 2027):
+
+- **Sie kommt oft vor,** etwa Bestellungen taggen oder das Team benachrichtigen.
+- **Sie folgt einer klaren Regel:** ein Ereignis, eine Bedingung, ein Ergebnis.
+- **Verzögerung oder Fehler sind teuer,** etwa wenn ausverkaufte Produkte sichtbar bleiben.
+
+Was Urteilsvermögen braucht, zum Beispiel die Antwort auf eine Beschwerde, bleibt laut Hilfe besser bei einem Menschen. Flow kann dann die Schritte drumherum übernehmen: die Bestellung taggen und die zuständige Person informieren.
 
 ## Vorlage oder eigener Workflow
 
@@ -127,6 +137,8 @@ Einfache Workflows aus Vorlagen richten Sie selbst ein. Hilfe lohnt sich, wenn:
 - ein Ablauf mehrere Apps verbindet oder Flow eine Aktion fehlt, siehe [Shopify Automatisierung mit Flow, Webhooks und API](/de/services/shopify-automatisierung),
 - Großhandelskunden automatisch freigeschaltet werden sollen, wie bei [Shopify B2B und Großhandel](/de/services/shopify-b2b).
 
+Für eine einzelne, klar umrissene Aufgabe passt ein [Shopify-Freelancer](/de/services/shopify-freelancer).
+
 Danach gehören die Workflows in die laufende Pflege, siehe [Shopify Wartung und Betreuung](/de/blog/shopify-wartung-betreuung).
 
 ## Häufige Fragen
@@ -136,6 +148,10 @@ Danach gehören die Workflows in die laufende Pflege, siehe [Shopify Wartung und
 **Was kann Flow in der Auftragsabwicklung übernehmen?** Beispiele aus der Hilfe: Bestellungen taggen, riskante Bestellungen stornieren, den Versand zurückhalten oder anfordern, das Logistik-Team bei eiligen Bestellungen informieren und an offene Zahlungen erinnern.
 
 **Brauche ich neben Flow weitere Apps zur Automatisierung?** Für Abläufe innerhalb von Shopify oft nicht. Viele Vorlagen nutzen aber Trigger oder Aktionen anderer Apps, dann muss der passende Connector installiert sein.
+
+**Gibt es für Shopify Flow fertige Vorlagen?** Ja, unter Create workflow > Browse templates. Ersetzen Sie vor dem Einschalten die Platzhalter und prüfen Sie, ob die Vorlage eine weitere App braucht.
+
+**Brauche ich Shopify Plus für Flow?** Nein. Flow läuft auch in Basic, Grow und Advanced. Nur Aufgaben aus eigenen Partner-Apps gibt es laut Hilfe ausschließlich in Plus, und Send HTTP request erst ab Grow.
 
 **Kann Flow E-Mails an Kunden schicken?** Send internal email ist für das eigene Team gedacht. Für Kunden verweist die Hilfe auf Marketing-Automatisierungen.
 
