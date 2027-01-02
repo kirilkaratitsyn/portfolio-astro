@@ -50,7 +50,10 @@ faq:
     a: "Für die meisten Custom Apps nicht. Einige Anpassungen im Checkout hängen vom Tarif ab; das klären wir im Erstgespräch."
   - q: "Macht eine App meinen Shop langsamer?"
     a: "Das kann passieren, wenn sie viel Skript ins Theme lädt. Ich halte die Logik auf dem Server, ins Theme kommt nur, was angezeigt wird."
+  - q: "Was kostet es, eine Shopify-App entwickeln zu lassen?"
+    a: "Das hängt davon ab, was die App lesen und schreiben soll, ob sie Daten im Theme anzeigt und ob sie in den Checkout eingreift. Nach dem Erstgespräch bekommen Sie ein Angebot zum Festpreis, mit Umfang und den Fällen, an denen wir die App abnehmen."
 articleSlug: shopify-app-entwickeln-lassen
 alsoArticles:
+  - shopify-shop-erstellen-lassen-kosten
   - shopify-flow-automatisierung
 ---

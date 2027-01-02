@@ -49,5 +49,6 @@ faq:
     a: "Für Webhooks und die Admin API nicht. Einzelne Funktionen hängen vom Tarif ab; das prüfen wir im Erstgespräch."
 articleSlug: shopify-flow-automatisierung
 alsoArticles:
+  - shopify-shop-optimieren-lassen
   - shopify-app-entwickeln-lassen
 ---
